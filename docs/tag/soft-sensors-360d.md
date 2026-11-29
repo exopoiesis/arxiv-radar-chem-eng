@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>soft-sensors — 360d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><a href="soft-sensors-7d.html">7d</a> <a href="soft-sensors-30d.html">30d</a> <a href="soft-sensors-90d.html">90d</a> <strong>360d</strong> <a href="soft-sensors-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.05102.html">Towards Auto-Building of Embedded FPGA-based Soft Sensors for Wastewater Flow Estimation</a></div></td>
 <td>Tianheng Ling et al.</td>
 <td><a href="http://arxiv.org/abs/2407.05102">2407.05102</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03460.html">Learning From Limited Data and Feedback for Cell Culture Process Monitoring: A Comparative Study</a></div><div class="paper-tags"><a href="process-control-360d.html">process-control</a> · <a href="process-monitoring-360d.html">process-monitoring</a></div></td>
-<td>Johnny Peng et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03460">2512.03460</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>surrogate-modeling — 360d</h1>
-  <span class="paper-count">60 papers</span>
+  <span class="paper-count">59 papers</span>
   <nav class="window-nav"><a href="surrogate-modeling-7d.html">7d</a> <a href="surrogate-modeling-30d.html">30d</a> <a href="surrogate-modeling-90d.html">90d</a> <strong>360d</strong> <a href="surrogate-modeling-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -368,11 +368,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05685.html">An output scaling layer boosts deep neural networks for multiscale ODE systems</a></div><div class="paper-tags"><a href="reaction-kinetics-360d.html">reaction-kinetics</a></div></td>
 <td>Yuxiao Yi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05685">2512.05685</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.09796.html">Superstructure Optimization with Embedded Neural Networks for Sustainable Aviation Fuel Production</a></div><div class="paper-tags"><a href="carbon-capture-360d.html">carbon-capture</a> · <a href="electrolysis-360d.html">electrolysis</a></div></td>
-<td>Alexander Klimek et al.</td>
-<td><a href="http://arxiv.org/abs/2509.09796">2509.09796</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>digital-twin — 360d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">23 papers</span>
   <nav class="window-nav"><a href="digital-twin-7d.html">7d</a> <a href="digital-twin-30d.html">30d</a> <a href="digital-twin-90d.html">90d</a> <strong>360d</strong> <a href="digital-twin-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -152,11 +152,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06148.html">AIMNET: An IoT-Empowered Digital Twin for Continuous Gas Emission Monitoring and Early Hazard Detection</a></div><div class="paper-tags"><a href="anomaly-detection-360d.html">anomaly-detection</a> · <a href="wastewater-treatment-360d.html">wastewater-treatment</a></div></td>
 <td>Zifan Zhou et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06148">2512.06148</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.04711.html">Robust pore-resolved CFD through porous monoliths reconstructed by micro-computed tomography: From digitization to flow prediction</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="cfd-360d.html">cfd</a> · <a href="energy-storage-360d.html">energy-storage</a></div></td>
-<td>Olivier Guévremont et al.</td>
-<td><a href="http://arxiv.org/abs/2408.04711">2408.04711</a></td>
 </tr>
 </tbody></table>
