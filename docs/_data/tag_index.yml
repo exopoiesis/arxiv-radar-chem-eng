@@ -3,6 +3,10 @@
   count: 8
   total: 173
   group: reactions
+- name: bayesian-inference
+  count: 6
+  total: 70
+  group: methods
 - name: large-language-models
   count: 6
   total: 133
@@ -11,18 +15,14 @@
   count: 5
   total: 104
   group: separations
-- name: bayesian-inference
+- name: cfd
   count: 5
-  total: 69
-  group: methods
+  total: 100
+  group: fluids
 - name: gaussian-process
   count: 5
   total: 69
   group: methods
-- name: cfd
-  count: 4
-  total: 99
-  group: fluids
 - name: chemical-engineering
   count: 4
   total: 123

@@ -5,9 +5,9 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-11-29._
+_Updated 2026-11-30._
 
-**1311** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1312** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -31,6 +31,12 @@ _Updated 2026-11-29._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.30828.html">Real-time optimization with online learning for pressure swing adsorption</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/optimal-control-30d.html">optimal-control</a> · <a href="tag/pressure-swing-adsorption-30d.html">pressure-swing-adsorption</a></div></td>
 <td>Carine de Menezes Rebello et al.</td>
 <td><a href="http://arxiv.org/abs/2611.30828">2611.30828</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35018.html">Design under Throughput Scale-Up: Equations that Transfer the Pressure-Conversion Front to Untested Flow Rates in a Reactive Tesla-Valve Micromixer</a></div><div class="paper-tags"><a href="tag/bayesian-inference-30d.html">bayesian-inference</a> · <a href="tag/cfd-30d.html">cfd</a></div></td>
+<td>Patrick Souza Lima et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35018">2611.35018</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-20</td>
@@ -187,11 +193,5 @@ _Updated 2026-11-29._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.13536.html">Adaptive catalyst discovery emerges from composable scientific intelligence</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/catalyst-design-30d.html">catalyst-design</a> · <a href="tag/photocatalysis-30d.html">photocatalysis</a></div></td>
 <td>Wentao Li et al.</td>
 <td><a href="http://arxiv.org/abs/2611.13536">2611.13536</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.14374.html">Uncertainty-Aware Hybrid Offline Reinforcement Learning with Online Action Selection Enabled by Sparse Gaussian-Process Critics</a></div></td>
-<td>Marco Chan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.14374">2611.14374</a></td>
 </tr>
 </tbody></table>

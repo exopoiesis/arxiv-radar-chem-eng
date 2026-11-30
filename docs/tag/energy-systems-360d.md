@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>energy-systems — 360d</h1>
-  <span class="paper-count">19 papers</span>
+  <span class="paper-count">18 papers</span>
   <nav class="window-nav"><a href="energy-systems-7d.html">7d</a> <a href="energy-systems-30d.html">30d</a> <a href="energy-systems-90d.html">90d</a> <strong>360d</strong> <a href="energy-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -122,11 +122,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03679.html">Accounting for Optimal Control in the Sizing of Isolated Hybrid Renewable Energy Systems Using Imitation Learning</a></div><div class="paper-tags"><a href="energy-storage-360d.html">energy-storage</a> · <a href="mpc-360d.html">mpc</a> · <a href="optimal-control-360d.html">optimal-control</a></div></td>
 <td>Simon Halvdansson et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03679">2601.03679</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04636.html">Evaluating Power-to-Heat-to-Power Storage Potential in Wind- and Solar-Dominated Energy Markets</a></div><div class="paper-tags"><a href="energy-storage-360d.html">energy-storage</a></div></td>
-<td>Alicia López-Ceballos et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04636">2512.04636</a></td>
 </tr>
 </tbody></table>
