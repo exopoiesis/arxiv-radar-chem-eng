@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>surrogate-modeling — all</h1>
-  <span class="paper-count">97 papers</span>
+  <span class="paper-count">94 papers</span>
   <nav class="window-nav"><a href="surrogate-modeling-7d.html">7d</a> <a href="surrogate-modeling-30d.html">30d</a> <a href="surrogate-modeling-90d.html">90d</a> <a href="surrogate-modeling-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -578,23 +578,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00747.html">High-Fidelity Description of Platelet Deformation Using a Neural Operator</a></div></td>
 <td>Marco Laudato et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00747">2412.00747</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12925.html">Stochastic Operator Learning for Chemistry in Non-Equilibrium Flows</a></div></td>
-<td>Mridula Kuppa et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12925">2410.12925</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09290.html">Ranking over Regression for Bayesian Optimization and Molecule Selection</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Gary Tom et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09290">2410.09290</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01522.html">Uncertainty quantification in neutron and gamma time correlation measurements</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Paul Lartaud et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01522">2410.01522</a></td>
 </tr>
 </tbody></table>

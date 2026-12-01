@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>large-language-models — all</h1>
-  <span class="paper-count">133 papers</span>
+  <span class="paper-count">130 papers</span>
   <nav class="window-nav"><a href="large-language-models-7d.html">7d</a> <a href="large-language-models-30d.html">30d</a> <a href="large-language-models-90d.html">90d</a> <a href="large-language-models-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -794,23 +794,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.15303.html">Self-Evolution Knowledge Distillation for LLM-based Machine Translation</a></div><div class="paper-tags"><a href="distillation-all.html">distillation</a> · <a href="knowledge-distillation-all.html">knowledge-distillation</a></div></td>
 <td>Yuncheng Song et al.</td>
 <td><a href="http://arxiv.org/abs/2412.15303">2412.15303</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23405.html">FlowLLM: Flow Matching for Material Generation with Large Language Models as Base Distributions</a></div><div class="paper-tags"><a href="carbon-capture-all.html">carbon-capture</a> · <a href="generative-models-all.html">generative-models</a></div></td>
-<td>Anuroop Sriram et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23405">2410.23405</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06433.html">Generative AI for Discovering Porous Oxide Materials for Next-Generation Energy Storage</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="energy-storage-all.html">energy-storage</a></div></td>
-<td>Joy Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06433">2410.06433</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00558.html">AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation</a></div><div class="paper-tags"><a href="distillation-all.html">distillation</a> · <a href="knowledge-distillation-all.html">knowledge-distillation</a></div></td>
-<td>Ziyang Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00558">2410.00558</a></td>
 </tr>
 </tbody></table>

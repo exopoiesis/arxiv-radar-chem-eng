@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>energy-storage — all</h1>
-  <span class="paper-count">164 papers</span>
+  <span class="paper-count">158 papers</span>
   <nav class="window-nav"><a href="energy-storage-7d.html">7d</a> <a href="energy-storage-30d.html">30d</a> <a href="energy-storage-90d.html">90d</a> <a href="energy-storage-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -962,41 +962,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10125.html">Energy-GNoME: A Living Database of Selected Materials for Energy Applications</a></div></td>
 <td>Paolo De Angelis et al.</td>
 <td><a href="http://arxiv.org/abs/2411.10125">2411.10125</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15151.html">A Comparative Analysis of Nigeria&#x27;s Power Sector with and without Grid-Scale Storage: Future Implications for Emission and Renewable Energy Integration</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="energy-systems-all.html">energy-systems</a></div></td>
-<td>Stanley Eshiemogie et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15151">2410.15151</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.00142.html">Machine Learning Boosted Entropy-Engineered Synthesis of CuCo Nanometric Solid Solution Alloys for Near-100% Nitrate-to-Ammonia Selectivity</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Yao Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2408.00142">2408.00142</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09166.html">Towards Input-Convex Neural Network Modeling for Battery Optimization in Power Systems</a></div></td>
-<td>Arash Omidi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09166">2410.09166</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06433.html">Generative AI for Discovering Porous Oxide Materials for Next-Generation Energy Storage</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="large-language-models-all.html">large-language-models</a></div></td>
-<td>Joy Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06433">2410.06433</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06469.html">Hybrid Fusion for Battery Degradation Diagnostics Using Minimal Real-World Data: Bridging Laboratory and Practical Applications</a></div><div class="paper-tags"><a href="battery-modeling-all.html">battery-modeling</a></div></td>
-<td>Yisheng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06469">2410.06469</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06422.html">Predicting Battery Capacity Fade Using Probabilistic Machine Learning Models With and Without Pre-Trained Priors</a></div><div class="paper-tags"><a href="gaussian-process-all.html">gaussian-process</a></div></td>
-<td>Michael J. Kenney et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06422">2410.06422</a></td>
 </tr>
 </tbody></table>

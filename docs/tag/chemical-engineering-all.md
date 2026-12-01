@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>chemical-engineering — all</h1>
-  <span class="paper-count">123 papers</span>
+  <span class="paper-count">117 papers</span>
   <nav class="window-nav"><a href="chemical-engineering-7d.html">7d</a> <a href="chemical-engineering-30d.html">30d</a> <a href="chemical-engineering-90d.html">90d</a> <a href="chemical-engineering-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -716,41 +716,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00426.html">A KAN-based Interpretable Framework for Process-Informed Prediction of Global Warming Potential</a></div><div class="paper-tags"><a href="process-design-all.html">process-design</a></div></td>
 <td>Jaewook Lee et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00426">2411.00426</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18421.html">Atomistic understanding of hydrogen coverage on RuO2(110) surface under electrochemical conditions from ab initio statistical thermodynamics</a></div><div class="paper-tags"><a href="electrochemical-systems-all.html">electrochemical-systems</a> · <a href="oxygen-evolution-all.html">oxygen-evolution</a></div></td>
-<td>Lei Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18421">2410.18421</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17588.html">High resistance of superconducting TiN thin films against environmental attacks</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Zhangyuan Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17588">2410.17588</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13228.html">From PINNs to PIKANs: Recent Advances in Physics-Informed Machine Learning</a></div><div class="paper-tags"><a href="heat-transfer-all.html">heat-transfer</a> · <a href="physics-informed-ml-all.html">physics-informed-ml</a> · <a href="scientific-machine-learning-all.html">scientific-machine-learning</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Juan Diego Toscano et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13228">2410.13228</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09212.html">Sensitivity Analysis of Aromatic Chemistry to Gas-Phase Kinetics in a Dark Molecular Cloud Model</a></div></td>
-<td>Alex N. Byrne et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09212">2410.09212</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08154.html">A Review on Hydrogen Production Technologies and Its Future Demand</a></div><div class="paper-tags"><a href="electrolysis-all.html">electrolysis</a> · <a href="fuel-cells-all.html">fuel-cells</a> · <a href="hydrogen-production-all.html">hydrogen-production</a></div></td>
-<td>Mohammad Abubakr et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08154">2410.08154</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06060.html">Hierarchical Matrix Completion for the Prediction of Properties of Binary Mixtures</a></div><div class="paper-tags"><a href="process-design-all.html">process-design</a></div></td>
-<td>Dominik Gond et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06060">2410.06060</a></td>
 </tr>
 </tbody></table>

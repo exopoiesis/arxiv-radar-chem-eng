@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>separations — all</h1>
-  <span class="paper-count">71 papers</span>
+  <span class="paper-count">68 papers</span>
   <nav class="window-nav"><a href="separations-7d.html">7d</a> <a href="separations-30d.html">30d</a> <a href="separations-90d.html">90d</a> <a href="separations-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -422,23 +422,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12505.html">On a modified Cahn-Hilliard-Brinkman model with chemotaxis and nonlinear sensitivity</a></div></td>
 <td>Giulio Schimperna</td>
 <td><a href="http://arxiv.org/abs/2411.12505">2411.12505</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21624.html">Condensation and activator/repressor control of a transcription-regulated biomolecular liquid</a></div></td>
-<td>Sam Wilken et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21624">2410.21624</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19661.html">Experimental implementation of an economic model predictive control for froth flotation</a></div><div class="paper-tags"><a href="economic-mpc-all.html">economic-mpc</a> · <a href="mpc-all.html">mpc</a> · <a href="optimal-control-all.html">optimal-control</a></div></td>
-<td>Paulina Quintanilla et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19661">2410.19661</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02093.html">First-order empirical interpolation method for real-time solution of parametric time-dependent nonlinear PDEs</a></div><div class="paper-tags"><a href="porous-media-flow-all.html">porous-media-flow</a></div></td>
-<td>Ngoc Cuong Nguyen</td>
-<td><a href="http://arxiv.org/abs/2410.02093">2410.02093</a></td>
 </tr>
 </tbody></table>

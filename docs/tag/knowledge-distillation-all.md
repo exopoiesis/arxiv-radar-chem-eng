@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>knowledge-distillation — all</h1>
-  <span class="paper-count">60 papers</span>
+  <span class="paper-count">58 papers</span>
   <nav class="window-nav"><a href="knowledge-distillation-7d.html">7d</a> <a href="knowledge-distillation-30d.html">30d</a> <a href="knowledge-distillation-90d.html">90d</a> <a href="knowledge-distillation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -362,17 +362,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06015.html">Multi-hop RIS-aided Learning Model Sharing for Urban Air Mobility</a></div></td>
 <td>Kai Xiong et al.</td>
 <td><a href="http://arxiv.org/abs/2411.06015">2411.06015</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04140.html">Gap Preserving Distillation by Building Bidirectional Mappings with A Dynamic Teacher</a></div><div class="paper-tags"><a href="distillation-all.html">distillation</a></div></td>
-<td>Yong Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04140">2410.04140</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00558.html">AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation</a></div><div class="paper-tags"><a href="distillation-all.html">distillation</a> · <a href="large-language-models-all.html">large-language-models</a></div></td>
-<td>Ziyang Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00558">2410.00558</a></td>
 </tr>
 </tbody></table>

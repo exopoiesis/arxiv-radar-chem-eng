@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>optimal-control — all</h1>
-  <span class="paper-count">41 papers</span>
+  <span class="paper-count">38 papers</span>
   <nav class="window-nav"><a href="optimal-control-7d.html">7d</a> <a href="optimal-control-30d.html">30d</a> <a href="optimal-control-90d.html">90d</a> <a href="optimal-control-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -242,23 +242,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.10851.html">Economic MPC with an Online Reference Trajectory for Battery Scheduling Considering Demand Charge Management</a></div><div class="paper-tags"><a href="economic-mpc-all.html">economic-mpc</a> · <a href="energy-storage-all.html">energy-storage</a> · <a href="mpc-all.html">mpc</a></div></td>
 <td>Cristian Cortes-Aguirre et al.</td>
 <td><a href="http://arxiv.org/abs/2412.10851">2412.10851</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19661.html">Experimental implementation of an economic model predictive control for froth flotation</a></div><div class="paper-tags"><a href="economic-mpc-all.html">economic-mpc</a> · <a href="mpc-all.html">mpc</a> · <a href="separations-all.html">separations</a></div></td>
-<td>Paulina Quintanilla et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19661">2410.19661</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02687.html">Numerical optimal control for delay differential equations: A simultaneous approach based on linearization of the delayed state</a></div></td>
-<td>Tobias K. S. Ritschel et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02687">2410.02687</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15083.html">Numerical optimal control for distributed delay differential equations: A simultaneous approach based on linearization of the delayed variables</a></div></td>
-<td>Tobias K. S. Ritschel</td>
-<td><a href="http://arxiv.org/abs/2410.15083">2410.15083</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>economic-mpc — all</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><a href="economic-mpc-7d.html">7d</a> <a href="economic-mpc-30d.html">30d</a> <a href="economic-mpc-90d.html">90d</a> <a href="economic-mpc-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,11 +74,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.10851.html">Economic MPC with an Online Reference Trajectory for Battery Scheduling Considering Demand Charge Management</a></div><div class="paper-tags"><a href="energy-storage-all.html">energy-storage</a> · <a href="mpc-all.html">mpc</a> · <a href="optimal-control-all.html">optimal-control</a></div></td>
 <td>Cristian Cortes-Aguirre et al.</td>
 <td><a href="http://arxiv.org/abs/2412.10851">2412.10851</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19661.html">Experimental implementation of an economic model predictive control for froth flotation</a></div><div class="paper-tags"><a href="mpc-all.html">mpc</a> · <a href="optimal-control-all.html">optimal-control</a> · <a href="separations-all.html">separations</a></div></td>
-<td>Paulina Quintanilla et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19661">2410.19661</a></td>
 </tr>
 </tbody></table>

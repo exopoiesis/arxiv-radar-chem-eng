@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>gaussian-process — all</h1>
-  <span class="paper-count">69 papers</span>
+  <span class="paper-count">66 papers</span>
   <nav class="window-nav"><a href="gaussian-process-7d.html">7d</a> <a href="gaussian-process-30d.html">30d</a> <a href="gaussian-process-90d.html">90d</a> <a href="gaussian-process-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -410,23 +410,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03474.html">GRATEV2.0: Computational Tools for Real-time Analysis of High-throughput High-resolution TEM (HRTEM) Images of Conjugated Polymers</a></div><div class="paper-tags"><a href="process-design-all.html">process-design</a></div></td>
 <td>Dhruv Gamdha et al.</td>
 <td><a href="http://arxiv.org/abs/2411.03474">2411.03474</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.19015.html">Gaussian process-based online health monitoring and fault analysis of lithium-ion battery systems from field data</a></div><div class="paper-tags"><a href="fault-detection-all.html">fault-detection</a></div></td>
-<td>Joachim Schaeffer et al.</td>
-<td><a href="http://arxiv.org/abs/2406.19015">2406.19015</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16972.html">Sample-efficient Bayesian Optimisation Using Known Invariances</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a></div></td>
-<td>Theodore Brown et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16972">2410.16972</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06422.html">Predicting Battery Capacity Fade Using Probabilistic Machine Learning Models With and Without Pre-Trained Priors</a></div><div class="paper-tags"><a href="energy-storage-all.html">energy-storage</a></div></td>
-<td>Michael J. Kenney et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06422">2410.06422</a></td>
 </tr>
 </tbody></table>

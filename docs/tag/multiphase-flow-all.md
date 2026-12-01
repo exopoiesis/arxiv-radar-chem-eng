@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>multiphase-flow — all</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">13 papers</span>
   <nav class="window-nav"><a href="multiphase-flow-7d.html">7d</a> <a href="multiphase-flow-30d.html">30d</a> <a href="multiphase-flow-90d.html">90d</a> <a href="multiphase-flow-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -92,11 +92,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14192.html">Learning Pore-scale Multi-phase Flow from Experimental Data with Graph Neural Network</a></div><div class="paper-tags"><a href="fuel-cells-all.html">fuel-cells</a> · <a href="graph-neural-networks-all.html">graph-neural-networks</a></div></td>
 <td>Yuxuan Gu et al.</td>
 <td><a href="http://arxiv.org/abs/2411.14192">2411.14192</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20801.html">History-Matching of Imbibition Flow in Multiscale Fractured Porous Media Using Physics-Informed Neural Networks (PINNs)</a></div><div class="paper-tags"><a href="physics-informed-ml-all.html">physics-informed-ml</a></div></td>
-<td>Jassem Abbasi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20801">2410.20801</a></td>
 </tr>
 </tbody></table>

@@ -2,7 +2,7 @@
 
 > Top 50 most recent papers per topic. For full filtering by date or tag, see [GitHub Pages](./docs/).
 
-**Total corpus:** 1312 papers across 26 months.
+**Total corpus:** 1278 papers across 25 months.
 
 <details>
   <summary>Table of Contents</summary>
@@ -16,9 +16,9 @@
     <li><a href=#digital-twins--process-monitoring>Digital Twins & Process Monitoring</a> (50)</li>
     <li><a href=#uncertainty-quantification--bayesian-methods>Uncertainty Quantification & Bayesian Methods</a> (50)</li>
     <li><a href=#energy-sustainability--electrochemical-systems>Energy, Sustainability & Electrochemical Systems</a> (50)</li>
-    <li><a href=#viaauthor-whitelistautonomous-discovery-self-driving-labs>via:author-whitelist:autonomous discovery, self-driving labs</a> (12)</li>
     <li><a href=#viaauthor-whitelistopen-catalyst-ml-for-catalysis>via:author-whitelist:Open Catalyst, ML for catalysis</a> (7)</li>
     <li><a href=#viaauthor-whitelistprocess-control-networks>via:author-whitelist:process control, networks</a> (2)</li>
+    <li><a href=#viaauthor-whitelistautonomous-discovery-self-driving-labs>via:author-whitelist:autonomous discovery, self-driving labs</a> (11)</li>
     <li><a href=#viaauthor-whitelistmpc-infrastructure-optimization>via:author-whitelist:MPC, infrastructure optimization</a> (3)</li>
     <li><a href=#viaauthor-whitelistchemputers-autonomous-synthesis>via:author-whitelist:chemputers, autonomous synthesis</a> (3)</li>
   </ol>
@@ -537,25 +537,6 @@
 
 <p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
-## via:author-whitelist:autonomous discovery, self-driving labs
-
-|Publish Date|Title|Authors|arXiv|Abstract|
-|---|---|---|---|---|
-|**2026-04-19**|**EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion-Transformer Architecture**|Seunghee Han et al.|[2511.03122](http://arxiv.org/abs/2511.03122)|[md](abstracts/2511.03122.md)|
-|**2026-02-23**|**Coupled Cluster con MōLe: Molecular Orbital Learning for Neural Wavefunctions**|Luca Thiede et al.|[2602.20232](http://arxiv.org/abs/2602.20232)|[md](abstracts/2602.20232.md)|
-|**2026-02-19**|**El Agente Sólido: A New Age(nt) for Solid State Simulations**|Sai Govind Hari Kumar et al.|[2602.17886](http://arxiv.org/abs/2602.17886)|[md](abstracts/2602.17886.md)|
-|**2026-02-19**|**El Agente Gráfico: Structured Execution Graphs for Scientific Agents**|Jiaru Bai et al.|[2602.17902](http://arxiv.org/abs/2602.17902)|[md](abstracts/2602.17902.md)|
-|**2026-01-24**|**ELECTRA: A Cartesian Network for 3D Charge Density Prediction with Floating Orbitals**|Jonas Elsborg et al.|[2503.08305](http://arxiv.org/abs/2503.08305)|[md](abstracts/2503.08305.md)|
-|**2026-01-19**|**MATTERIX: toward a digital twin for robotics-assisted chemistry laboratory automation**|Kourosh Darvish et al.|[2601.13232](http://arxiv.org/abs/2601.13232)|[md](abstracts/2601.13232.md)|
-|**2025-10-08**|**RAISE: A self-driving laboratory for interfacial property formulation discovery**|Mohammad Nazeri et al.|[2510.06546](http://arxiv.org/abs/2510.06546)|[md](abstracts/2510.06546.md)|
-|**2025-09-10**|**DEQuify your force field: More efficient simulations using deep equilibrium models**|Andreas Burger et al.|[2509.08734](http://arxiv.org/abs/2509.08734)|[md](abstracts/2509.08734.md)|
-|**2025-08-15**|**The Rise of Generative AI for Metal-Organic Framework Design and Synthesis**|Chenru Duan et al.|[2508.13197](http://arxiv.org/abs/2508.13197)|[md](abstracts/2508.13197.md)|
-|**2025-01-30**|**A tomographic interpretation of structure-property relations for materials discovery**|Raul Ortega-Ochoa et al.|[2501.18163](http://arxiv.org/abs/2501.18163)|[md](abstracts/2501.18163.md)|
-|**2025-01-07**|**ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization**|Kourosh Darvish et al.|[2401.06949](http://arxiv.org/abs/2401.06949)|[md](abstracts/2401.06949.md)|
-|**2024-10-11**|**Ranking over Regression for Bayesian Optimization and Molecule Selection**|Gary Tom et al.|[2410.09290](http://arxiv.org/abs/2410.09290)|[md](abstracts/2410.09290.md)|
-
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
-
 ## via:author-whitelist:Open Catalyst, ML for catalysis
 
 |Publish Date|Title|Authors|arXiv|Abstract|
@@ -576,6 +557,24 @@
 |---|---|---|---|---|
 |**2025-08-08**|**Learning to control inexact Benders decomposition via reinforcement learning**|Zhe Li et al.|[2508.06700](http://arxiv.org/abs/2508.06700)|[md](abstracts/2508.06700.md)|
 |**2024-12-24**|**Accelerating process control and optimization via machine learning: A review**|Ilias Mitrai et al.|[2412.18529](http://arxiv.org/abs/2412.18529)|[md](abstracts/2412.18529.md)|
+
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+
+## via:author-whitelist:autonomous discovery, self-driving labs
+
+|Publish Date|Title|Authors|arXiv|Abstract|
+|---|---|---|---|---|
+|**2026-04-19**|**EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion-Transformer Architecture**|Seunghee Han et al.|[2511.03122](http://arxiv.org/abs/2511.03122)|[md](abstracts/2511.03122.md)|
+|**2026-02-23**|**Coupled Cluster con MōLe: Molecular Orbital Learning for Neural Wavefunctions**|Luca Thiede et al.|[2602.20232](http://arxiv.org/abs/2602.20232)|[md](abstracts/2602.20232.md)|
+|**2026-02-19**|**El Agente Sólido: A New Age(nt) for Solid State Simulations**|Sai Govind Hari Kumar et al.|[2602.17886](http://arxiv.org/abs/2602.17886)|[md](abstracts/2602.17886.md)|
+|**2026-02-19**|**El Agente Gráfico: Structured Execution Graphs for Scientific Agents**|Jiaru Bai et al.|[2602.17902](http://arxiv.org/abs/2602.17902)|[md](abstracts/2602.17902.md)|
+|**2026-01-24**|**ELECTRA: A Cartesian Network for 3D Charge Density Prediction with Floating Orbitals**|Jonas Elsborg et al.|[2503.08305](http://arxiv.org/abs/2503.08305)|[md](abstracts/2503.08305.md)|
+|**2026-01-19**|**MATTERIX: toward a digital twin for robotics-assisted chemistry laboratory automation**|Kourosh Darvish et al.|[2601.13232](http://arxiv.org/abs/2601.13232)|[md](abstracts/2601.13232.md)|
+|**2025-10-08**|**RAISE: A self-driving laboratory for interfacial property formulation discovery**|Mohammad Nazeri et al.|[2510.06546](http://arxiv.org/abs/2510.06546)|[md](abstracts/2510.06546.md)|
+|**2025-09-10**|**DEQuify your force field: More efficient simulations using deep equilibrium models**|Andreas Burger et al.|[2509.08734](http://arxiv.org/abs/2509.08734)|[md](abstracts/2509.08734.md)|
+|**2025-08-15**|**The Rise of Generative AI for Metal-Organic Framework Design and Synthesis**|Chenru Duan et al.|[2508.13197](http://arxiv.org/abs/2508.13197)|[md](abstracts/2508.13197.md)|
+|**2025-01-30**|**A tomographic interpretation of structure-property relations for materials discovery**|Raul Ortega-Ochoa et al.|[2501.18163](http://arxiv.org/abs/2501.18163)|[md](abstracts/2501.18163.md)|
+|**2025-01-07**|**ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization**|Kourosh Darvish et al.|[2401.06949](http://arxiv.org/abs/2401.06949)|[md](abstracts/2401.06949.md)|
 
 <p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 

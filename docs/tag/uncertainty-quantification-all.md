@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>uncertainty-quantification — all</h1>
-  <span class="paper-count">60 papers</span>
+  <span class="paper-count">57 papers</span>
   <nav class="window-nav"><a href="uncertainty-quantification-7d.html">7d</a> <a href="uncertainty-quantification-30d.html">30d</a> <a href="uncertainty-quantification-90d.html">90d</a> <a href="uncertainty-quantification-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -356,23 +356,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.08776.html">Bayesian optimized deep ensemble for uncertainty quantification of deep neural networks: a system safety case study on sodium fast reactor thermal stratification modeling</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="cfd-all.html">cfd</a></div></td>
 <td>Zaid Abulawi et al.</td>
 <td><a href="http://arxiv.org/abs/2412.08776">2412.08776</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13228.html">From PINNs to PIKANs: Recent Advances in Physics-Informed Machine Learning</a></div><div class="paper-tags"><a href="chemical-engineering-all.html">chemical-engineering</a> · <a href="heat-transfer-all.html">heat-transfer</a> · <a href="physics-informed-ml-all.html">physics-informed-ml</a> · <a href="scientific-machine-learning-all.html">scientific-machine-learning</a></div></td>
-<td>Juan Diego Toscano et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13228">2410.13228</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03329.html">An Integrated Framework for Uncertainty Quantification in High Temperature Gas Cooled Reactors using the HCP Time-dependent Multiphysics code and Dakota toolkit</a></div></td>
-<td>W. Osman et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03329">2411.03329</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01522.html">Uncertainty quantification in neutron and gamma time correlation measurements</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a> · <a href="surrogate-modeling-all.html">surrogate-modeling</a></div></td>
-<td>Paul Lartaud et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01522">2410.01522</a></td>
 </tr>
 </tbody></table>

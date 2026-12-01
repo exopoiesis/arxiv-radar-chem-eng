@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>heterogeneous-catalysis — all</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="heterogeneous-catalysis-7d.html">7d</a> <a href="heterogeneous-catalysis-30d.html">30d</a> <a href="heterogeneous-catalysis-90d.html">90d</a> <a href="heterogeneous-catalysis-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00720.html">Machine Learning Potentials for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Amir Omranpour et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00720">2411.00720</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01213.html">A versatile machine learning workflow for high-throughput analysis of supported metal catalyst particles</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a> · <a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Arda Genc et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01213">2410.01213</a></td>
 </tr>
 </tbody></table>

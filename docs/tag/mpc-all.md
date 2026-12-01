@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mpc — all</h1>
-  <span class="paper-count">84 papers</span>
+  <span class="paper-count">82 papers</span>
   <nav class="window-nav"><a href="mpc-7d.html">7d</a> <a href="mpc-30d.html">30d</a> <a href="mpc-90d.html">90d</a> <a href="mpc-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -506,17 +506,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22093.html">PC-Gym: Benchmark Environments For Process Control Problems</a></div><div class="paper-tags"><a href="chemical-engineering-all.html">chemical-engineering</a> · <a href="crystallization-all.html">crystallization</a> · <a href="process-control-all.html">process-control</a> · <a href="process-systems-engineering-all.html">process-systems-engineering</a></div></td>
 <td>Maximilian Bloor et al.</td>
 <td><a href="http://arxiv.org/abs/2410.22093">2410.22093</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19661.html">Experimental implementation of an economic model predictive control for froth flotation</a></div><div class="paper-tags"><a href="economic-mpc-all.html">economic-mpc</a> · <a href="optimal-control-all.html">optimal-control</a> · <a href="separations-all.html">separations</a></div></td>
-<td>Paulina Quintanilla et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19661">2410.19661</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12398.html">Robust model predictive control for large-scale distributed parameter systems under uncertainty</a></div><div class="paper-tags"><a href="packed-bed-all.html">packed-bed</a></div></td>
-<td>Min Tao et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12398">2410.12398</a></td>
 </tr>
 </tbody></table>

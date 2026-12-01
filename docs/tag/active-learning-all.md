@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>active-learning — all</h1>
-  <span class="paper-count">53 papers</span>
+  <span class="paper-count">51 papers</span>
   <nav class="window-nav"><a href="active-learning-7d.html">7d</a> <a href="active-learning-30d.html">30d</a> <a href="active-learning-90d.html">90d</a> <a href="active-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -320,17 +320,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16330.html">A constant potential reactor framework for electrochemical reaction simulations</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="dft-all.html">dft</a> · <a href="electrochemical-systems-all.html">electrochemical-systems</a> · <a href="hydrogen-evolution-all.html">hydrogen-evolution</a></div></td>
 <td>Letian Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2411.16330">2411.16330</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03484.html">Accelerating Structure Prediction of Molecular Crystals using Actively Trained Moment Tensor Potential</a></div></td>
-<td>Nikita Rybin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03484">2410.03484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01522.html">Uncertainty quantification in neutron and gamma time correlation measurements</a></div><div class="paper-tags"><a href="surrogate-modeling-all.html">surrogate-modeling</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Paul Lartaud et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01522">2410.01522</a></td>
 </tr>
 </tbody></table>

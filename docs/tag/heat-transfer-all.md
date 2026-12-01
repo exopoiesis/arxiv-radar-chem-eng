@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>heat-transfer — all</h1>
-  <span class="paper-count">52 papers</span>
+  <span class="paper-count">51 papers</span>
   <nav class="window-nav"><a href="heat-transfer-7d.html">7d</a> <a href="heat-transfer-30d.html">30d</a> <a href="heat-transfer-90d.html">90d</a> <a href="heat-transfer-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -320,11 +320,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10048.html">Physics-informed neural networks need a physicist to be accurate: the case of mass and heat transport in Fischer-Tropsch catalyst particles</a></div><div class="paper-tags"><a href="physics-informed-ml-all.html">physics-informed-ml</a></div></td>
 <td>Tymofii Nikolaienko et al.</td>
 <td><a href="http://arxiv.org/abs/2411.10048">2411.10048</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13228.html">From PINNs to PIKANs: Recent Advances in Physics-Informed Machine Learning</a></div><div class="paper-tags"><a href="chemical-engineering-all.html">chemical-engineering</a> · <a href="physics-informed-ml-all.html">physics-informed-ml</a> · <a href="scientific-machine-learning-all.html">scientific-machine-learning</a> · <a href="uncertainty-quantification-all.html">uncertainty-quantification</a></div></td>
-<td>Juan Diego Toscano et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13228">2410.13228</a></td>
 </tr>
 </tbody></table>

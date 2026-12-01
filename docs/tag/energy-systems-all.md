@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>energy-systems — all</h1>
-  <span class="paper-count">41 papers</span>
+  <span class="paper-count">39 papers</span>
   <nav class="window-nav"><a href="energy-systems-7d.html">7d</a> <a href="energy-systems-30d.html">30d</a> <a href="energy-systems-90d.html">90d</a> <a href="energy-systems-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -248,17 +248,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12935.html">Improving Low-Fidelity Models of Li-ion Batteries via Hybrid Sparse Identification of Nonlinear Dynamics</a></div><div class="paper-tags"><a href="battery-modeling-all.html">battery-modeling</a></div></td>
 <td>Samuel Filgueira da Silva et al.</td>
 <td><a href="http://arxiv.org/abs/2411.12935">2411.12935</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15151.html">A Comparative Analysis of Nigeria&#x27;s Power Sector with and without Grid-Scale Storage: Future Implications for Emission and Renewable Energy Integration</a></div><div class="paper-tags"><a href="bayesian-inference-all.html">bayesian-inference</a> · <a href="energy-storage-all.html">energy-storage</a></div></td>
-<td>Stanley Eshiemogie et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15151">2410.15151</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14347.html">A Scientific Machine Learning Approach for Predicting and Forecasting Battery Degradation in Electric Vehicles</a></div><div class="paper-tags"><a href="scientific-machine-learning-all.html">scientific-machine-learning</a></div></td>
-<td>Sharv Murgai et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14347">2410.14347</a></td>
 </tr>
 </tbody></table>
