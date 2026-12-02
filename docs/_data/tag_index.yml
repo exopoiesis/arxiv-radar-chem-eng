@@ -3,26 +3,26 @@
   count: 8
   total: 171
   group: reactions
+- name: large-language-models
+  count: 7
+  total: 131
+  group: architectures
 - name: bayesian-inference
   count: 6
   total: 67
   group: methods
-- name: large-language-models
-  count: 6
-  total: 130
-  group: architectures
 - name: adsorption
   count: 5
   total: 104
   group: separations
-- name: cfd
-  count: 5
-  total: 99
-  group: fluids
 - name: gaussian-process
   count: 5
   total: 66
   group: methods
+- name: cfd
+  count: 4
+  total: 99
+  group: fluids
 - name: chemical-engineering
   count: 4
   total: 117
@@ -51,10 +51,6 @@
   count: 3
   total: 47
   group: separations
-- name: electrochemical-systems
-  count: 3
-  total: 69
-  group: energy
 - name: fault-detection
   count: 3
   total: 23
@@ -67,10 +63,10 @@
   count: 3
   total: 68
   group: separations
-- name: electrocatalysis
+- name: electrochemical-systems
   count: 2
-  total: 15
-  group: reactions
+  total: 69
+  group: energy
 - name: energy-systems
   count: 2
   total: 39
@@ -119,10 +115,10 @@
   count: 1
   total: 49
   group: monitoring
-- name: electrolysis
+- name: electrocatalysis
   count: 1
-  total: 22
-  group: energy
+  total: 15
+  group: reactions
 - name: flow-reactors
   count: 1
   total: 7
@@ -231,6 +227,10 @@
   count: 0
   total: 10
   group: control
+- name: electrolysis
+  count: 0
+  total: 22
+  group: energy
 - name: experimental-design
   count: 0
   total: 20

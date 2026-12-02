@@ -1,0 +1,30 @@
+{
+ "2612.01886": {
+  "abstract": "Elucidating chemical reaction mechanisms and predicting selectivity from first principles requires systematic exploration of reactant conformations, transition states, and intermediates on complex potential energy surfaces, coupled with dynamic revision of hypotheses from computational feedback. Here we introduce CoRAgent (Computational Research Agent), a large language model (LLM)-driven framework for autonomous mechanistic investigation. Guided by structured Research Memory, the LLM proposes and refines hypotheses, invokes quantum chemical software via modular Scientific Skills, and automatically verifies stationary-point character, reaction-path connectivity, and electronic-state consistency to plan subsequent calculations. We evaluate CoRAgent on three complementary benchmarks: the multi-orientation concerted Diels-Alder cycloaddition of 1,3-butadiene and propene (DA001), the stepwise cycloaddition of BF$_3$-activated benzofuran-3-carbaldehyde with 1,3-dimethoxybutadiene featuring a shallow-well zwitterionic intermediate and functional-dependent rate-determining transition state (DA002), and the spin-state competition between triplet hydrogen-atom transfer (HAT) and singlet C-O coupling of a $β$-keto carbon radical with $\\mathrm{HO_2\\bullet}$ (H001). At the M06-2X/6-31G(d,p) level, CoRAgent autonomously executes pathway localization, competitive-mechanism elimination, and electronic-structure diagnostics across all three systems. Independent runs driven by two distinct LLM models recover identical stationary-point topologies with relative electronic energy differences below $0.1\\ \\mathrm{kcal\\ mol^{-1}}$ along the primary pathways, establishing a reproducible paradigm for autonomous mechanistic exploration.",
+  "authors": [
+   "Jihang Zhai",
+   "Yuhao Chen",
+   "Danyang Xiong",
+   "Yueqing Zhang",
+   "Yaru Shi",
+   "Lianrui Hu",
+   "Xiao He"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Jihang Zhai",
+  "pdf_url": "http://arxiv.org/pdf/2612.01886",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "large-language-models"
+  ],
+  "title": "CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference",
+  "topics": [
+   "Reaction Engineering & Kinetics"
+  ],
+  "updated": "2026-12-01"
+ }
+}

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>carbon-capture — 360d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">23 papers</span>
   <nav class="window-nav"><a href="carbon-capture-7d.html">7d</a> <a href="carbon-capture-30d.html">30d</a> <a href="carbon-capture-90d.html">90d</a> <strong>360d</strong> <a href="carbon-capture-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -152,11 +152,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.08410.html">A Deep-Learning Iterative Stacked Approach for Prediction of Reactive Dissolution in Porous Media</a></div></td>
 <td>Marcos Cirne et al.</td>
 <td><a href="http://arxiv.org/abs/2503.08410">2503.08410</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.12200.html">Integrating Macrostate Probability Distributions with Swing Adsorption Modeling for Binary/Ternary Gas Separation</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="process-design-360d.html">process-design</a> · <a href="process-modeling-360d.html">process-modeling</a> · <a href="separations-360d.html">separations</a></div></td>
-<td>Sunghyun Yoon et al.</td>
-<td><a href="http://arxiv.org/abs/2508.12200">2508.12200</a></td>
 </tr>
 </tbody></table>

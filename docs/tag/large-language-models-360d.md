@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01886.html">CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference</a></div></td>
+<td>Jihang Zhai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01886">2612.01886</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18140.html">Large Language Model-Empowered Intelligent Agent for Adaptive Fast-Charging Control of Lithium-Ion Batteries</a></div><div class="paper-tags"><a href="electrochemical-systems-360d.html">electrochemical-systems</a> · <a href="energy-systems-360d.html">energy-systems</a></div></td>
 <td>Joey Chan et al.</td>
@@ -506,11 +512,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07624.html">Time Series Foundation Models for Process Model Forecasting</a></div><div class="paper-tags"><a href="process-monitoring-360d.html">process-monitoring</a></div></td>
 <td>Yongbo Yu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.07624">2512.07624</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.16543.html">The Oracle and The Prism: A Decoupled and Efficient Framework for Generative Recommendation Explanation</a></div><div class="paper-tags"><a href="distillation-360d.html">distillation</a> · <a href="knowledge-distillation-360d.html">knowledge-distillation</a></div></td>
-<td>Jiaheng Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2511.16543">2511.16543</a></td>
 </tr>
 </tbody></table>

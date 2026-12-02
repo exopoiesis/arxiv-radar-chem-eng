@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>process-design — 360d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="process-design-7d.html">7d</a> <a href="process-design-30d.html">30d</a> <a href="process-design-90d.html">90d</a> <strong>360d</strong> <a href="process-design-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10457.html">Hybrid Physics-ML Model for Forward Osmosis Flux with Complete Uncertainty Quantification</a></div><div class="paper-tags"><a href="digital-twin-360d.html">digital-twin</a> · <a href="gaussian-process-360d.html">gaussian-process</a> · <a href="mass-transfer-360d.html">mass-transfer</a> · <a href="membrane-separation-360d.html">membrane-separation</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
 <td>Shiv Ratn et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10457">2512.10457</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.12200.html">Integrating Macrostate Probability Distributions with Swing Adsorption Modeling for Binary/Ternary Gas Separation</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="carbon-capture-360d.html">carbon-capture</a> · <a href="process-modeling-360d.html">process-modeling</a> · <a href="separations-360d.html">separations</a></div></td>
-<td>Sunghyun Yoon et al.</td>
-<td><a href="http://arxiv.org/abs/2508.12200">2508.12200</a></td>
 </tr>
 </tbody></table>

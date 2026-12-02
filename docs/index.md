@@ -5,15 +5,21 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-01._
+_Updated 2026-12-02._
 
-**1278** ChemE-relevant papers across **25** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1279** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.01886.html">CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
+<td>Jihang Zhai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01886">2612.01886</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32261.html">A quantum-inspired spiking variational autoencoder for robust anomaly detection at the LHC</a></div><div class="paper-tags"><a href="tag/anomaly-detection-30d.html">anomaly-detection</a></div></td>
@@ -187,11 +193,5 @@ _Updated 2026-12-01._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.15939.html">Atomistic simulations of electrochemical systems with machine learning potentials</a></div><div class="paper-tags"><a href="tag/electrocatalysis-30d.html">electrocatalysis</a></div></td>
 <td>Marialore Sulpizi et al.</td>
 <td><a href="http://arxiv.org/abs/2611.15939">2611.15939</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.13536.html">Adaptive catalyst discovery emerges from composable scientific intelligence</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/catalyst-design-30d.html">catalyst-design</a> · <a href="tag/photocatalysis-30d.html">photocatalysis</a></div></td>
-<td>Wentao Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13536">2611.13536</a></td>
 </tr>
 </tbody></table>
