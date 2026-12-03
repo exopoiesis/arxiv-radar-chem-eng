@@ -7,22 +7,18 @@
   count: 7
   total: 131
   group: architectures
-- name: bayesian-inference
-  count: 6
-  total: 67
-  group: methods
 - name: adsorption
   count: 5
   total: 104
   group: separations
+- name: bayesian-inference
+  count: 5
+  total: 67
+  group: methods
 - name: gaussian-process
   count: 5
   total: 66
   group: methods
-- name: cfd
-  count: 4
-  total: 99
-  group: fluids
 - name: chemical-engineering
   count: 4
   total: 117
@@ -31,10 +27,6 @@
   count: 4
   total: 133
   group: materials
-- name: energy-storage
-  count: 4
-  total: 158
-  group: energy
 - name: mpc
   count: 4
   total: 82
@@ -47,10 +39,18 @@
   count: 3
   total: 31
   group: reactions
+- name: cfd
+  count: 3
+  total: 99
+  group: fluids
 - name: distillation
   count: 3
   total: 47
   group: separations
+- name: energy-storage
+  count: 3
+  total: 158
+  group: energy
 - name: fault-detection
   count: 3
   total: 23
@@ -79,6 +79,10 @@
   count: 2
   total: 46
   group: materials
+- name: optimal-control
+  count: 2
+  total: 39
+  group: control
 - name: process-monitoring
   count: 2
   total: 19
@@ -95,10 +99,6 @@
   count: 2
   total: 94
   group: modeling
-- name: turbulence-modeling
-  count: 2
-  total: 14
-  group: fluids
 - name: anomaly-detection
   count: 1
   total: 19
@@ -123,10 +123,6 @@
   count: 1
   total: 7
   group: reactions
-- name: heat-transfer
-  count: 1
-  total: 51
-  group: transport
 - name: knowledge-distillation
   count: 1
   total: 58
@@ -143,18 +139,10 @@
   count: 1
   total: 37
   group: separations
-- name: optimal-control
-  count: 1
-  total: 38
-  group: control
 - name: photocatalysis
   count: 1
   total: 10
   group: reactions
-- name: physics-informed-ml
-  count: 1
-  total: 49
-  group: methods
 - name: pressure-swing-adsorption
   count: 1
   total: 2
@@ -167,10 +155,10 @@
   count: 1
   total: 32
   group: modeling
-- name: transport-phenomena
+- name: turbulence-modeling
   count: 1
-  total: 12
-  group: transport
+  total: 14
+  group: fluids
 - name: uncertainty-quantification
   count: 1
   total: 57
@@ -255,6 +243,10 @@
   count: 0
   total: 33
   group: architectures
+- name: heat-transfer
+  count: 0
+  total: 51
+  group: transport
 - name: heterogeneous-catalysis
   count: 0
   total: 17
@@ -303,6 +295,10 @@
   count: 0
   total: 2
   group: reactions
+- name: physics-informed-ml
+  count: 0
+  total: 49
+  group: methods
 - name: porous-materials
   count: 0
   total: 8
@@ -371,3 +367,7 @@
   count: 0
   total: 20
   group: architectures
+- name: transport-phenomena
+  count: 0
+  total: 12
+  group: transport

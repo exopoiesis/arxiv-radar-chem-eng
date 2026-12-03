@@ -5,15 +5,21 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-02._
+_Updated 2026-12-03._
 
-**1279** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1280** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04132.html">Optimal tacking maneuvers of sail membranes</a></div><div class="paper-tags"><a href="tag/optimal-control-30d.html">optimal-control</a></div></td>
+<td>Silas Alben et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04132">2612.04132</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.01886.html">CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
@@ -187,11 +193,5 @@ _Updated 2026-12-02._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.17548.html">Mechanism-Level Chemical Reaction Simulation with Electron Bookkeeping Transformer</a></div></td>
 <td>Sarah Cao et al.</td>
 <td><a href="http://arxiv.org/abs/2611.17548">2611.17548</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.15939.html">Atomistic simulations of electrochemical systems with machine learning potentials</a></div><div class="paper-tags"><a href="tag/electrocatalysis-30d.html">electrocatalysis</a></div></td>
-<td>Marialore Sulpizi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15939">2611.15939</a></td>
 </tr>
 </tbody></table>

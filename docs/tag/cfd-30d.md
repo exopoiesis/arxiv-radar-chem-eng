@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>cfd — 30d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><a href="cfd-7d.html">7d</a> <strong>30d</strong> <a href="cfd-90d.html">90d</a> <a href="cfd-360d.html">360d</a> <a href="cfd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,11 +32,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13063.html">Numerical Investigations on Bitumen Liberation from Oil Sands Lump</a></div><div class="paper-tags"><a href="chemical-engineering-30d.html">chemical-engineering</a></div></td>
 <td>Mohammadhossein Golchin et al.</td>
 <td><a href="http://arxiv.org/abs/2611.13063">2611.13063</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03210.html">CFD-driven symbolic regression of RANS transition models</a></div><div class="paper-tags"><a href="heat-transfer-30d.html">heat-transfer</a> · <a href="turbulence-modeling-30d.html">turbulence-modeling</a></div></td>
-<td>Louenas Zemmour et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03210">2611.03210</a></td>
 </tr>
 </tbody></table>
