@@ -5,15 +5,33 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-03._
+_Updated 2026-12-04._
 
-**1280** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1283** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05340.html">MechParser: A Vision-Language Framework for Parsing Chemical Reaction Mechanism Diagrams</a></div><div class="paper-tags"><a href="tag/process-modeling-30d.html">process-modeling</a></div></td>
+<td>Yufan Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05340">2612.05340</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/metal-organic-frameworks-30d.html">metal-organic-frameworks</a></div></td>
+<td>Nancy Semwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05888.html">Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Harveen Kaur et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05888">2612.05888</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04132.html">Optimal tacking maneuvers of sail membranes</a></div><div class="paper-tags"><a href="tag/optimal-control-30d.html">optimal-control</a></div></td>
@@ -175,23 +193,5 @@ _Updated 2026-12-03._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.16535.html">Bulk CMSX-4 Single-Crystal Builds via Laser-Directed Energy Deposition: Epitaxial Stability and Microstructure Evolution</a></div><div class="paper-tags"><a href="tag/crystallization-30d.html">crystallization</a> · <a href="tag/process-control-30d.html">process-control</a></div></td>
 <td>Divya Nalajala et al.</td>
 <td><a href="http://arxiv.org/abs/2611.16535">2611.16535</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.16587.html">Small-angle scattering reveals heterogeneous nanoparticle size distributions through Bayesian inference</a></div><div class="paper-tags"><a href="tag/bayesian-inference-30d.html">bayesian-inference</a> · <a href="tag/catalysis-30d.html">catalysis</a></div></td>
-<td>Songhao Yin et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16587">2611.16587</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.16699.html">Energy system device sizing under closed-loop operation with imperfect forecasts</a></div><div class="paper-tags"><a href="tag/energy-systems-30d.html">energy-systems</a> · <a href="tag/mpc-30d.html">mpc</a></div></td>
-<td>Cara Koepele et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16699">2611.16699</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.17548.html">Mechanism-Level Chemical Reaction Simulation with Electron Bookkeeping Transformer</a></div></td>
-<td>Sarah Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17548">2611.17548</a></td>
 </tr>
 </tbody></table>

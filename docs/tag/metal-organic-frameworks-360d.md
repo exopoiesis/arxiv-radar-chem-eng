@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="dft-360d.html">dft</a></div></td>
+<td>Nancy Semwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-06</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09880.html">ZeoBench: A Benchmark for Self-Supervised Learning on 3D Zeolite Representations</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="separations-360d.html">separations</a> · <a href="zeolites-360d.html">zeolites</a></div></td>
 <td>Aaron Sun et al.</td>
@@ -146,11 +152,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.09285.html">Enhancing Spatial Reasoning in Large Language Models for Metal-Organic Frameworks Structure Prediction</a></div><div class="paper-tags"><a href="carbon-capture-360d.html">carbon-capture</a> · <a href="generative-models-360d.html">generative-models</a> · <a href="large-language-models-360d.html">large-language-models</a></div></td>
 <td>Mianzhi Pan et al.</td>
 <td><a href="http://arxiv.org/abs/2601.09285">2601.09285</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07724.html">The Native Spiking Microarchitecture: From Iontronic Primitives to Bit-Exact FP8 Arithmetic</a></div></td>
-<td>Zhengzheng Tang</td>
-<td><a href="http://arxiv.org/abs/2512.07724">2512.07724</a></td>
 </tr>
 </tbody></table>

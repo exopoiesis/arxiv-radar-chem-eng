@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>bayesian-inference — 30d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><a href="bayesian-inference-7d.html">7d</a> <strong>30d</strong> <a href="bayesian-inference-90d.html">90d</a> <a href="bayesian-inference-360d.html">360d</a> <a href="bayesian-inference-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -38,11 +38,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12958.html">Embodied Science Agents: Making Embodied Experimental Design Learnable</a></div><div class="paper-tags"><a href="wastewater-treatment-30d.html">wastewater-treatment</a></div></td>
 <td>Yihang Che et al.</td>
 <td><a href="http://arxiv.org/abs/2611.12958">2611.12958</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05605.html">Transport along Local Annealing Paths: Wasserstein Geometry and Multimodal Sampling</a></div><div class="paper-tags"><a href="mass-transfer-30d.html">mass-transfer</a></div></td>
-<td>Han Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.05605">2611.05605</a></td>
 </tr>
 </tbody></table>

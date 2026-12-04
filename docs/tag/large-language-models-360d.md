@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05888.html">Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Harveen Kaur et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05888">2612.05888</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01886.html">CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference</a></div></td>
 <td>Jihang Zhai et al.</td>
@@ -506,11 +512,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.26898.html">Integrating Ontologies with Large Language Models for Enhanced Control Systems in Chemical Engineering</a></div><div class="paper-tags"><a href="chemical-engineering-360d.html">chemical-engineering</a> · <a href="process-control-360d.html">process-control</a></div></td>
 <td>Crystal Su et al.</td>
 <td><a href="http://arxiv.org/abs/2510.26898">2510.26898</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07624.html">Time Series Foundation Models for Process Model Forecasting</a></div><div class="paper-tags"><a href="process-monitoring-360d.html">process-monitoring</a></div></td>
-<td>Yongbo Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07624">2512.07624</a></td>
 </tr>
 </tbody></table>
