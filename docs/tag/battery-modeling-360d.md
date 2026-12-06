@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>battery-modeling — 360d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="battery-modeling-7d.html">7d</a> <a href="battery-modeling-30d.html">30d</a> <a href="battery-modeling-90d.html">90d</a> <strong>360d</strong> <a href="battery-modeling-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.17983.html">Data-driven nonparametric Li-ion battery ageing model aiming at learning from real operation data -- Part B: Cycling operation</a></div><div class="paper-tags"><a href="electrochemical-systems-360d.html">electrochemical-systems</a> · <a href="gaussian-process-360d.html">gaussian-process</a></div></td>
 <td>Lucu M. et al.</td>
 <td><a href="http://arxiv.org/abs/2601.17983">2601.17983</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10055.html">A Primer on Bayesian Parameter Estimation and Model Selection for Battery Simulators</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a> · <a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Yannick Kuhn et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10055">2512.10055</a></td>
 </tr>
 </tbody></table>
