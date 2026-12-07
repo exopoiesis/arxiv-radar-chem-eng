@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mass-transfer — 360d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><a href="mass-transfer-7d.html">7d</a> <a href="mass-transfer-30d.html">30d</a> <a href="mass-transfer-90d.html">90d</a> <strong>360d</strong> <a href="mass-transfer-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -50,11 +50,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.09750.html">Comprehensive Study of 3D Liquid Flow Fields in Additive Manufactured Structures for SMART Reactors Using Large-Scale Vertical Magnetic Resonance Imaging and Computational Fluid Dynamics</a></div><div class="paper-tags"><a href="cfd-360d.html">cfd</a> · <a href="chemical-engineering-360d.html">chemical-engineering</a> · <a href="porous-materials-360d.html">porous-materials</a></div></td>
 <td>Timo Merbach et al.</td>
 <td><a href="http://arxiv.org/abs/2602.09750">2602.09750</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10457.html">Hybrid Physics-ML Model for Forward Osmosis Flux with Complete Uncertainty Quantification</a></div><div class="paper-tags"><a href="digital-twin-360d.html">digital-twin</a> · <a href="gaussian-process-360d.html">gaussian-process</a> · <a href="membrane-separation-360d.html">membrane-separation</a> · <a href="process-design-360d.html">process-design</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Shiv Ratn et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10457">2512.10457</a></td>
 </tr>
 </tbody></table>

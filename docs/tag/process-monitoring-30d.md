@@ -16,9 +16,9 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09141.html">Circuit Theory-Informed AI for Condition Monitoring in Power Electronics</a></div></td>
-<td>Yubo Song et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09141">2611.09141</a></td>
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07162.html">Large DRT Model: Brute-Force Deconvolution of Impedance Spectra</a></div><div class="paper-tags"><a href="electrochemical-systems-30d.html">electrochemical-systems</a> · <a href="electrolysis-30d.html">electrolysis</a> · <a href="fuel-cells-30d.html">fuel-cells</a></div></td>
+<td>Pavle Boškoski et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07162">2612.07162</a></td>
 </tr>
 </tbody></table>

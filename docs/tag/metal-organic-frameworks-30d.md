@@ -16,15 +16,15 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07458.html">Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential</a></div><div class="paper-tags"><a href="gas-separation-30d.html">gas-separation</a></div></td>
+<td>Sunghyun Yoon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07458">2612.07458</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a> · <a href="dft-30d.html">dft</a></div></td>
 <td>Nancy Semwal et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09880.html">ZeoBench: A Benchmark for Self-Supervised Learning on 3D Zeolite Representations</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a> · <a href="catalysis-30d.html">catalysis</a> · <a href="materials-discovery-30d.html">materials-discovery</a> · <a href="separations-30d.html">separations</a> · <a href="zeolites-30d.html">zeolites</a></div></td>
-<td>Aaron Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09880">2611.09880</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>digital-twin — 360d</h1>
-  <span class="paper-count">22 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="digital-twin-7d.html">7d</a> <a href="digital-twin-30d.html">30d</a> <a href="digital-twin-90d.html">90d</a> <strong>360d</strong> <a href="digital-twin-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -140,11 +140,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20075.html">Gauge-Invariant Long-Wavelength TDDFT Without Empty States: From Polarizability to Kubo Conductivity Across Heterogeneous Materials</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a></div></td>
 <td>Christian Tantardini et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20075">2512.20075</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10457.html">Hybrid Physics-ML Model for Forward Osmosis Flux with Complete Uncertainty Quantification</a></div><div class="paper-tags"><a href="gaussian-process-360d.html">gaussian-process</a> · <a href="mass-transfer-360d.html">mass-transfer</a> · <a href="membrane-separation-360d.html">membrane-separation</a> · <a href="process-design-360d.html">process-design</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Shiv Ratn et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10457">2512.10457</a></td>
 </tr>
 </tbody></table>

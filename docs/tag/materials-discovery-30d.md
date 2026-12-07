@@ -16,15 +16,15 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06549.html">Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts</a></div><div class="paper-tags"><a href="catalysis-30d.html">catalysis</a> · <a href="dft-30d.html">dft</a></div></td>
+<td>Jianan Nie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06549">2612.06549</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22013.html">Weight-Space Programming for Materials Science</a></div><div class="paper-tags"><a href="bayesian-inference-30d.html">bayesian-inference</a> · <a href="gaussian-process-30d.html">gaussian-process</a></div></td>
 <td>Sk Md Ahnaf Akif Alvi et al.</td>
 <td><a href="http://arxiv.org/abs/2611.22013">2611.22013</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09880.html">ZeoBench: A Benchmark for Self-Supervised Learning on 3D Zeolite Representations</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a> · <a href="catalysis-30d.html">catalysis</a> · <a href="metal-organic-frameworks-30d.html">metal-organic-frameworks</a> · <a href="separations-30d.html">separations</a> · <a href="zeolites-30d.html">zeolites</a></div></td>
-<td>Aaron Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09880">2611.09880</a></td>
 </tr>
 </tbody></table>

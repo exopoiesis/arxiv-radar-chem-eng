@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>process-design — 360d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">16 papers</span>
   <nav class="window-nav"><a href="process-design-7d.html">7d</a> <a href="process-design-30d.html">30d</a> <a href="process-design-90d.html">90d</a> <strong>360d</strong> <a href="process-design-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -110,11 +110,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03702.html">A Chromatographic Process Design and Optimization Platform Powered by Large Language Models: A Case Application on Extract of Ginkgo Biloba Leaf</a></div><div class="paper-tags"><a href="chromatography-360d.html">chromatography</a> · <a href="experimental-design-360d.html">experimental-design</a> · <a href="large-language-models-360d.html">large-language-models</a></div></td>
 <td>Zhilong Tang et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03702">2601.03702</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10457.html">Hybrid Physics-ML Model for Forward Osmosis Flux with Complete Uncertainty Quantification</a></div><div class="paper-tags"><a href="digital-twin-360d.html">digital-twin</a> · <a href="gaussian-process-360d.html">gaussian-process</a> · <a href="mass-transfer-360d.html">mass-transfer</a> · <a href="membrane-separation-360d.html">membrane-separation</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Shiv Ratn et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10457">2512.10457</a></td>
 </tr>
 </tbody></table>

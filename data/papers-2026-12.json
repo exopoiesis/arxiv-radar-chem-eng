@@ -134,5 +134,221 @@
    "Separation Processes & Transport Phenomena"
   ],
   "updated": "2026-12-03"
+ },
+ "2612.06514": {
+  "abstract": "Optical refractive index sensors are widely used in fields such as biomedical diagnostics, environmental monitoring, and industrial process control. These sensors often rely on reflectivity measurements at isotropic dielectric interfaces, but their performance can be limited in applications requiring high sensitivity or differential measurements. This study explores one of the principal planes of uniaxial crystals to enhance the performance of optical sensors by leveraging their birefringent properties, which introduce polarization-dependent reflection coefficients. Analytical expressions for reflection coefficients and total reflection critical angles were deduced for ordinary and extraordinary modes, and numerical analysis was performed to analyze the sensitivity as a function of the angle of incidence and the refractive index. Results demonstrate that uniaxial crystals, such as calcite, exhibit significant advantages over isotropic materials, including improved noise reduction through differential sensing. This work establishes a theoretical framework for developing highly sensitive and versatile optical sensors based on uniaxial-isotropic interfaces.",
+  "authors": [
+   "German E. Caro",
+   "Francisco E. Veiras",
+   "Liliana I. Perez",
+   "Eduardo O. Acosta"
+  ],
+  "categories": [
+   "physics.optics"
+  ],
+  "comment": "14 pages, 7 figures, 1 table",
+  "first_author": "German E. Caro",
+  "pdf_url": "http://arxiv.org/pdf/2612.06514",
+  "primary_category": "physics.optics",
+  "published": "2026-12-03",
+  "tags": [
+   "process-control"
+  ],
+  "title": "Enhancing Sensitivity of Optical Refractive Index Sensors Using Uniaxial Crystals",
+  "topics": [
+   "Process Control & Optimization"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06549": {
+  "abstract": "Crystal property prediction is essential for accelerating materials discovery in energy, catalysis, and electronics. Despite significant progress, most recent approaches use single-task learning (STL), training one model per property. The cost of characterizing a material thus scales linearly with the number of properties, and the physical coupling among properties is ignored. Multi-task learning (MTL) is the principled alternative, yet it has not been systematically explored for crystalline materials. To the best of our knowledge, we present the first systematic study of MTL for crystal multi-property prediction, covering representative scalarization, gradient-manipulation, and Mixture-of-Experts (MoE) methods on three major benchmarks (SNUMAT, JARVIS-DFT, and Materials Project) spanning 18 properties. Our study reveals a pronounced efficiency-performance trade-off among existing MTL methods. Scalarization methods do not perform reliably across datasets, while gradient-manipulation methods incur substantial computational costs without consistently achieving better accuracy. MoE, although architecturally the best fit for scaling to many properties, underdelivers because its purely data-driven routing is blind to task relations. We analyze inter-property relationships from both physical-chemical principles and label-space correlations, and encode the resulting physical knowledge into MoE routing through a hierarchical grouping strategy. GroupMoE is a plug-and-play architecture that routes each property through a group-specific sub-MoE complemented by shared experts. It consistently outperforms the evaluated MTL methods across all three benchmarks, achieving the lowest overall performance degradation relative to STL, measured by $Δm\\%$ (1.92 on SNUMAT, 25.60 on JARVIS-DFT, and 35.99 on Materials Project), while training over $3\\times$ faster than separate per-property models.",
+  "authors": [
+   "Jianan Nie",
+   "Peiyao Xiao",
+   "Kaiyi Ji",
+   "Peng Gao"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Jianan Nie",
+  "pdf_url": "http://arxiv.org/pdf/2612.06549",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "catalysis",
+   "dft",
+   "materials-discovery"
+  ],
+  "title": "Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts",
+  "topics": [
+   "Separation Processes & Transport Phenomena"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06655": {
+  "abstract": "Machine learned interatomic potentials (MLIAPs) enable atomistic simulations at a fraction of the computational cost of DFT, but developing system-specific potentials has typically required curating dedicated training data. Here, we present a high-throughput workflow that trains MTPs directly from energy, force, and stress data obtained from the AFLOW database. Applying this approach to 276 binary inorganic compounds spanning cubic and hexagonal structures, we trained MTPs and used them to predict elastic constants, bulk and shear moduli, and Poisson's ratios, benchmarking against the AFLOW Automatic Elastic Library (AEL). The predicted bulk and shear moduli agree with AEL reference values with root-mean-squared errors below 34~GPa across all crystal classes, and Pearson and Spearman correlation coefficients between 0.75 and 0.95. To assess transferability beyond mechanical properties, the trained MTPs were refined via active learning and used to construct convex hulls for representative binary systems, reproducing AFLOW thermodynamic stability trends with mean absolute errors in formation energy below 75~meV/atom for low energy structures. Our study provides another example of how existing DFT databases can be repurposed to train MLIAPs for mechanical and thermodynamic property prediction at essentially no additional computational cost, with the trained potentials made publicly available as starting points for further active or continual learning.",
+  "authors": [
+   "Biswas Rijal",
+   "Josiah Roberts",
+   "Simon Divilov",
+   "Jon-Paul Maria",
+   "William G. Fahrenholz",
+   "Douglas E. Wolfe",
+   "Donald W. Brenner",
+   "Stefano Curtarolo",
+   "Eva Zurek"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Biswas Rijal",
+  "pdf_url": "http://arxiv.org/pdf/2612.06655",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "active-learning",
+   "dft"
+  ],
+  "title": "High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database",
+  "topics": [
+   "Uncertainty Quantification & Bayesian Methods"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06661": {
+  "abstract": "Bayesian optimisation (BO) can find better molecules and materials from fewer costly experiments, but it ignores what decades of chemical literature already know about which molecular features drive a target property. We propose Literature-Grounded Bayesian Optimisation (Literature-BO), which channels that published knowledge into the optimisation loop: a retrieval-augmented LLM mines a corpus for verified claims about which interpretable descriptors drive the target, and those claims reshape the GP kernel and, through a partition of the candidates whose influence the labelled data alone switch on, steer the acquisition rule along the descriptors the literature flags. Across three scarce, expensive-to-label domains (PFAS acute toxicity, polymer membrane CO2 permeability, and FreeSolv hydration free energy) and three local LLMs (Mistral-7B-Instruct, Llama-3.1-8B, Qwen2.5-3B), Literature-BO reaches the highest top-found property value on most of the benchmarks, clearly on the two where the fingerprint surrogate is signal-starved, and level with plain BO on the third, where every GP-based method already sits at the pool optimum. This holds under a strict scarcity constraint that prior LLM-in-BO methods break: obtaining one measured label can take days or weeks, yet existing approaches lean on many oracle queries or long in-context histories, exactly the resource that is unavailable when labels are scarce. Literature-BO's LLM never spends an oracle query; it acts only inside the surrogate and acquisition rule, so Literature-BO keeps exactly the label budget of plain BO. Every claim is kept faithful to a citable passage, so the domain knowledge that enters the loop is grounded and verifiable.",
+  "authors": [
+   "Onur Boyar",
+   "Lisa Hamada",
+   "Seiji Takeda"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "31 pages (including appendices), 6 figures, 11 tables",
+  "first_author": "Onur Boyar",
+  "pdf_url": "http://arxiv.org/pdf/2612.06661",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "bayesian-inference",
+   "large-language-models"
+  ],
+  "title": "Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery",
+  "topics": [
+   "Uncertainty Quantification & Bayesian Methods"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.06959": {
+  "abstract": "Text-queried universal sound separation has recently emerged as a flexible way to isolate target sound events from complex mixtures. In this paper, we evaluate ChainSep under a label-derived text-query setting, where event names from AudioSet and VGGSound are encoded by a text encoder and used as target queries. Existing query-based methods typically recover each event independently, overlooking the acoustic context that previously separated events may provide for later separation. Inspired by the human auditory system's tendency to parse sound in an ``easy-to-hard'' manner, we propose ChainSep, an iterative separation approach that first identifies an easy-to-hard order for the events using an audio event detection (AED) model, and then recovers the events sequentially. At each iteration, previously recovered events are aggregated into an audio-pool representation, which is used as contextual information to recover the next event. Extensive experiments on the AudioSet and VGGSound datasets demonstrate that ChainSep consistently outperforms strong baselines for 2~5 source mixtures. Moreover, ChainSep supports a query-free setting in which the events in the mixture are unknown. Further analysis confirms that the improvement is attributed to (1) the iterative separation process that follows the ``easy-to-hard'' principle, and (2) conditioning on aggregated acoustic contextual information. Source code and audio samples can be found at https://github.com/asip-cslt/chainsep.",
+  "authors": [
+   "Tianhao Wang",
+   "Xiaoxue Luo",
+   "Lantian Li",
+   "Dong Wang"
+  ],
+  "categories": [
+   "cs.SD"
+  ],
+  "comment": null,
+  "first_author": "Tianhao Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.06959",
+  "primary_category": "cs.SD",
+  "published": "2026-12-04",
+  "tags": [
+   "separations"
+  ],
+  "title": "ChainSep: Iterative Sound Separation by Leveraging Aggregated Acoustic Information",
+  "topics": [
+   "Separation Processes & Transport Phenomena"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07160": {
+  "abstract": "Battery energy storage systems (BESSs) can reduce electric vehicle (EV) fast-charging peaks, but conventional discharge-side sizing does not certify that the same feeder can restore the discharged energy before the next peak. This paper introduces cyclic storage absorption capacity (CSAC), the maximum energy that a radial feeder can restore to a BESS at a candidate bus over a prescribed recovery window while satisfying voltage, branch, transformer, and converter limits. Under lossless LinDistFlow assumptions, the hourly admissible charging interval is obtained in closed form over the full monitored bus set, yielding a background-feasibility gate and a duty-conditioned recovery certificate. On the IEEE 33-bus feeder, identical 0.5-MW hardware yields CSAC values from 3.800 to 2.660 MWh depending on electrical location. A 2.821-MWh station-driven duty is recoverable at charger-limited and transition buses but infeasible at a voltage-limited bus. Candidate-only monitoring is optimistic by up to 0.182 MWh. Against a 1,002-solve nonlinear AC benchmark, charger-limited cases agree within 0.26%, whereas voltage-limited screening is optimistic by 1.25-7.78% and therefore requires AC correction. On the IEEE 69-bus feeder, 20% background-load growth changes the problem from storage sizing to network remediation.",
+  "authors": [
+   "Tien-Khai Nguyen",
+   "Thi-Minh-Chau Le",
+   "Trong-Nghia Le",
+   "Hoang-Minh-Vu Nguyen"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": "Submitted to IEEE Transactions on Smart Grid. Preprint, under peer review",
+  "first_author": "Tien-Khai Nguyen",
+  "pdf_url": "http://arxiv.org/pdf/2612.07160",
+  "primary_category": "eess.SY",
+  "published": "2026-12-04",
+  "tags": [
+   "energy-storage"
+  ],
+  "title": "Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations",
+  "topics": [
+   "Energy, Sustainability & Electrochemical Systems"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07162": {
+  "abstract": "Electrochemical impedance spectroscopy (EIS) is the primary technique for the characterisation and condition monitoring of electrochemical systems. Its interpretation relies on representations such as equivalent circuit models (ECMs) or the distribution of relaxation times (DRT), which require a circuit topology or a regularisation parameter chosen by the analyst. This work presents a physics-informed transformer encoder-decoder that estimates the DRT from an EIS spectrum of any length and on any frequency grid, with no parameter to tune per spectrum. A scale-agnostic normalisation by the ohmic and the polarisation resistance lets one pretrained model apply across technologies. The model is trained on about 17 million synthetic spectra from mixing five element families, with analytical DRT targets and realistic noise. Applied without fine-tuning to 2,050 measured spectra from five datasets of solid-oxide fuel cell (SOFC), solid-oxide electrolyser cell (SOEC), proton exchange membrane (PEM) and battery systems, it reconstructs the spectra with a range-normalised error of 0.16 to 0.56 %. On the three datasets with a published result, this is lower than the error of convolutional networks fitted to each dataset. The encoder output is a vector of fixed size for any frequency grid, and it summarises the shape of the normalised spectrum. Its distance to a reference spectrum changes at the operational events and phase changes of long-term campaigns, and the predicted DRT over time shows at which frequencies a change arises. Peaks of the predicted DRT can guide the choice of an ECM where the noise of the spectrum allows them to be resolved",
+  "authors": [
+   "Pavle Boškoski",
+   "Žan Gorenc",
+   "Žiga Gradišar",
+   "Vanja Subotić"
+  ],
+  "categories": [
+   "cs.LG",
+   "eess.SP",
+   "stat.AP"
+  ],
+  "comment": null,
+  "first_author": "Pavle Boškoski",
+  "pdf_url": "http://arxiv.org/pdf/2612.07162",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "electrochemical-systems",
+   "electrolysis",
+   "fuel-cells",
+   "process-monitoring"
+  ],
+  "title": "Large DRT Model: Brute-Force Deconvolution of Impedance Spectra",
+  "topics": [
+   "Digital Twins & Process Monitoring",
+   "Energy, Sustainability & Electrochemical Systems"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07458": {
+  "abstract": "Hydrophobicity determines whether metal-organic frameworks (MOFs) suit gas separation under humid conditions or water harvesting. It is commonly characterized by the Henry's constant of water ($K_\\mathrm{H}$), simulated for each structure. Machine learning is faster, but most models omit the framework-water electrostatics. We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$. On 2,674 experimental MOFs without open metal sites, in five-fold cross-validation with duplicate structures grouped, CMoNet reached an area under the receiver operating characteristic curve (ROC-AUC) of 0.88, compared with 0.84 for PMTransformer and CGCNN, 0.75 for MOFormer, and 0.79 for a descriptor-based random forest. The charges helped through the grid: adding the electrostatic grid to the crystal graph raised the ROC-AUC by 0.02 to 0.03, a grid marking only the accessible points lowered it, and the charges in the graph added 0.01 without the grid and nothing with it. As a prescreening filter taking approximately 1 s per structure, CMoNet discarded a fifth of the candidates while keeping 94% of the hydrophobic MOFs, and approximately half while keeping 90% of the hydrophilic MOFs. On MOFs first deposited after 2018, every model was 0.08 to 0.15 lower in ROC-AUC than on held-out older MOFs. Without grouping, test MOFs with duplicates in training reached the ROC-AUC obtained from the duplicate labels alone, so duplicates need to be grouped before splitting.",
+  "authors": [
+   "Sunghyun Yoon",
+   "Juhwan Noh",
+   "Yongchul G. Chung"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Sunghyun Yoon",
+  "pdf_url": "http://arxiv.org/pdf/2612.07458",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "gas-separation",
+   "metal-organic-frameworks"
+  ],
+  "title": "Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential",
+  "topics": [
+   "Separation Processes & Transport Phenomena"
+  ],
+  "updated": "2026-12-04"
  }
 }

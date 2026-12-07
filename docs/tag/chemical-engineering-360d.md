@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>chemical-engineering — 360d</h1>
-  <span class="paper-count">57 papers</span>
+  <span class="paper-count">56 papers</span>
   <nav class="window-nav"><a href="chemical-engineering-7d.html">7d</a> <a href="chemical-engineering-30d.html">30d</a> <a href="chemical-engineering-90d.html">90d</a> <strong>360d</strong> <a href="chemical-engineering-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -350,11 +350,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.26898.html">Integrating Ontologies with Large Language Models for Enhanced Control Systems in Chemical Engineering</a></div><div class="paper-tags"><a href="large-language-models-360d.html">large-language-models</a> · <a href="process-control-360d.html">process-control</a></div></td>
 <td>Crystal Su et al.</td>
 <td><a href="http://arxiv.org/abs/2510.26898">2510.26898</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.02376.html">Efficient Quantum Simulation of Non-Adiabatic Molecular Dynamics with Precise Electronic Structure</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="photocatalysis-360d.html">photocatalysis</a></div></td>
-<td>Tianyi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.02376">2512.02376</a></td>
 </tr>
 </tbody></table>
