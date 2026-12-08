@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08634.html">ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations</a></div></td>
+<td>Yuxin Lin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08634">2612.08634</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27696.html">Comparative Performance of Machine Learning Architectures for Fault Detection and Diagnosis in Chemical Processes</a></div><div class="paper-tags"><a href="fault-detection-360d.html">fault-detection</a></div></td>
 <td>Rayane Ammar Khodja et al.</td>
@@ -344,11 +350,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19147.html">RP-CATE: Recurrent Perceptron-based Channel Attention Transformer Encoder for Industrial Hybrid Modeling</a></div><div class="paper-tags"><a href="process-modeling-360d.html">process-modeling</a></div></td>
 <td>Haoran Yang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19147">2512.19147</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.26898.html">Integrating Ontologies with Large Language Models for Enhanced Control Systems in Chemical Engineering</a></div><div class="paper-tags"><a href="large-language-models-360d.html">large-language-models</a> · <a href="process-control-360d.html">process-control</a></div></td>
-<td>Crystal Su et al.</td>
-<td><a href="http://arxiv.org/abs/2510.26898">2510.26898</a></td>
 </tr>
 </tbody></table>

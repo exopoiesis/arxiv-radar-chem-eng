@@ -5,15 +5,33 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-07._
+_Updated 2026-12-08._
 
-**1291** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1294** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11456.html">Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems</a></div><div class="paper-tags"><a href="tag/digital-twin-30d.html">digital-twin</a> · <a href="tag/energy-systems-30d.html">energy-systems</a></div></td>
+<td>Samrendra Roy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11456">2612.11456</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08604.html">The Autonomous Research Compiler for Physics-Verified Device Design</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/electrolysis-30d.html">electrolysis</a> · <a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
+<td>Rui Ding et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08604">2612.08604</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08634.html">ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations</a></div><div class="paper-tags"><a href="tag/chemical-engineering-30d.html">chemical-engineering</a></div></td>
+<td>Yuxin Lin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08634">2612.08634</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06655.html">High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database</a></div><div class="paper-tags"><a href="tag/active-learning-30d.html">active-learning</a> · <a href="tag/dft-30d.html">dft</a></div></td>
@@ -175,23 +193,5 @@ _Updated 2026-12-07._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.28125.html">Using potential derivatives to reduce the cost of rectangular collocation: a general and versatile approach for computational vibrational spectroscopy without a potential energy surface</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
 <td>Moksh Bhateja et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28125">2611.28125</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.15584.html">AI4Plasma II: Geometry-Aware Surrogate Modeling for Variable Electrode Gap GEC Plasmas</a></div><div class="paper-tags"><a href="tag/surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
-<td>Hao Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15584">2611.15584</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.22013.html">Weight-Space Programming for Materials Science</a></div><div class="paper-tags"><a href="tag/bayesian-inference-30d.html">bayesian-inference</a> · <a href="tag/gaussian-process-30d.html">gaussian-process</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
-<td>Sk Md Ahnaf Akif Alvi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22013">2611.22013</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.22038.html">GP--RL--MPC: Uncertainty-Aware Reinforcement Learning-Augmented Model Predictive Control with Gaussian Process Postdecision State-Value Functions</a></div><div class="paper-tags"><a href="tag/gaussian-process-30d.html">gaussian-process</a> · <a href="tag/mpc-30d.html">mpc</a></div></td>
-<td>Jon Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22038">2611.22038</a></td>
 </tr>
 </tbody></table>

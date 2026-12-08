@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08604.html">The Autonomous Research Compiler for Physics-Verified Device Design</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="electrolysis-360d.html">electrolysis</a></div></td>
+<td>Rui Ding et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08604">2612.08604</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
 <td>Onur Boyar et al.</td>
@@ -512,11 +518,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13930.html">Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Functional Materials Discovery</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="adsorption-360d.html">adsorption</a> · <a href="dft-360d.html">dft</a> · <a href="materials-discovery-360d.html">materials-discovery</a></div></td>
 <td>Samuel Rothfarb et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13930">2512.13930</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.26898.html">Integrating Ontologies with Large Language Models for Enhanced Control Systems in Chemical Engineering</a></div><div class="paper-tags"><a href="chemical-engineering-360d.html">chemical-engineering</a> · <a href="process-control-360d.html">process-control</a></div></td>
-<td>Crystal Su et al.</td>
-<td><a href="http://arxiv.org/abs/2510.26898">2510.26898</a></td>
 </tr>
 </tbody></table>
