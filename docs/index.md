@@ -5,9 +5,9 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-08._
+_Updated 2026-12-09._
 
-**1294** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1296** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -19,6 +19,12 @@ _Updated 2026-12-08._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11456.html">Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems</a></div><div class="paper-tags"><a href="tag/digital-twin-30d.html">digital-twin</a> · <a href="tag/energy-systems-30d.html">energy-systems</a></div></td>
 <td>Samrendra Roy et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11456">2612.11456</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11853.html">Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/crystallization-30d.html">crystallization</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/heterogeneous-catalysis-30d.html">heterogeneous-catalysis</a> · <a href="tag/surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
+<td>Chenglong Qin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11853">2612.11853</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-05</td>
@@ -67,6 +73,12 @@ _Updated 2026-12-08._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07458.html">Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential</a></div><div class="paper-tags"><a href="tag/gas-separation-30d.html">gas-separation</a> · <a href="tag/metal-organic-frameworks-30d.html">metal-organic-frameworks</a></div></td>
 <td>Sunghyun Yoon et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07458">2612.07458</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12608.html">Comparison of Semiempirical and Machine Learning Models for Reactor Pressure Vessel Embrittlement at High Fluence</a></div></td>
+<td>Ryan Jacobs et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12608">2612.12608</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -181,17 +193,5 @@ _Updated 2026-12-08._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.23873.html">Technical Note on Matlantis PFP v9: Extending the Element and Domain Coverage of the r2SCAN Training Data</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/dft-30d.html">dft</a></div></td>
 <td>Daiki Shintani et al.</td>
 <td><a href="http://arxiv.org/abs/2611.23873">2611.23873</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.24718.html">Meta-LSQ: A Closed-Form Sobolev Inner Solver for Few-Shot Meta-Learning</a></div><div class="paper-tags"><a href="tag/gaussian-process-30d.html">gaussian-process</a> · <a href="tag/process-control-30d.html">process-control</a></div></td>
-<td>Antonin Sulc</td>
-<td><a href="http://arxiv.org/abs/2611.24718">2611.24718</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.28125.html">Using potential derivatives to reduce the cost of rectangular collocation: a general and versatile approach for computational vibrational spectroscopy without a potential energy surface</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
-<td>Moksh Bhateja et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28125">2611.28125</a></td>
 </tr>
 </tbody></table>

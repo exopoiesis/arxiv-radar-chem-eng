@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">74 papers</span>
+  <span class="paper-count">75 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11853.html">Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="crystallization-360d.html">crystallization</a> · <a href="heterogeneous-catalysis-360d.html">heterogeneous-catalysis</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a></div></td>
+<td>Chenglong Qin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11853">2612.11853</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06655.html">High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a></div></td>

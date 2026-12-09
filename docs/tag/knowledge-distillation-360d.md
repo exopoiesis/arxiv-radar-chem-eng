@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>knowledge-distillation — 360d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">16 papers</span>
   <nav class="window-nav"><a href="knowledge-distillation-7d.html">7d</a> <a href="knowledge-distillation-30d.html">30d</a> <a href="knowledge-distillation-90d.html">90d</a> <strong>360d</strong> <a href="knowledge-distillation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -110,11 +110,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14879.html">Entropy-Reservoir Bregman Projection: An Information-Geometric Unification of Model Collapse</a></div></td>
 <td>Jingwei Chen</td>
 <td><a href="http://arxiv.org/abs/2512.14879">2512.14879</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12461.html">Cross-Modal Representational Knowledge Distillation for Enhanced Spike-Informed LFP Modeling</a></div></td>
-<td>Eray Erturk et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12461">2512.12461</a></td>
 </tr>
 </tbody></table>
