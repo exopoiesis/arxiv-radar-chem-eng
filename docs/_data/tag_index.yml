@@ -3,18 +3,18 @@
   count: 8
   total: 137
   group: materials
+- name: adsorption
+  count: 7
+  total: 107
+  group: separations
 - name: catalysis
   count: 7
   total: 173
   group: reactions
 - name: large-language-models
-  count: 7
+  count: 5
   total: 134
   group: architectures
-- name: adsorption
-  count: 6
-  total: 106
-  group: separations
 - name: bayesian-inference
   count: 4
   total: 68
@@ -35,34 +35,26 @@
   count: 3
   total: 31
   group: reactions
-- name: cfd
-  count: 3
-  total: 99
-  group: fluids
-- name: chemical-engineering
-  count: 3
-  total: 118
-  group: domain
 - name: electrochemical-systems
   count: 3
   total: 70
-  group: energy
-- name: energy-storage
-  count: 3
-  total: 159
   group: energy
 - name: energy-systems
   count: 3
   total: 40
   group: energy
-- name: graph-neural-networks
-  count: 3
-  total: 41
-  group: architectures
 - name: surrogate-modeling
   count: 3
   total: 95
   group: modeling
+- name: cfd
+  count: 2
+  total: 99
+  group: fluids
+- name: chemical-engineering
+  count: 2
+  total: 118
+  group: domain
 - name: crystallization
   count: 2
   total: 23
@@ -75,6 +67,14 @@
   count: 2
   total: 24
   group: energy
+- name: energy-storage
+  count: 2
+  total: 159
+  group: energy
+- name: graph-neural-networks
+  count: 2
+  total: 41
+  group: architectures
 - name: materials-discovery
   count: 2
   total: 47

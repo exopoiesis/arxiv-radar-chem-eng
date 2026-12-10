@@ -5,15 +5,21 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-09._
+_Updated 2026-12-10._
 
-**1296** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1297** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15286.html">Time-Resolved Full-Spectrum Decoding for Quasi-BIC Metasurface Biosensing</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a></div></td>
+<td>Liangpu Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15286">2612.15286</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11456.html">Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems</a></div><div class="paper-tags"><a href="tag/digital-twin-30d.html">digital-twin</a> · <a href="tag/energy-systems-30d.html">energy-systems</a></div></td>
@@ -187,11 +193,5 @@ _Updated 2026-12-09._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.25969.html">PWLNet: A Framework for Linearized Neural Surrogates in Nonlinear Process Optimization</a></div></td>
 <td>Sunoy Sanyal et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25969">2611.25969</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.23873.html">Technical Note on Matlantis PFP v9: Extending the Element and Domain Coverage of the r2SCAN Training Data</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/dft-30d.html">dft</a></div></td>
-<td>Daiki Shintani et al.</td>
-<td><a href="http://arxiv.org/abs/2611.23873">2611.23873</a></td>
 </tr>
 </tbody></table>
