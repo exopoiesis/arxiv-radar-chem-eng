@@ -8,7 +8,7 @@
   total: 107
   group: separations
 - name: catalysis
-  count: 7
+  count: 6
   total: 173
   group: reactions
 - name: large-language-models
@@ -95,10 +95,6 @@
   count: 1
   total: 19
   group: monitoring
-- name: catalyst-design
-  count: 1
-  total: 35
-  group: reactions
 - name: electrocatalysis
   count: 1
   total: 15
@@ -127,10 +123,6 @@
   count: 1
   total: 73
   group: materials
-- name: photocatalysis
-  count: 1
-  total: 10
-  group: reactions
 - name: pressure-swing-adsorption
   count: 1
   total: 2
@@ -187,6 +179,10 @@
   count: 0
   total: 48
   group: energy
+- name: catalyst-design
+  count: 0
+  total: 35
+  group: reactions
 - name: chromatography
   count: 0
   total: 8
@@ -282,6 +278,10 @@
 - name: packed-bed-reactors
   count: 0
   total: 2
+  group: reactions
+- name: photocatalysis
+  count: 0
+  total: 10
   group: reactions
 - name: physics-informed-ml
   count: 0

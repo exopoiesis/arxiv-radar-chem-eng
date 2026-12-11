@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>system-identification — 360d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="system-identification-7d.html">7d</a> <a href="system-identification-30d.html">30d</a> <a href="system-identification-90d.html">90d</a> <strong>360d</strong> <a href="system-identification-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.18344.html">Dynamic Hybrid Modeling: Incremental Identification and Model Predictive Control</a></div><div class="paper-tags"><a href="chemical-engineering-360d.html">chemical-engineering</a></div></td>
 <td>Adrian Caspari et al.</td>
 <td><a href="http://arxiv.org/abs/2506.18344">2506.18344</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13354.html">Data-driven inverse uncertainty quantification: application to the Chemical Vapor Deposition Reactor Modeling</a></div><div class="paper-tags"><a href="process-control-360d.html">process-control</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Geremy Loachamín et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13354">2512.13354</a></td>
 </tr>
 </tbody></table>

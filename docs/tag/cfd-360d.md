@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>cfd — 360d</h1>
-  <span class="paper-count">48 papers</span>
+  <span class="paper-count">47 papers</span>
   <nav class="window-nav"><a href="cfd-7d.html">7d</a> <a href="cfd-30d.html">30d</a> <a href="cfd-90d.html">90d</a> <strong>360d</strong> <a href="cfd-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -296,11 +296,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01973.html">Effect of particle-momentum on an isothermal flow-field inside a swirl combustor</a></div></td>
 <td>Madan Lal Mahato et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01973">2601.01973</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13661.html">Matrix Product State Simulation of Reacting Shear Flows</a></div></td>
-<td>Robert Pinkston et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13661">2512.13661</a></td>
 </tr>
 </tbody></table>
