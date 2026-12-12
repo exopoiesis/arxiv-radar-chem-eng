@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>knowledge-distillation — 360d</h1>
-  <span class="paper-count">16 papers</span>
+  <span class="paper-count">14 papers</span>
   <nav class="window-nav"><a href="knowledge-distillation-7d.html">7d</a> <a href="knowledge-distillation-30d.html">30d</a> <a href="knowledge-distillation-90d.html">90d</a> <strong>360d</strong> <a href="knowledge-distillation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -98,17 +98,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00202.html">Knowledge Distillation for Temporal Knowledge Graph Reasoning with Large Language Models</a></div><div class="paper-tags"><a href="distillation-360d.html">distillation</a> · <a href="large-language-models-360d.html">large-language-models</a></div></td>
 <td>Wang Xing et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00202">2601.00202</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13336.html">KD-PINN: Knowledge-Distilled PINNs for ultra-low-latency real-time neural PDE solvers</a></div><div class="paper-tags"><a href="distillation-360d.html">distillation</a> · <a href="physics-informed-ml-360d.html">physics-informed-ml</a></div></td>
-<td>Karim Bounja et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13336">2512.13336</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14879.html">Entropy-Reservoir Bregman Projection: An Information-Geometric Unification of Model Collapse</a></div></td>
-<td>Jingwei Chen</td>
-<td><a href="http://arxiv.org/abs/2512.14879">2512.14879</a></td>
 </tr>
 </tbody></table>

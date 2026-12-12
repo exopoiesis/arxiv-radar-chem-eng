@@ -16,15 +16,15 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="catalysis-7d.html">catalysis</a></div></td>
+<td>Swetarekha Ram et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11853.html">Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals</a></div><div class="paper-tags"><a href="catalysis-7d.html">catalysis</a> · <a href="crystallization-7d.html">crystallization</a> · <a href="heterogeneous-catalysis-7d.html">heterogeneous-catalysis</a> · <a href="surrogate-modeling-7d.html">surrogate-modeling</a></div></td>
 <td>Chenglong Qin et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11853">2612.11853</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06655.html">High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database</a></div><div class="paper-tags"><a href="active-learning-7d.html">active-learning</a></div></td>
-<td>Biswas Rijal et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06655">2612.06655</a></td>
 </tr>
 </tbody></table>

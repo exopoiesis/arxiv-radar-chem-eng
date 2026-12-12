@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16685.html">Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis</a></div><div class="paper-tags"><a href="electrochemical-systems-360d.html">electrochemical-systems</a> · <a href="electrolysis-360d.html">electrolysis</a> · <a href="energy-systems-360d.html">energy-systems</a> · <a href="hydrogen-production-360d.html">hydrogen-production</a></div></td>
+<td>Mohammad Abdul Baseer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16685">2612.16685</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02800.html">A Legendre-Based Modified Extreme Learning Machine for Convection-Diffusion Equations: Steady-State, Continuous-Time, and Discrete-Time Formulations</a></div><div class="paper-tags"><a href="transport-phenomena-360d.html">transport-phenomena</a></div></td>
 <td>Gadade Navnath Ankush et al.</td>
@@ -194,11 +200,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20030.html">Stress analysis of dilute particle suspensions in non-Newtonian fluids with efficient evaluation in the weakly non-Newtonian limit</a></div></td>
 <td>Arjun Sharma et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20030">2512.20030</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13336.html">KD-PINN: Knowledge-Distilled PINNs for ultra-low-latency real-time neural PDE solvers</a></div><div class="paper-tags"><a href="distillation-360d.html">distillation</a> · <a href="knowledge-distillation-360d.html">knowledge-distillation</a></div></td>
-<td>Karim Bounja et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13336">2512.13336</a></td>
 </tr>
 </tbody></table>

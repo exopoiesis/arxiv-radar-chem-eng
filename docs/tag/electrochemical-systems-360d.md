@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16685.html">Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis</a></div><div class="paper-tags"><a href="electrolysis-360d.html">electrolysis</a> · <a href="energy-systems-360d.html">energy-systems</a> · <a href="hydrogen-production-360d.html">hydrogen-production</a> · <a href="physics-informed-ml-360d.html">physics-informed-ml</a></div></td>
+<td>Mohammad Abdul Baseer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16685">2612.16685</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07162.html">Large DRT Model: Brute-Force Deconvolution of Impedance Spectra</a></div><div class="paper-tags"><a href="electrolysis-360d.html">electrolysis</a> · <a href="fuel-cells-360d.html">fuel-cells</a> · <a href="process-monitoring-360d.html">process-monitoring</a></div></td>
 <td>Pavle Boškoski et al.</td>
@@ -248,11 +254,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16085.html">Machine Learning Enabled Graph Analysis of Particulate Composites: Application to Solid-state Battery Cathodes</a></div></td>
 <td>Zebin Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16085">2512.16085</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14305.html">Estimating Reaction Rate Constants from Impedance Spectra: Simulating the Multistep Oxygen Evolution Reaction</a></div><div class="paper-tags"><a href="electrolysis-360d.html">electrolysis</a> · <a href="microkinetic-modeling-360d.html">microkinetic-modeling</a> · <a href="oxygen-evolution-360d.html">oxygen-evolution</a> · <a href="reduced-order-modeling-360d.html">reduced-order-modeling</a></div></td>
-<td>Freja Vandeputte et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14305">2512.14305</a></td>
 </tr>
 </tbody></table>

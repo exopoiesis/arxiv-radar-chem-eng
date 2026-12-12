@@ -5,9 +5,9 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-11._
+_Updated 2026-12-12._
 
-**1297** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1301** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -15,10 +15,34 @@ _Updated 2026-12-11._
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15942.html">Assured Residual Autonomy for Drone Delivery: Coordinated Evidence on Energy Risk, Runtime Safety, and Solver Regimes</a></div></td>
+<td>Kyandoghere Kyamakya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15942">2612.15942</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16685.html">Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis</a></div><div class="paper-tags"><a href="tag/electrochemical-systems-30d.html">electrochemical-systems</a> · <a href="tag/electrolysis-30d.html">electrolysis</a> · <a href="tag/energy-systems-30d.html">energy-systems</a> · <a href="tag/hydrogen-production-30d.html">hydrogen-production</a> · <a href="tag/physics-informed-ml-30d.html">physics-informed-ml</a></div></td>
+<td>Mohammad Abdul Baseer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16685">2612.16685</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15286.html">Time-Resolved Full-Spectrum Decoding for Quasi-BIC Metasurface Biosensing</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a></div></td>
 <td>Liangpu Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15286">2612.15286</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12292.html">An agentic CVD platform for human-AI collaborative investigation of 2D material growth</a></div><div class="paper-tags"><a href="tag/process-control-30d.html">process-control</a></div></td>
+<td>Anamika Sen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12292">2612.12292</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a></div></td>
+<td>Swetarekha Ram et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -169,29 +193,5 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.27696.html">Comparative Performance of Machine Learning Architectures for Fault Detection and Diagnosis in Chemical Processes</a></div><div class="paper-tags"><a href="tag/chemical-engineering-30d.html">chemical-engineering</a> · <a href="tag/fault-detection-30d.html">fault-detection</a></div></td>
 <td>Rayane Ammar Khodja et al.</td>
 <td><a href="http://arxiv.org/abs/2611.27696">2611.27696</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.25465.html">DeoPC: Data-Enabled Output-Feedback Predictive Control for State Regulation</a></div><div class="paper-tags"><a href="tag/mpc-30d.html">mpc</a></div></td>
-<td>Jingyuan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25465">2611.25465</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.25494.html">Koopman Lifting for Linear Encrypted Control of Nonlinear Systems: Applications to LQR and MPC</a></div><div class="paper-tags"><a href="tag/mpc-30d.html">mpc</a></div></td>
-<td>Uta Kawakami et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25494">2611.25494</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.25646.html">AdsNet: A Graph Neural Network for Direct Adsorption Energy Prediction</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/graph-neural-networks-30d.html">graph-neural-networks</a></div></td>
-<td>Changzhi Ai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25646">2611.25646</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.25969.html">PWLNet: A Framework for Linearized Neural Surrogates in Nonlinear Process Optimization</a></div></td>
-<td>Sunoy Sanyal et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25969">2611.25969</a></td>
 </tr>
 </tbody></table>
