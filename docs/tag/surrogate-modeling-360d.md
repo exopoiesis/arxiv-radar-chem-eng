@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>surrogate-modeling — 360d</h1>
-  <span class="paper-count">57 papers</span>
+  <span class="paper-count">56 papers</span>
   <nav class="window-nav"><a href="surrogate-modeling-7d.html">7d</a> <a href="surrogate-modeling-30d.html">30d</a> <a href="surrogate-modeling-90d.html">90d</a> <strong>360d</strong> <a href="surrogate-modeling-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -350,11 +350,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.11618.html">Optimal CO2 storage management considering safety constraints in multi-stakeholder multi-site CCS projects: a Markov game perspective</a></div><div class="paper-tags"><a href="carbon-capture-360d.html">carbon-capture</a></div></td>
 <td>Jungang Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2508.11618">2508.11618</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16032.html">Techno-economic optimization of a heat-pipe microreactor, part I: theory and cost optimization</a></div><div class="paper-tags"><a href="gaussian-process-360d.html">gaussian-process</a> · <a href="microreactors-360d.html">microreactors</a></div></td>
-<td>Paul Seurin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16032">2512.16032</a></td>
 </tr>
 </tbody></table>

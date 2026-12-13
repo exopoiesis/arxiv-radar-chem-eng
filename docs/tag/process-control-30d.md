@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>process-control — 30d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><a href="process-control-7d.html">7d</a> <strong>30d</strong> <a href="process-control-90d.html">90d</a> <a href="process-control-360d.html">360d</a> <a href="process-control-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -38,11 +38,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24718.html">Meta-LSQ: A Closed-Form Sobolev Inner Solver for Few-Shot Meta-Learning</a></div><div class="paper-tags"><a href="gaussian-process-30d.html">gaussian-process</a></div></td>
 <td>Antonin Sulc</td>
 <td><a href="http://arxiv.org/abs/2611.24718">2611.24718</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16535.html">Bulk CMSX-4 Single-Crystal Builds via Laser-Directed Energy Deposition: Epitaxial Stability and Microstructure Evolution</a></div><div class="paper-tags"><a href="crystallization-30d.html">crystallization</a></div></td>
-<td>Divya Nalajala et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16535">2611.16535</a></td>
 </tr>
 </tbody></table>

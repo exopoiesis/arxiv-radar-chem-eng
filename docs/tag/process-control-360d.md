@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>process-control — 360d</h1>
-  <span class="paper-count">28 papers</span>
+  <span class="paper-count">27 papers</span>
   <nav class="window-nav"><a href="process-control-7d.html">7d</a> <a href="process-control-30d.html">30d</a> <a href="process-control-90d.html">90d</a> <strong>360d</strong> <a href="process-control-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -176,11 +176,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2603.02485.html">A Decision Analysis Framework for High-fidelity and Low-fidelity Systems with Applications in Manufacturing Processes</a></div><div class="paper-tags"><a href="gaussian-process-360d.html">gaussian-process</a></div></td>
 <td>Fan Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2603.02485">2603.02485</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15916.html">A Comprehensive Benchmark Platform for Process Control Research of Outdoor Microalgae Raceway Reactors</a></div><div class="paper-tags"><a href="economic-mpc-360d.html">economic-mpc</a> · <a href="mpc-360d.html">mpc</a></div></td>
-<td>Enrique Rodríguez-Miranda et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15916">2512.15916</a></td>
 </tr>
 </tbody></table>
