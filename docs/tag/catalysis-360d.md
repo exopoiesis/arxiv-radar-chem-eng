@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>catalysis — 360d</h1>
-  <span class="paper-count">90 papers</span>
+  <span class="paper-count">88 papers</span>
   <nav class="window-nav"><a href="catalysis-7d.html">7d</a> <a href="catalysis-30d.html">30d</a> <a href="catalysis-90d.html">90d</a> <strong>360d</strong> <a href="catalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -542,17 +542,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20084.html">QE-Catalytic: A Graph-Language Multimodal Base Model for Relaxed-Energy Prediction in Catalytic Adsorption</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a> · <a href="graph-neural-networks-360d.html">graph-neural-networks</a> · <a href="large-language-models-360d.html">large-language-models</a></div></td>
 <td>Yanjie Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20084">2512.20084</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16151.html">Artificial Intelligence-Enabled Holistic Design of Catalysts Tailored for Semiconducting Carbon Nanotube Growth</a></div><div class="paper-tags"><a href="catalyst-design-360d.html">catalyst-design</a></div></td>
-<td>Liu Qian et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16151">2512.16151</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16702.html">How accurate are foundational machine learning interatomic potentials for heterogeneous catalysis?</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="heterogeneous-catalysis-360d.html">heterogeneous-catalysis</a></div></td>
-<td>Luuk H. E. Kempen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16702">2512.16702</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electrolysis — 360d</h1>
-  <span class="paper-count">16 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><a href="electrolysis-7d.html">7d</a> <a href="electrolysis-30d.html">30d</a> <a href="electrolysis-90d.html">90d</a> <strong>360d</strong> <a href="electrolysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -104,11 +104,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.18297.html">Acceleration of Modelling with Physics Informed Learning: Frameworks and Perspectives for Real-Time Control of Electrochemical Devices</a></div><div class="paper-tags"><a href="electrochemical-systems-360d.html">electrochemical-systems</a> · <a href="fuel-cells-360d.html">fuel-cells</a> · <a href="physics-informed-ml-360d.html">physics-informed-ml</a></div></td>
 <td>Remus Teodorescu et al.</td>
 <td><a href="http://arxiv.org/abs/2601.18297">2601.18297</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16263.html">Black-Start Power Capacity Sizing and Control Strategy for an Islanded DFIG Wind-to-Hydrogen System</a></div><div class="paper-tags"><a href="fuel-cells-360d.html">fuel-cells</a> · <a href="hydrogen-production-360d.html">hydrogen-production</a></div></td>
-<td>Bosen Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16263">2512.16263</a></td>
 </tr>
 </tbody></table>

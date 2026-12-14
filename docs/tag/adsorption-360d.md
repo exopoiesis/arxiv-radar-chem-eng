@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>adsorption — 360d</h1>
-  <span class="paper-count">61 papers</span>
+  <span class="paper-count">60 papers</span>
   <nav class="window-nav"><a href="adsorption-7d.html">7d</a> <a href="adsorption-30d.html">30d</a> <a href="adsorption-90d.html">90d</a> <strong>360d</strong> <a href="adsorption-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -374,11 +374,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.09855.html">Dielectrocapillarity for exquisite control of fluids</a></div><div class="paper-tags"><a href="energy-storage-360d.html">energy-storage</a> · <a href="gas-separation-360d.html">gas-separation</a></div></td>
 <td>Anna T. Bui et al.</td>
 <td><a href="http://arxiv.org/abs/2503.09855">2503.09855</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16702.html">How accurate are foundational machine learning interatomic potentials for heterogeneous catalysis?</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="heterogeneous-catalysis-360d.html">heterogeneous-catalysis</a></div></td>
-<td>Luuk H. E. Kempen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16702">2512.16702</a></td>
 </tr>
 </tbody></table>

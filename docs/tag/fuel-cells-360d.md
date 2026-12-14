@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>fuel-cells — 360d</h1>
-  <span class="paper-count">21 papers</span>
+  <span class="paper-count">20 papers</span>
   <nav class="window-nav"><a href="fuel-cells-7d.html">7d</a> <a href="fuel-cells-30d.html">30d</a> <a href="fuel-cells-90d.html">90d</a> <strong>360d</strong> <a href="fuel-cells-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -134,11 +134,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.00027.html">Representation Learning Enhanced Deep Reinforcement Learning for Optimal Operation of Hydrogen-based Multi-Energy Systems</a></div><div class="paper-tags"><a href="energy-storage-360d.html">energy-storage</a> · <a href="energy-systems-360d.html">energy-systems</a></div></td>
 <td>Zhenyu Pu et al.</td>
 <td><a href="http://arxiv.org/abs/2602.00027">2602.00027</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16263.html">Black-Start Power Capacity Sizing and Control Strategy for an Islanded DFIG Wind-to-Hydrogen System</a></div><div class="paper-tags"><a href="electrolysis-360d.html">electrolysis</a> · <a href="hydrogen-production-360d.html">hydrogen-production</a></div></td>
-<td>Bosen Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16263">2512.16263</a></td>
 </tr>
 </tbody></table>

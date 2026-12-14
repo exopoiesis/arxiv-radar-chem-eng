@@ -619,5 +619,26 @@
    "Process Modeling & System Identification"
   ],
   "updated": "2026-12-10"
+ },
+ "2612.18431": {
+  "abstract": "Sensitivity analysis capabilities are important applications in fusion reactor designs and engineering workflows where they can help understand the impact of modeling parameter uncertainties in nuclear data and material compositions on critical responses like the tritium breeding ratio (TBR), shutdown dose rates (SDR), nuclear heating, and radiation damage. Uncertainties exists in nuclear data for fusion applications, and the goal of this work is to implemented adjoint- and perturbation theory-based fixed-source and generalized response sensitivity methods within the OpenMC Monte Carlo code for neutron-photon coupled transport simulations. This paper derives the coupled sensitivity analysis methodology. The adjoint-based sensitivity coefficients are verified with direct perturbation estimates for a nuclear heating calculation in the Fusion Neutron Source (FNS) Clean Benchmark Experiment on iron assembly and a SDR calculation in the Frascati Neutron Generator (FNG) ITER dose rate benchmark. The OpenMC sensitivities are found to be in good agreement with reference results.",
+  "authors": [
+   "Bamidele Ebiwonjumi",
+   "Ethan E. Peterson"
+  ],
+  "categories": [
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Bamidele Ebiwonjumi",
+  "pdf_url": "http://arxiv.org/pdf/2612.18431",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations",
+  "topics": [
+   "Reaction Engineering & Kinetics"
+  ],
+  "updated": "2026-12-11"
  }
 }

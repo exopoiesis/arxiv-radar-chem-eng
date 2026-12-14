@@ -5,15 +5,21 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-13._
+_Updated 2026-12-14._
 
-**1301** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1302** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18431.html">Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations</a></div></td>
+<td>Bamidele Ebiwonjumi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18431">2612.18431</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15942.html">Assured Residual Autonomy for Drone Delivery: Coordinated Evidence on Energy Risk, Runtime Safety, and Solver Regimes</a></div></td>
@@ -187,11 +193,5 @@ _Updated 2026-12-13._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.26966.html">Keep the Process, Change the Supplier: Runtime Governance for Tool-Using AI Agents</a></div><div class="paper-tags"><a href="tag/process-control-30d.html">process-control</a></div></td>
 <td>Deepak Waghmare et al.</td>
 <td><a href="http://arxiv.org/abs/2611.26966">2611.26966</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.27696.html">Comparative Performance of Machine Learning Architectures for Fault Detection and Diagnosis in Chemical Processes</a></div><div class="paper-tags"><a href="tag/chemical-engineering-30d.html">chemical-engineering</a> · <a href="tag/fault-detection-30d.html">fault-detection</a></div></td>
-<td>Rayane Ammar Khodja et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27696">2611.27696</a></td>
 </tr>
 </tbody></table>

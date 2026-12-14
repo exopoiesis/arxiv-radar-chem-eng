@@ -11,18 +11,14 @@
   count: 6
   total: 174
   group: reactions
-- name: large-language-models
-  count: 5
-  total: 134
-  group: architectures
-- name: electrochemical-systems
-  count: 4
-  total: 71
-  group: energy
 - name: gaussian-process
   count: 4
   total: 66
   group: methods
+- name: large-language-models
+  count: 4
+  total: 134
+  group: architectures
 - name: process-control
   count: 4
   total: 57
@@ -35,13 +31,13 @@
   count: 3
   total: 68
   group: methods
+- name: electrochemical-systems
+  count: 3
+  total: 71
+  group: energy
 - name: electrolysis
   count: 3
   total: 25
-  group: energy
-- name: energy-systems
-  count: 3
-  total: 41
   group: energy
 - name: mpc
   count: 3
@@ -51,10 +47,6 @@
   count: 3
   total: 95
   group: modeling
-- name: cfd
-  count: 2
-  total: 99
-  group: fluids
 - name: chemical-engineering
   count: 2
   total: 118
@@ -63,9 +55,9 @@
   count: 2
   total: 50
   group: monitoring
-- name: energy-storage
+- name: energy-systems
   count: 2
-  total: 159
+  total: 41
   group: energy
 - name: graph-neural-networks
   count: 2
@@ -91,10 +83,18 @@
   count: 1
   total: 19
   group: monitoring
+- name: cfd
+  count: 1
+  total: 99
+  group: fluids
 - name: crystallization
   count: 1
   total: 23
   group: separations
+- name: energy-storage
+  count: 1
+  total: 159
+  group: energy
 - name: fault-detection
   count: 1
   total: 23
@@ -151,10 +151,6 @@
   count: 1
   total: 32
   group: modeling
-- name: turbulence-modeling
-  count: 1
-  total: 14
-  group: fluids
 - name: uncertainty-quantification
   count: 1
   total: 57
@@ -363,6 +359,10 @@
   count: 0
   total: 12
   group: transport
+- name: turbulence-modeling
+  count: 0
+  total: 14
+  group: fluids
 - name: wastewater-treatment
   count: 0
   total: 22

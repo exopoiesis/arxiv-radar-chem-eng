@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>separations — 360d</h1>
-  <span class="paper-count">31 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="separations-7d.html">7d</a> <a href="separations-30d.html">30d</a> <a href="separations-90d.html">90d</a> <strong>360d</strong> <a href="separations-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -194,11 +194,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03167.html">Interface-induced band bending and charge separation in all-organic ZnPc/F$_x$ZnPc heterostructures</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Stephanie Amos et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03167">2601.03167</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16405.html">A single-chain nanoparticle-based mean-field theory for associative polymers</a></div></td>
-<td>Marco Cappa et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16405">2512.16405</a></td>
 </tr>
 </tbody></table>
