@@ -620,6 +620,65 @@
   ],
   "updated": "2026-12-10"
  },
+ "2612.17788": {
+  "abstract": "Data-driven Koopman models of controlled dynamical systems are usually evaluated by forecasting accuracy. Process monitoring raises a structural question as well: which measured variables and which actuators influence a given output, with what signs, and with what delays. We construct a bilinear Koopman predictor that provides a closed-form answer to this question. Each measured variable, at each time lag, is lifted through its own block of random features, and every later stage is linear, so the sensitivity of an output to any past variable, its direct sensitivity to any actuator, and the mixed term through which an actuator reshapes the state sensitivity are explicit functions of the trained weights. These readouts need no backpropagation or finite differencing, do not depend on the latent coordinates, and are stable across redraws of the features. Treated as estimation targets, they are not equally recoverable: we prove that a variable's deletion cost is estimable at the prediction rate, that the structured-ridge sup-norm bound for its signed sensitivity has a strictly smaller rate exponent than the $L^2$ prediction bound, and that on block-additive Hölder classes no estimator recovers the derivative at the prediction rate. Empirically, in ten repeated runs of the structured-ridge estimator on a designed system, deletion-cost error decays faster than sensitivity error in every run, and on a reactor with analytic Jacobians and on the Tennessee Eastman process, the trained model's closed-form actuator sensitivities have lower error than those of an EDMDc baseline in every repeated run.",
+  "authors": [
+   "Amirhossein Ravari",
+   "Yuchen Hou",
+   "Mohsen Imani",
+   "Seyede Fatemeh Ghoreishi",
+   "Nathaniel D. Bastian",
+   "Tian Lan",
+   "Mahdi Imani"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Accepted to AAAI-27 (Main Track). Extended version including the technical supplement. 33 pages, 4 figures",
+  "first_author": "Amirhossein Ravari",
+  "pdf_url": "http://arxiv.org/pdf/2612.17788",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "process-monitoring"
+  ],
+  "title": "Recovering Variable-Level Sensitivities in Controlled Koopman Models",
+  "topics": [
+   "Digital Twins & Process Monitoring"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.18044": {
+  "abstract": "Identifying the most stable configuration for a given adsorbate-catalyst system is crucial for catalyst design. Traditional methods rely on computationally expensive density functional theory computations. Although geometric deep learning has emerged as an efficient alternative, its high computational cost for processing complex 3D structures limits scalability in high-throughput screening. This work proposes an optimal transport-based framework that learns a mapping from textual descriptors to geometric structures, enabling geometry-free inference at test time for high-throughput screening. Specifically, we formulate the mapping between textual descriptor distributions and geometry distributions as an optimal transport problem. We propose a refined optimal transport approach that operates at both the group level and the sample level, enabling high-precision one-to-one mapping from textual descriptors to geometries. Once trained, our model predicts relaxed adsorption energies of configurations directly from textual descriptors alone, allowing rapid energy prediction across numerous candidate configurations and identifying the optimal one. On the initial structure-to-relaxed-energy task, the proposed method achieves comparable accuracy while being more than 12x faster than geometric models.",
+  "authors": [
+   "Yipeng Su",
+   "Yujie Yang",
+   "Yujiao Yang",
+   "Xiaojing Liu",
+   "Shihua Huang",
+   "Zhenzhong Wang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "Accepted at the AAAI Conference on Artificial Intelligence (AAAI-27). This is the extended version including the technical appendix",
+  "first_author": "Yipeng Su",
+  "pdf_url": "http://arxiv.org/pdf/2612.18044",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [
+   "adsorption",
+   "adsorption-energy",
+   "catalysis",
+   "catalyst-design",
+   "dft"
+  ],
+  "title": "GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-11"
+ },
  "2612.18431": {
   "abstract": "Sensitivity analysis capabilities are important applications in fusion reactor designs and engineering workflows where they can help understand the impact of modeling parameter uncertainties in nuclear data and material compositions on critical responses like the tritium breeding ratio (TBR), shutdown dose rates (SDR), nuclear heating, and radiation damage. Uncertainties exists in nuclear data for fusion applications, and the goal of this work is to implemented adjoint- and perturbation theory-based fixed-source and generalized response sensitivity methods within the OpenMC Monte Carlo code for neutron-photon coupled transport simulations. This paper derives the coupled sensitivity analysis methodology. The adjoint-based sensitivity coefficients are verified with direct perturbation estimates for a nuclear heating calculation in the Fusion Neutron Source (FNS) Clean Benchmark Experiment on iron assembly and a SDR calculation in the Frascati Neutron Generator (FNG) ITER dose rate benchmark. The OpenMC sensitivities are found to be in good agreement with reference results.",
   "authors": [
@@ -640,5 +699,186 @@
    "Reaction Engineering & Kinetics"
   ],
   "updated": "2026-12-11"
+ },
+ "2612.19557": {
+  "abstract": "We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter supports foundational electronic-structure calculations alongside three active research domains---catalysis, defects, and lattice dynamics. We illustrate these workflows with three examples: band-structure calculations for bulk silicon, hydrogen adsorption on Pt(111), and calculations of silicon phonons and lattice thermal conductivity. AIMS-Matter automates routine setup, execution, and analysis while allowing researchers to specify the physical model and trace reported results back to the underlying calculations. By connecting reusable tools for first-principles calculations, AIMS-Matter aims to serve as computational infrastructure for materials research.",
+  "authors": [
+   "Bin Shao",
+   "Xinyue Zhang",
+   "Huan Li",
+   "Wenchuang Yuan",
+   "Peixuan Liu",
+   "Zhiyang Liu",
+   "Weichao Wang"
+  ],
+  "categories": [
+   "cs.AI",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Bin Shao",
+  "pdf_url": "http://arxiv.org/pdf/2612.19557",
+  "primary_category": "cs.AI",
+  "published": "2026-12-12",
+  "tags": [
+   "adsorption",
+   "catalysis",
+   "large-language-models"
+  ],
+  "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20220": {
+  "abstract": "Machine learning now ranks millions of candidate materials and molecules, outpacing ab initio verification. Yet accurate rankings alone cannot determine how to allocate a limited verification budget while controlling false discoveries. Here we introduce AuditMatML, an adaptive conformal framework combining pilot-guided screening with a fresh target-pool audit to control the false discovery rate (FDR). Across an evaluation spanning 1.27 million candidate entries in crystals, catalysts, frameworks, molecules and proteins, AuditMatML achieved state-of-the-art performance in comparison with ten alternatives, attaining the highest mean certified recall among FDR-controlling procedures and reaching 97.7-100% of empirical oracle-screen recall. By accounting for competing crystal phases and differences in energy references, AuditMatML connects statistical error control to reliable stability assessment. In a campaign evaluating crystal structures predicted by GNoME, AuditMatML confirmed 335 previously unverified stable crystals versus 21 for historical-prior screening, with the audit accounting for 17% of total audit-and-verification compute, enabling reliable AI-driven discovery.",
+  "authors": [
+   "Can Polat",
+   "Mustafa Kurban",
+   "Erchin Serpedin",
+   "Hasan Kurban"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci",
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Can Polat",
+  "pdf_url": "http://arxiv.org/pdf/2612.20220",
+  "primary_category": "cs.LG",
+  "published": "2026-12-12",
+  "tags": [],
+  "title": "Trustworthy materials discovery from machine learning at a fraction of ab initio cost",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20583": {
+  "abstract": "Property prediction and inverse design are two core tasks in data-driven materials discovery, yet existing methods typically model them separately. In mainstream closed-loop inverse design systems, structure generation and property evaluation are often performed by two independent models. Differences in their representation spaces and data distributions may lead to mismatched domains of applicability, introducing distribution shifts and evaluation biases that reduce the reliability and stability of the generation-evaluation process. In this work, we propose CatalytOne, a graph-text multimodal large language model that unifies catalytic material property prediction and CIF-level inverse generation within a shared representation space. CatalytOne adopts a two-stage training strategy. In the first stage, multimodal supervised fine-tuning jointly learns property prediction and inverse design, capturing the bidirectional relationship between catalytic configurations and target properties within a shared representation space. In the second stage, Group Relative Policy Optimization (GRPO) is introduced together with a multi-objective reward function that accounts for factors such as the physical plausibility of generated CIFs, thereby improving structural quality. Experimental results demonstrate that CatalytOne achieves strong performance on both property prediction and inverse design tasks.",
+  "authors": [
+   "Yanjie Li",
+   "Jian Xu",
+   "Shiming Xiang",
+   "Weijun Li",
+   "Cheng-lin Liu"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci",
+   "cs.AI"
+  ],
+  "comment": "This paper has been accepted for publication at AAAI 2027",
+  "first_author": "Yanjie Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.20583",
+  "primary_category": "cs.LG",
+  "published": "2026-12-13",
+  "tags": [
+   "catalysis",
+   "large-language-models",
+   "materials-discovery"
+  ],
+  "title": "CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.21401": {
+  "abstract": "We present CatHamIP, a single equivariant graph neural network for heterogeneous catalysis that predicts energy, forces, stress, and spin-polarized Kohn--Sham Hamiltonian matrices of multielement periodic systems in an atomic orbital basis. We pretrained CatHamIP on energies, forces, and stresses from a large-scale density-functional theory (DFT) dataset and on spin-independent Hamiltonian matrices distilled from a general-purpose machine-learning Hamiltonian model, and fine-tuned it on spin-polarized DFT data, mainly for metal surfaces and adsorbates. On surface test structures, CatHamIP predicted adsorption energies, band energies, and d-band centers with accuracy close to that of two standalone models trained separately, one on energy, forces, and stress only and the other on Hamiltonian matrices and magnetic moments. It also reproduced the well-known correlation between the adsorption energy and the d-band center on metals and alloys. For the H$_2$ dissociative adsorption on Cu(111), the activation energy relative to gas-phase H$_2$ and the clean surface agreed well with DFT calculations along the reaction path. The occupation of the anti-bonding $σ^*$ orbital of H$_2$, obtained from the predicted Hamiltonian matrices, increased sharply before the transition state, as in DFT, capturing the weakening and cleavage of the H--H bond in terms of electronic structure. In molecular dynamics of O on Co(0001), the d-band exchange splitting of O-bonded Co atoms correlated positively with the Co--O distance, again reproducing the DFT results. CatHamIP enables electronic structure analysis to be integrated directly into geometry optimization, reaction path searches, and molecular dynamics simulations.",
+  "authors": [
+   "Taishiro Wakamiya",
+   "Atsushi Ishikawa"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Taishiro Wakamiya",
+  "pdf_url": "http://arxiv.org/pdf/2612.21401",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-14",
+  "tags": [
+   "adsorption",
+   "adsorption-energy",
+   "catalysis",
+   "dft",
+   "graph-neural-networks",
+   "heterogeneous-catalysis",
+   "molecular-dynamics"
+  ],
+  "title": "CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21444": {
+  "abstract": "What do foundation machine-learned interatomic potentials learn beyond energies and forces? Here we investigate whether the information contained in these models can be used to predict properties for which they were not explicitly trained. We extract atomic embeddings from the energy prediction head of the Universal Model for Atoms (UMA) and use them to construct representations of molecules and materials without retraining the foundation model. Using a common strategy, we predict adsorption energies on metal surfaces, relaxed energies of high-entropy oxides, formation energies and bulk moduli of high-entropy alloys, and electronic properties and bond dissociation energies of fluorinated molecules. We also show that these representations complement conventional chemical and structural descriptors for predicting methane uptake in metal-organic frameworks. The resulting models achieve accuracy comparable to or better than that of models developed specifically for these systems. For high-entropy alloys, accurate predictions across thousands of compositions are obtained using only 100 training structures. Furthermore, distances between latent representations allow us to select representative training structures before their target properties are known, often improving prediction accuracy relative to random selection. These results demonstrate that the chemical information learned by foundation interatomic potentials can be reused to predict diverse properties and guide the selection of structures for subsequent calculations, reducing the need for both property-specific representations and additional reference data.",
+  "authors": [
+   "Liping Liu",
+   "Pranoy Ray",
+   "Andrea Darù",
+   "Hongliang Xin",
+   "Laura Gagliardi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.dis-nn",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Liping Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.21444",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "adsorption",
+   "adsorption-energy",
+   "metal-organic-frameworks"
+  ],
+  "title": "Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21545": {
+  "abstract": "Wastewater treatment plants face increasing pressure to meet stringent effluent standards while reducing energy consumption and greenhouse gas (GHG) emissions. Although mechanistic process models provide a rigorous basis for evaluating treatment performance and emissions, their practical application remains limited by the lack of scalable decision frameworks that translate model outputs, operational data, and engineering knowledge into actionable strategies under nonlinear dynamics, disturbances, and competing objectives. Here, we develop a multi-agent hybrid intelligence framework that, for the first time, enables automated, knowledge-informed simulation, diagnosis, and control strategy optimisation through the automatic generation of wastewater treatment digital twins. The framework integrates mechanistic modelling with a retrieval-augmented engineering knowledge base to support digital twin generation and domain-consistent reasoning. Equipped with specialised domain skills and tools, coordinated agents orchestrate simulations, interpret outputs, and evaluate operational adjustments under human oversight. We demonstrate the framework through digital twin generation, process anomaly diagnosis and corrective control under an influent disturbance, and multi-objective control optimisation. The results demonstrate its ability to diagnose process anomalies and identify operational strategies that maintain effluent compliance while reducing energy consumption and GHG emissions. By enabling transparent, knowledge-informed reasoning over mechanistic simulations, this framework transforms wastewater process modelling beyond conventional scenario analysis towards more efficient, resilient, and low-carbon operations.",
+  "authors": [
+   "Senyuan Gu",
+   "Ruihong Qiu",
+   "Mudi Zhai",
+   "Jiaying Li",
+   "Qixiang Zhu",
+   "Qingyun Zeng",
+   "Jaswinder Manjeet Singh",
+   "Ziping Wu",
+   "Bing-Jie Ni",
+   "T. David Waite",
+   "Haoran Duan"
+  ],
+  "categories": [
+   "cs.MA"
+  ],
+  "comment": null,
+  "first_author": "Senyuan Gu",
+  "pdf_url": "http://arxiv.org/pdf/2612.21545",
+  "primary_category": "cs.MA",
+  "published": "2026-12-14",
+  "tags": [
+   "digital-twin",
+   "process-modeling",
+   "wastewater-treatment"
+  ],
+  "title": "From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment",
+  "topics": [
+   "Digital Twins & Process Monitoring"
+  ],
+  "updated": "2026-12-14"
  }
 }

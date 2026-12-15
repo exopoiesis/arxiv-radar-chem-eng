@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electrochemical-systems — 360d</h1>
-  <span class="paper-count">39 papers</span>
+  <span class="paper-count">38 papers</span>
   <nav class="window-nav"><a href="electrochemical-systems-7d.html">7d</a> <a href="electrochemical-systems-30d.html">30d</a> <a href="electrochemical-systems-90d.html">90d</a> <strong>360d</strong> <a href="electrochemical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -242,11 +242,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22680.html">From Electrochemical Energy Storage to Next-Generation Intelligent Battery Technologies for Electric Vehicles: A Survey</a></div><div class="paper-tags"><a href="digital-twin-360d.html">digital-twin</a> · <a href="energy-storage-360d.html">energy-storage</a> · <a href="large-language-models-360d.html">large-language-models</a></div></td>
 <td>Abderaouf Bahi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22680">2512.22680</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23725.html">RUL-QMoE: Multiple Non-crossing Quantile Mixture-of-Experts for Probabilistic Remaining Useful Life Predictions of Varying Battery Materials</a></div><div class="paper-tags"><a href="energy-storage-360d.html">energy-storage</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Sel Ly et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23725">2512.23725</a></td>
 </tr>
 </tbody></table>

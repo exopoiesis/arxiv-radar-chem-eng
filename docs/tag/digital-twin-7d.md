@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11456.html">Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems</a></div><div class="paper-tags"><a href="energy-systems-7d.html">energy-systems</a></div></td>
-<td>Samrendra Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11456">2612.11456</a></td>
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21545.html">From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment</a></div><div class="paper-tags"><a href="process-modeling-7d.html">process-modeling</a> · <a href="wastewater-treatment-7d.html">wastewater-treatment</a></div></td>
+<td>Senyuan Gu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21545">2612.21545</a></td>
 </tr>
 </tbody></table>

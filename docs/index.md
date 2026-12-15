@@ -5,15 +5,57 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-14._
+_Updated 2026-12-15._
 
-**1302** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1310** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/graph-neural-networks-30d.html">graph-neural-networks</a> · <a href="tag/heterogeneous-catalysis-30d.html">heterogeneous-catalysis</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Taishiro Wakamiya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21444.html">Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/metal-organic-frameworks-30d.html">metal-organic-frameworks</a></div></td>
+<td>Liping Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21444">2612.21444</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21545.html">From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment</a></div><div class="paper-tags"><a href="tag/digital-twin-30d.html">digital-twin</a> · <a href="tag/process-modeling-30d.html">process-modeling</a> · <a href="tag/wastewater-treatment-30d.html">wastewater-treatment</a></div></td>
+<td>Senyuan Gu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21545">2612.21545</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20583.html">CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
+<td>Yanjie Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20583">2612.20583</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.19557.html">AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
+<td>Bin Shao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19557">2612.19557</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20220.html">Trustworthy materials discovery from machine learning at a fraction of ab initio cost</a></div></td>
+<td>Can Polat et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20220">2612.20220</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18044.html">GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/catalyst-design-30d.html">catalyst-design</a> · <a href="tag/dft-30d.html">dft</a></div></td>
+<td>Yipeng Su et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18044">2612.18044</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.18431.html">Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations</a></div></td>
@@ -31,6 +73,12 @@ _Updated 2026-12-14._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16685.html">Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis</a></div><div class="paper-tags"><a href="tag/electrochemical-systems-30d.html">electrochemical-systems</a> · <a href="tag/electrolysis-30d.html">electrolysis</a> · <a href="tag/energy-systems-30d.html">energy-systems</a> · <a href="tag/hydrogen-production-30d.html">hydrogen-production</a> · <a href="tag/physics-informed-ml-30d.html">physics-informed-ml</a></div></td>
 <td>Mohammad Abdul Baseer et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16685">2612.16685</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17788.html">Recovering Variable-Level Sensitivities in Controlled Koopman Models</a></div><div class="paper-tags"><a href="tag/process-monitoring-30d.html">process-monitoring</a></div></td>
+<td>Amirhossein Ravari et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17788">2612.17788</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -145,53 +193,5 @@ _Updated 2026-12-14._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06549.html">Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
 <td>Jianan Nie et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06549">2612.06549</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04132.html">Optimal tacking maneuvers of sail membranes</a></div><div class="paper-tags"><a href="tag/optimal-control-30d.html">optimal-control</a></div></td>
-<td>Silas Alben et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04132">2612.04132</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.01886.html">CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
-<td>Jihang Zhai et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01886">2612.01886</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32261.html">A quantum-inspired spiking variational autoencoder for robust anomaly detection at the LHC</a></div><div class="paper-tags"><a href="tag/anomaly-detection-30d.html">anomaly-detection</a></div></td>
-<td>Dean Brand et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32261">2611.32261</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33097.html">From dispersal to patrol: the extracellular matrix shapes an annealing-like search by Drosophila embryonic macrophages</a></div></td>
-<td>Nickolay Korabel et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33097">2611.33097</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.30828.html">Real-time optimization with online learning for pressure swing adsorption</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/optimal-control-30d.html">optimal-control</a> · <a href="tag/pressure-swing-adsorption-30d.html">pressure-swing-adsorption</a></div></td>
-<td>Carine de Menezes Rebello et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30828">2611.30828</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.35018.html">Design under Throughput Scale-Up: Equations that Transfer the Pressure-Conversion Front to Untested Flow Rates in a Reactive Tesla-Valve Micromixer</a></div><div class="paper-tags"><a href="tag/bayesian-inference-30d.html">bayesian-inference</a> · <a href="tag/cfd-30d.html">cfd</a></div></td>
-<td>Patrick Souza Lima et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35018">2611.35018</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.25607.html">PSTO: A PDE-structured transport operator with shared implicit updates for multiscale CDR systems</a></div><div class="paper-tags"><a href="tag/reaction-kinetics-30d.html">reaction-kinetics</a></div></td>
-<td>Kaiwen Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25607">2611.25607</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.26966.html">Keep the Process, Change the Supplier: Runtime Governance for Tool-Using AI Agents</a></div><div class="paper-tags"><a href="tag/process-control-30d.html">process-control</a></div></td>
-<td>Deepak Waghmare et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26966">2611.26966</a></td>
 </tr>
 </tbody></table>
