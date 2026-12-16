@@ -5,15 +5,27 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-15._
+_Updated 2026-12-16._
 
-**1310** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1315** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.23560.html">Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab</a></div><div class="paper-tags"><a href="tag/physics-informed-ml-30d.html">physics-informed-ml</a></div></td>
+<td>Jacob Whitehill et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23560">2612.23560</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24924.html">Bayesian Inverse Uncertainty Quantification for Coupled 1D-3D Models of Advanced Nuclear Systems</a></div><div class="paper-tags"><a href="tag/cfd-30d.html">cfd</a> · <a href="tag/gaussian-process-30d.html">gaussian-process</a> · <a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
+<td>Zikang Yao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24924">2612.24924</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/graph-neural-networks-30d.html">graph-neural-networks</a> · <a href="tag/heterogeneous-catalysis-30d.html">heterogeneous-catalysis</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
@@ -33,10 +45,22 @@ _Updated 2026-12-15._
 <td><a href="http://arxiv.org/abs/2612.21545">2612.21545</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21604.html">HS-PDG: A Hierarchical Symbolic Flow Controller for Stage-Aware Persuasive Dialogue Generation</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/process-control-30d.html">process-control</a></div></td>
+<td>Dingyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21604">2612.21604</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20583.html">CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
 <td>Yanjie Li et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20583">2612.20583</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.19548.html">Taming AI Data Center Power Ramps With Changepoint Detection and Energy Storage Control</a></div><div class="paper-tags"><a href="tag/energy-storage-30d.html">energy-storage</a> · <a href="tag/optimal-control-30d.html">optimal-control</a></div></td>
+<td>Nardos Belay Abera et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19548">2612.19548</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-12</td>
@@ -49,6 +73,12 @@ _Updated 2026-12-15._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20220.html">Trustworthy materials discovery from machine learning at a fraction of ab initio cost</a></div></td>
 <td>Can Polat et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20220">2612.20220</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17790.html">UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management</a></div><div class="paper-tags"><a href="tag/battery-modeling-30d.html">battery-modeling</a> · <a href="tag/energy-storage-30d.html">energy-storage</a> · <a href="tag/system-identification-30d.html">system-identification</a></div></td>
+<td>Hyungjun Ha et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17790">2612.17790</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-11</td>
@@ -163,35 +193,5 @@ _Updated 2026-12-15._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12608.html">Comparison of Semiempirical and Machine Learning Models for Reactor Pressure Vessel Embrittlement at High Fluence</a></div></td>
 <td>Ryan Jacobs et al.</td>
 <td><a href="http://arxiv.org/abs/2612.12608">2612.12608</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05340.html">MechParser: A Vision-Language Framework for Parsing Chemical Reaction Mechanism Diagrams</a></div><div class="paper-tags"><a href="tag/process-modeling-30d.html">process-modeling</a></div></td>
-<td>Yufan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05340">2612.05340</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/metal-organic-frameworks-30d.html">metal-organic-frameworks</a></div></td>
-<td>Nancy Semwal et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05888.html">Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Harveen Kaur et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05888">2612.05888</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06514.html">Enhancing Sensitivity of Optical Refractive Index Sensors Using Uniaxial Crystals</a></div><div class="paper-tags"><a href="tag/process-control-30d.html">process-control</a></div></td>
-<td>German E. Caro et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06514">2612.06514</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06549.html">Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
-<td>Jianan Nie et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06549">2612.06549</a></td>
 </tr>
 </tbody></table>

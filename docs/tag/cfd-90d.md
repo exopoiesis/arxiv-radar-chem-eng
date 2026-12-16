@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24924.html">Bayesian Inverse Uncertainty Quantification for Coupled 1D-3D Models of Advanced Nuclear Systems</a></div><div class="paper-tags"><a href="gaussian-process-90d.html">gaussian-process</a> · <a href="uncertainty-quantification-90d.html">uncertainty-quantification</a></div></td>
+<td>Zikang Yao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24924">2612.24924</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35018.html">Design under Throughput Scale-Up: Equations that Transfer the Pressure-Conversion Front to Untested Flow Rates in a Reactive Tesla-Valve Micromixer</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a></div></td>
 <td>Patrick Souza Lima et al.</td>
@@ -68,11 +74,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28658.html">General model for shear stress and surface pressure distributions for flow over spheres</a></div><div class="paper-tags"><a href="heat-transfer-90d.html">heat-transfer</a></div></td>
 <td>Bryce Daniels et al.</td>
 <td><a href="http://arxiv.org/abs/2609.28658">2609.28658</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18917.html">Influence of fluidizing medium on hydrodynamics and particle mixing in a binary fluidized bed: a CFD-DEM study</a></div><div class="paper-tags"><a href="multiphase-flow-90d.html">multiphase-flow</a></div></td>
-<td>Ravinder Nath et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18917">2609.18917</a></td>
 </tr>
 </tbody></table>

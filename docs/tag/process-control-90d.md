@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21604.html">HS-PDG: A Hierarchical Symbolic Flow Controller for Stage-Aware Persuasive Dialogue Generation</a></div><div class="paper-tags"><a href="large-language-models-90d.html">large-language-models</a></div></td>
+<td>Dingyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21604">2612.21604</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12292.html">An agentic CVD platform for human-AI collaborative investigation of 2D material growth</a></div></td>
 <td>Anamika Sen et al.</td>
@@ -56,11 +62,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18638.html">A Closed-Loop Model of an Anion Exchange Membrane Electrolyser Based on Operational Data</a></div><div class="paper-tags"><a href="electrolysis-90d.html">electrolysis</a> · <a href="hydrogen-production-90d.html">hydrogen-production</a></div></td>
 <td>Maiken Borud Omtveit et al.</td>
 <td><a href="http://arxiv.org/abs/2609.18638">2609.18638</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.16680.html">little m: An AI Agent for Industrial Process Optimization</a></div><div class="paper-tags"><a href="large-language-models-90d.html">large-language-models</a></div></td>
-<td>Yongchao Ye et al.</td>
-<td><a href="http://arxiv.org/abs/2609.16680">2609.16680</a></td>
 </tr>
 </tbody></table>

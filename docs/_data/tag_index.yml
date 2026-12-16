@@ -11,21 +11,21 @@
   count: 10
   total: 178
   group: reactions
+- name: large-language-models
+  count: 7
+  total: 137
+  group: architectures
 - name: adsorption-energy
   count: 6
   total: 34
   group: reactions
-- name: large-language-models
-  count: 6
-  total: 136
-  group: architectures
 - name: gaussian-process
-  count: 4
-  total: 66
+  count: 5
+  total: 67
   group: methods
 - name: process-control
-  count: 4
-  total: 57
+  count: 5
+  total: 58
   group: control
 - name: bayesian-inference
   count: 3
@@ -43,6 +43,10 @@
   count: 3
   total: 25
   group: energy
+- name: energy-storage
+  count: 3
+  total: 161
+  group: energy
 - name: graph-neural-networks
   count: 3
   total: 42
@@ -59,10 +63,18 @@
   count: 3
   total: 82
   group: control
+- name: optimal-control
+  count: 3
+  total: 40
+  group: control
 - name: surrogate-modeling
   count: 3
   total: 95
   group: modeling
+- name: cfd
+  count: 2
+  total: 100
+  group: fluids
 - name: chemical-engineering
   count: 2
   total: 118
@@ -79,10 +91,10 @@
   count: 2
   total: 74
   group: materials
-- name: optimal-control
+- name: physics-informed-ml
   count: 2
-  total: 39
-  group: control
+  total: 51
+  group: methods
 - name: process-modeling
   count: 2
   total: 32
@@ -99,22 +111,18 @@
   count: 1
   total: 19
   group: monitoring
+- name: battery-modeling
+  count: 1
+  total: 33
+  group: energy
 - name: catalyst-design
   count: 1
   total: 36
   group: reactions
-- name: cfd
-  count: 1
-  total: 99
-  group: fluids
 - name: crystallization
   count: 1
   total: 23
   group: separations
-- name: energy-storage
-  count: 1
-  total: 159
-  group: energy
 - name: fault-detection
   count: 1
   total: 23
@@ -131,10 +139,6 @@
   count: 1
   total: 16
   group: energy
-- name: physics-informed-ml
-  count: 1
-  total: 50
-  group: methods
 - name: pressure-swing-adsorption
   count: 1
   total: 2
@@ -147,6 +151,14 @@
   count: 1
   total: 69
   group: separations
+- name: system-identification
+  count: 1
+  total: 33
+  group: modeling
+- name: uncertainty-quantification
+  count: 1
+  total: 58
+  group: methods
 - name: wastewater-treatment
   count: 1
   total: 23
@@ -162,10 +174,6 @@
 - name: ammonia-synthesis
   count: 0
   total: 4
-  group: energy
-- name: battery-modeling
-  count: 0
-  total: 32
   group: energy
 - name: bubble-column
   count: 0
@@ -343,10 +351,6 @@
   count: 0
   total: 0
   group: separations
-- name: system-identification
-  count: 0
-  total: 32
-  group: modeling
 - name: techno-economic-analysis
   count: 0
   total: 3
@@ -363,10 +367,6 @@
   count: 0
   total: 14
   group: fluids
-- name: uncertainty-quantification
-  count: 0
-  total: 57
-  group: methods
 - name: zeolites
   count: 0
   total: 7

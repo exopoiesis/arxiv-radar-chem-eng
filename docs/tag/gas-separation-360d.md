@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gas-separation — 360d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><a href="gas-separation-7d.html">7d</a> <a href="gas-separation-30d.html">30d</a> <a href="gas-separation-90d.html">90d</a> <strong>360d</strong> <a href="gas-separation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -56,11 +56,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.21511.html">Oxygen permeability and stability in the entropy-stabilized Co-based Perovskite oxygen permeable membranes</a></div><div class="paper-tags"><a href="carbon-capture-360d.html">carbon-capture</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="chemical-engineering-360d.html">chemical-engineering</a></div></td>
 <td>Zaichen Xiang et al.</td>
 <td><a href="http://arxiv.org/abs/2602.21511">2602.21511</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.09855.html">Dielectrocapillarity for exquisite control of fluids</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="energy-storage-360d.html">energy-storage</a></div></td>
-<td>Anna T. Bui et al.</td>
-<td><a href="http://arxiv.org/abs/2503.09855">2503.09855</a></td>
 </tr>
 </tbody></table>

@@ -648,6 +648,32 @@
   ],
   "updated": "2026-12-10"
  },
+ "2612.17790": {
+  "abstract": "Accurate and deployable Li-ion battery state-of-health (SOH) estimation is critical for safe and reliable operation in electric vehicles and other applications. Conventional model-based methods provide physical interpretability but remain sensitive to modeling assumptions and tuning, whereas many data-driven methods rely on high-dimensional inputs, temporal windows, or additional sensing hardware that limit real-time embedded deployment. This paper proposes a physics-informed hybrid framework for online, minimum-latency SOH estimation that combines unscented Kalman filter (UKF)-based joint state and parameter estimation with lightweight neural networks. The filter extracts structured degradation indicators, namely, estimated capacity and internal resistance from online voltage, current, and temperature measurements. Next, randomized usage profiles from the NASA battery aging dataset are used to compare different feature configurations and neural backbones, and the configuration with the highest accuracy is selected for further experiments. A focused analysis of robustness to multiple full-precision (FP32) training variants is performed, with the best performing variant achieving an RMSE of 0.3484\\%. Furthermore, the effect of post-training quantization on the variants is evaluated, and the results indicate that the accuracy after dynamic-range quantization is preserved. The best quantized variant achieves an RMSE of 0.3540%; therefore, this variant is deployed on the STM32G474RE microcontroller, where the model size reduction is 87.58\\% w.r.t. FP32, and the inference latency is 1.883~ms. These results demonstrate accurate and stable online SOH estimation that can be directly implemented within battery management systems of electric vehicles, electric vertical take-off and landing aircraft, and battery energy storage systems.",
+  "authors": [
+   "Hyungjun Ha",
+   "Aryan Chollera",
+   "Byunghoo Jung"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": null,
+  "first_author": "Hyungjun Ha",
+  "pdf_url": "http://arxiv.org/pdf/2612.17790",
+  "primary_category": "eess.SY",
+  "published": "2026-12-11",
+  "tags": [
+   "battery-modeling",
+   "energy-storage",
+   "system-identification"
+  ],
+  "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+  "topics": [
+   "Energy, Sustainability & Electrochemical Systems"
+  ],
+  "updated": "2026-12-11"
+ },
  "2612.18044": {
   "abstract": "Identifying the most stable configuration for a given adsorbate-catalyst system is crucial for catalyst design. Traditional methods rely on computationally expensive density functional theory computations. Although geometric deep learning has emerged as an efficient alternative, its high computational cost for processing complex 3D structures limits scalability in high-throughput screening. This work proposes an optimal transport-based framework that learns a mapping from textual descriptors to geometric structures, enabling geometry-free inference at test time for high-throughput screening. Specifically, we formulate the mapping between textual descriptor distributions and geometry distributions as an optimal transport problem. We propose a refined optimal transport approach that operates at both the group level and the sample level, enabling high-precision one-to-one mapping from textual descriptors to geometries. Once trained, our model predicts relaxed adsorption energies of configurations directly from textual descriptors alone, allowing rapid energy prediction across numerous candidate configurations and identifying the optimal one. On the initial structure-to-relaxed-energy task, the proposed method achieves comparable accuracy while being more than 12x faster than geometric models.",
   "authors": [
@@ -675,7 +701,8 @@
   ],
   "title": "GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification",
   "topics": [
-   "Catalysis & Materials for Chemical Engineering"
+   "Catalysis & Materials for Chemical Engineering",
+   "Separation Processes & Transport Phenomena"
   ],
   "updated": "2026-12-11"
  },
@@ -696,9 +723,35 @@
   "tags": [],
   "title": "Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations",
   "topics": [
-   "Reaction Engineering & Kinetics"
+   "Reaction Engineering & Kinetics",
+   "Uncertainty Quantification & Bayesian Methods"
   ],
   "updated": "2026-12-11"
+ },
+ "2612.19548": {
+  "abstract": "Artificial intelligence (AI) data centers exhibit rapid power fluctuations, as large numbers of processors running heterogeneous workloads cause sharp sub-second power swings, creating significant grid ramp-rate challenges. Hybrid energy storage systems (HESS) offer a promising solution to mitigate these fluctuations. However, designing computationally efficient controllers that can handle the stochastic and heterogeneous nature of these power profiles remains a challenge. This paper proposes a novel workload-aware hybrid energy storage system control framework for mitigating fast power fluctuations. The core idea is to decompose AI power profiles by timescale using a lightweight adaptive changepoint detection, which extracts dominant power transitions from stochastic workload traces as a piecewise-constant battery reference and leaves the residual high-frequency fluctuations to a supercapacitor (SC). Exploiting the structure of the resulting battery-SC control problem, we develop closed-form optimal control laws that coordinate both devices in real time without iterative optimization. The framework is validated on experimentally measured graphics processing unit (GPU) power traces from training and inference workloads, capturing the heterogeneity of AI power profiles, for both distributed (rack-level) and centralized (row-level) HESS. At the row level, the HESS reduces the mean and 95th-percentile ramp rates by 91.5% and 91.6% during training and by 75.0% and 77.9% during inference, respectively. Compared with an exact mixed-integer optimization baseline, the proposed controller achieves a comparable ramp-rate reduction and battery degradation while significantly reducing the computation time. Overall, the framework provides a scalable and practical solution for integrating HESS into AI data centers.",
+  "authors": [
+   "Nardos Belay Abera",
+   "Petr Musilek",
+   "Yize Chen"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": null,
+  "first_author": "Nardos Belay Abera",
+  "pdf_url": "http://arxiv.org/pdf/2612.19548",
+  "primary_category": "eess.SY",
+  "published": "2026-12-12",
+  "tags": [
+   "energy-storage",
+   "optimal-control"
+  ],
+  "title": "Taming AI Data Center Power Ramps With Changepoint Detection and Energy Storage Control",
+  "topics": [
+   "Energy, Sustainability & Electrochemical Systems"
+  ],
+  "updated": "2026-12-12"
  },
  "2612.19557": {
   "abstract": "We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter supports foundational electronic-structure calculations alongside three active research domains---catalysis, defects, and lattice dynamics. We illustrate these workflows with three examples: band-structure calculations for bulk silicon, hydrogen adsorption on Pt(111), and calculations of silicon phonons and lattice thermal conductivity. AIMS-Matter automates routine setup, execution, and analysis while allowing researchers to specify the physical model and trace reported results back to the underlying calculations. By connecting reusable tools for first-principles calculations, AIMS-Matter aims to serve as computational infrastructure for materials research.",
@@ -813,7 +866,8 @@
   ],
   "title": "CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis",
   "topics": [
-   "Catalysis & Materials for Chemical Engineering"
+   "Catalysis & Materials for Chemical Engineering",
+   "Separation Processes & Transport Phenomena"
   ],
   "updated": "2026-12-14"
  },
@@ -877,8 +931,89 @@
   ],
   "title": "From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment",
   "topics": [
-   "Digital Twins & Process Monitoring"
+   "Digital Twins & Process Monitoring",
+   "Process Modeling & System Identification",
+   "Separation Processes & Transport Phenomena"
   ],
   "updated": "2026-12-14"
+ },
+ "2612.21604": {
+  "abstract": "Despite the growing fluency and adaptability of large language models, current persuasive dialogue systems often formulate persuasion as a single terminal objective: whether the persuadee is eventually convinced. This outcome-centric view overlooks the progressive nature of persuasion and lacks explicit hierarchical control over when to repair the current stage and when to advance the dialogue. As a result, systems may suffer from stage-timing errors and untargeted repairs in multi-turn interaction. To address this limitation, we propose HS-PDG, a stage-aware persuasive dialogue generation framework based on a Hierarchical Symbolic Flow Controller. HS-PDG recasts persuasive dialogue as a neuro-symbolic process-control problem by decomposing persuasion into three stages: Attention, Comprehension, and Acceptance. Within each stage, stage-specific symbolic flows diagnose stage conditions and guide targeted repair when needed, while a stage-level transition controller regulates cross-stage progression. This design explicitly separates in-stage repair, cross-stage progression, and final success judgment within a closed-loop persuasive process. Across two benchmarks, six diverse LLM backbones (five repeated runs per setting), component ablations, threshold-perturbation analyses, and stage-flow diagnostics, HS-PDG achieves higher average persuasion success while reducing token cost, demonstrating the effectiveness of explicit neuro-symbolic process control for persuasive dialogue generation.",
+  "authors": [
+   "Dingyi Zhang",
+   "Ziqing Zhuang",
+   "Ziyang Ma",
+   "Deyu Zhou"
+  ],
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "42 pages, 27 figures",
+  "first_author": "Dingyi Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.21604",
+  "primary_category": "cs.CL",
+  "published": "2026-12-14",
+  "tags": [
+   "large-language-models",
+   "process-control"
+  ],
+  "title": "HS-PDG: A Hierarchical Symbolic Flow Controller for Stage-Aware Persuasive Dialogue Generation",
+  "topics": [
+   "Process Control & Optimization"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.23560": {
+  "abstract": "We investigate how to apply physics informed neural networks (PINNs) to model the neutron flux over a 1-d slab during a reactor transient. In an idealized reactor scenario in which the true neutron flux $φ$ and one-family delayed precursor $C$ can be derived analytically via a manufactured solution , we show that (1) standard PINN training, along with many variants (such as dynamically reweighted loss terms, different model sizes and designs, and gradient surgery), fails due to the neural network collapsing to a near-constant solution, even with L-BFGS post-training. Here, successful PINN training is achieved with (2) a multiplicative ansatz for $φ$ that enforces the initial and boundary conditions by definition along with (3) decoupling the training of $φ$ and $C$ by estimating the pre-cursor via Gaussian quadrature. Using the proposed method, the neutron flux $φ$ was estimated with a relative error of less than $2.5\\times 10^{-3}$ w.r.t.~ground-truth values. Finally, (4) we show a proof-of-concept of training a single PINN to estimate the flux over an entire family of possible flux transients and then illustrate how the inverse problem can be solved, using a small set of flux sensors to recover the specific transient and the full spatiotemporal flux field.",
+  "authors": [
+   "Jacob Whitehill",
+   "Xinyan Wang",
+   "Stephen Lam"
+  ],
+  "categories": [
+   "cs.AI",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Jacob Whitehill",
+  "pdf_url": "http://arxiv.org/pdf/2612.23560",
+  "primary_category": "cs.AI",
+  "published": "2026-12-15",
+  "tags": [
+   "physics-informed-ml"
+  ],
+  "title": "Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab",
+  "topics": [
+   "Process Modeling & System Identification"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24924": {
+  "abstract": "Predictive safety analysis of advanced nuclear reactors requires models that resolve the three-dimensional behaviour of key components within the response of the whole system. Coupling a system thermal-hydraulic (STH) code with computational fluid dynamics (CFD) provides such models, but a coupled transient takes weeks to compute. Bayesian inverse uncertainty quantification (IUQ), whose parameter estimates depend on how the components are represented, has therefore been applied to STH and CFD models only separately. We present the first Bayesian IUQ framework calibrated against two-way coupled STH-CFD transients and apply it to Flownex SE-OpenFOAM simulations of the fuel-pin simulator (FPS) of the NACIE-UP loop during a protected loss-of-flow transient. Design points drawn from the 1D posterior concentrate the coupled runs near the expected posterior, and a differentiable principal component-Gaussian process surrogate of the coupled trajectories allows Metropolis-adjusted microcanonical Langevin Monte Carlo sampling in about one minute. The framework requires 81 training transients and five verification replays, nearly two orders of magnitude fewer than direct sampling. Resolving the FPS in three dimensions shifts the posterior means of the flow-coefficient and thermal-capacitance factors by 6.6 and 4.7 standard deviations of the 1D posterior: a narrow posterior under one model structure does not bound the effect of another. The coupled model reduces the mass-flow error by 44%, mainly during the flow coast-down, and the error of the withheld FPS outlet temperature by 15%. Coupled replays agree with the surrogate to within 0.14 K and resolve sub-channel temperature differences of 37-120 K, more than ten times those between the 5% and 95% posterior-quantile states.",
+  "authors": [
+   "Zikang Yao",
+   "Eugene Yee",
+   "Fue-Sang Lien"
+  ],
+  "categories": [
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Zikang Yao",
+  "pdf_url": "http://arxiv.org/pdf/2612.24924",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-15",
+  "tags": [
+   "cfd",
+   "gaussian-process",
+   "uncertainty-quantification"
+  ],
+  "title": "Bayesian Inverse Uncertainty Quantification for Coupled 1D-3D Models of Advanced Nuclear Systems",
+  "topics": [
+   "Computational Fluid Dynamics & Multiphase Flow",
+   "Process Modeling & System Identification",
+   "Uncertainty Quantification & Bayesian Methods"
+  ],
+  "updated": "2026-12-15"
  }
 }
