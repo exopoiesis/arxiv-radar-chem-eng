@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25607.html">A cloud-based scientific agentic system for geophysics analysis</a></div></td>
+<td>Chao Zeng</td>
+<td><a href="http://arxiv.org/abs/2612.25607">2612.25607</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21604.html">HS-PDG: A Hierarchical Symbolic Flow Controller for Stage-Aware Persuasive Dialogue Generation</a></div><div class="paper-tags"><a href="process-control-90d.html">process-control</a></div></td>
 <td>Dingyi Zhang et al.</td>
@@ -134,11 +140,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.27050.html">Merging Large Language Models and Battery Physics for User-Aware Electric Vehicle Driving Management</a></div><div class="paper-tags"><a href="battery-modeling-90d.html">battery-modeling</a></div></td>
 <td>Yukta Pareek et al.</td>
 <td><a href="http://arxiv.org/abs/2609.27050">2609.27050</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19837.html">Machine Learning for High-Entropy Catalysts: Methods and Applications</a></div><div class="paper-tags"><a href="catalysis-90d.html">catalysis</a></div></td>
-<td>Hao Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2609.19837">2609.19837</a></td>
 </tr>
 </tbody></table>

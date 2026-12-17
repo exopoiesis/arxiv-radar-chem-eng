@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>electrolysis — 90d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><a href="electrolysis-7d.html">7d</a> <a href="electrolysis-30d.html">30d</a> <strong>90d</strong> <a href="electrolysis-360d.html">360d</a> <a href="electrolysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -50,11 +50,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.30133.html">AI-guided high-throughput discovery of iridium- and ruthenium-free palladium-oxide catalysts for durable acidic oxygen evolution</a></div><div class="paper-tags"><a href="bayesian-inference-90d.html">bayesian-inference</a> · <a href="catalysis-90d.html">catalysis</a> · <a href="electrochemical-systems-90d.html">electrochemical-systems</a> · <a href="oxygen-evolution-90d.html">oxygen-evolution</a></div></td>
 <td>Ken J. Jenewein et al.</td>
 <td><a href="http://arxiv.org/abs/2609.30133">2609.30133</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.18638.html">A Closed-Loop Model of an Anion Exchange Membrane Electrolyser Based on Operational Data</a></div><div class="paper-tags"><a href="hydrogen-production-90d.html">hydrogen-production</a> · <a href="process-control-90d.html">process-control</a></div></td>
-<td>Maiken Borud Omtveit et al.</td>
-<td><a href="http://arxiv.org/abs/2609.18638">2609.18638</a></td>
 </tr>
 </tbody></table>

@@ -5,9 +5,9 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-16._
+_Updated 2026-12-17._
 
-**1315** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1316** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -25,6 +25,12 @@ _Updated 2026-12-16._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.24924.html">Bayesian Inverse Uncertainty Quantification for Coupled 1D-3D Models of Advanced Nuclear Systems</a></div><div class="paper-tags"><a href="tag/cfd-30d.html">cfd</a> · <a href="tag/gaussian-process-30d.html">gaussian-process</a> · <a href="tag/uncertainty-quantification-30d.html">uncertainty-quantification</a></div></td>
 <td>Zikang Yao et al.</td>
 <td><a href="http://arxiv.org/abs/2612.24924">2612.24924</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25607.html">A cloud-based scientific agentic system for geophysics analysis</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
+<td>Chao Zeng</td>
+<td><a href="http://arxiv.org/abs/2612.25607">2612.25607</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-14</td>
@@ -187,11 +193,5 @@ _Updated 2026-12-16._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07458.html">Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential</a></div><div class="paper-tags"><a href="tag/gas-separation-30d.html">gas-separation</a> · <a href="tag/metal-organic-frameworks-30d.html">metal-organic-frameworks</a></div></td>
 <td>Sunghyun Yoon et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07458">2612.07458</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12608.html">Comparison of Semiempirical and Machine Learning Models for Reactor Pressure Vessel Embrittlement at High Fluence</a></div></td>
-<td>Ryan Jacobs et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12608">2612.12608</a></td>
 </tr>
 </tbody></table>
