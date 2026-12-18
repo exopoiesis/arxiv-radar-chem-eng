@@ -23,18 +23,6 @@
   count: 5
   total: 58
   group: control
-- name: gaussian-process
-  count: 4
-  total: 67
-  group: methods
-- name: bayesian-inference
-  count: 3
-  total: 68
-  group: methods
-- name: digital-twin
-  count: 3
-  total: 51
-  group: monitoring
 - name: electrolysis
   count: 3
   total: 25
@@ -43,26 +31,18 @@
   count: 3
   total: 161
   group: energy
-- name: materials-discovery
-  count: 3
-  total: 48
-  group: materials
 - name: metal-organic-frameworks
   count: 3
   total: 40
   group: separations
-- name: mpc
-  count: 3
-  total: 82
-  group: control
 - name: optimal-control
   count: 3
   total: 40
   group: control
-- name: surrogate-modeling
-  count: 3
-  total: 95
-  group: modeling
+- name: bayesian-inference
+  count: 2
+  total: 68
+  group: methods
 - name: cfd
   count: 2
   total: 100
@@ -71,6 +51,10 @@
   count: 2
   total: 118
   group: domain
+- name: digital-twin
+  count: 2
+  total: 51
+  group: monitoring
 - name: electrochemical-systems
   count: 2
   total: 71
@@ -79,6 +63,10 @@
   count: 2
   total: 41
   group: energy
+- name: gaussian-process
+  count: 2
+  total: 67
+  group: methods
 - name: graph-neural-networks
   count: 2
   total: 42
@@ -87,10 +75,18 @@
   count: 2
   total: 19
   group: reactions
+- name: materials-discovery
+  count: 2
+  total: 48
+  group: materials
 - name: molecular-dynamics
   count: 2
   total: 74
   group: materials
+- name: mpc
+  count: 2
+  total: 82
+  group: control
 - name: physics-informed-ml
   count: 2
   total: 51
@@ -103,6 +99,10 @@
   count: 2
   total: 21
   group: monitoring
+- name: surrogate-modeling
+  count: 2
+  total: 95
+  group: modeling
 - name: active-learning
   count: 1
   total: 52

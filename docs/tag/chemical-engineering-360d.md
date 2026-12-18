@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>chemical-engineering — 360d</h1>
-  <span class="paper-count">56 papers</span>
+  <span class="paper-count">55 papers</span>
   <nav class="window-nav"><a href="chemical-engineering-7d.html">7d</a> <a href="chemical-engineering-30d.html">30d</a> <a href="chemical-engineering-90d.html">90d</a> <strong>360d</strong> <a href="chemical-engineering-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -344,11 +344,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.06776.html">From Text to Simulation: A Multi-Agent LLM Workflow for Automated Chemical Process Design</a></div><div class="paper-tags"><a href="large-language-models-360d.html">large-language-models</a> · <a href="process-design-360d.html">process-design</a> · <a href="process-simulation-360d.html">process-simulation</a></div></td>
 <td>Xufei Tian et al.</td>
 <td><a href="http://arxiv.org/abs/2601.06776">2601.06776</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19147.html">RP-CATE: Recurrent Perceptron-based Channel Attention Transformer Encoder for Industrial Hybrid Modeling</a></div><div class="paper-tags"><a href="process-modeling-360d.html">process-modeling</a></div></td>
-<td>Haoran Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19147">2512.19147</a></td>
 </tr>
 </tbody></table>
