@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27644.html">Digital Twins for Chemical Engineering Research, Education, and Outreach</a></div><div class="paper-tags"><a href="chemical-engineering-360d.html">chemical-engineering</a> · <a href="digital-twin-360d.html">digital-twin</a></div></td>
+<td>Victor M. Zavala et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27644">2612.27644</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25607.html">A cloud-based scientific agentic system for geophysics analysis</a></div></td>
 <td>Chao Zeng</td>
@@ -530,11 +536,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22680.html">From Electrochemical Energy Storage to Next-Generation Intelligent Battery Technologies for Electric Vehicles: A Survey</a></div><div class="paper-tags"><a href="digital-twin-360d.html">digital-twin</a> · <a href="electrochemical-systems-360d.html">electrochemical-systems</a> · <a href="energy-storage-360d.html">energy-storage</a></div></td>
 <td>Abderaouf Bahi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22680">2512.22680</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20084.html">QE-Catalytic: A Graph-Language Multimodal Base Model for Relaxed-Energy Prediction in Catalytic Adsorption</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="graph-neural-networks-360d.html">graph-neural-networks</a></div></td>
-<td>Yanjie Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20084">2512.20084</a></td>
 </tr>
 </tbody></table>

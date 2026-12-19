@@ -5,15 +5,27 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-18._
+_Updated 2026-12-19._
 
-**1316** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1318** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27756.html">A conditional flow matching model for heterogeneous catalyst design</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/electrocatalysis-30d.html">electrocatalysis</a> · <a href="tag/hydrogen-evolution-30d.html">hydrogen-evolution</a></div></td>
+<td>Dean M. Sweeney et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27756">2612.27756</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27644.html">Digital Twins for Chemical Engineering Research, Education, and Outreach</a></div><div class="paper-tags"><a href="tag/chemical-engineering-30d.html">chemical-engineering</a> · <a href="tag/digital-twin-30d.html">digital-twin</a> · <a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
+<td>Victor M. Zavala et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27644">2612.27644</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.23560.html">Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab</a></div><div class="paper-tags"><a href="tag/physics-informed-ml-30d.html">physics-informed-ml</a></div></td>
@@ -181,17 +193,5 @@ _Updated 2026-12-18._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07160.html">Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations</a></div><div class="paper-tags"><a href="tag/energy-storage-30d.html">energy-storage</a></div></td>
 <td>Tien-Khai Nguyen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07160">2612.07160</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07162.html">Large DRT Model: Brute-Force Deconvolution of Impedance Spectra</a></div><div class="paper-tags"><a href="tag/electrochemical-systems-30d.html">electrochemical-systems</a> · <a href="tag/electrolysis-30d.html">electrolysis</a> · <a href="tag/fuel-cells-30d.html">fuel-cells</a> · <a href="tag/process-monitoring-30d.html">process-monitoring</a></div></td>
-<td>Pavle Boškoski et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07162">2612.07162</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07458.html">Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential</a></div><div class="paper-tags"><a href="tag/gas-separation-30d.html">gas-separation</a> · <a href="tag/metal-organic-frameworks-30d.html">metal-organic-frameworks</a></div></td>
-<td>Sunghyun Yoon et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07458">2612.07458</a></td>
 </tr>
 </tbody></table>

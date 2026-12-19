@@ -1,8 +1,8 @@
-## Updated on 2026.12.18
+## Updated on 2026.12.19
 
 > Top 50 most recent papers per topic. For full filtering by date or tag, see [GitHub Pages](./docs/).
 
-**Total corpus:** 1316 papers across 26 months.
+**Total corpus:** 1318 papers across 26 months.
 
 <details>
   <summary>Table of Contents</summary>
@@ -79,7 +79,7 @@
 |**2026-07-03**|**Reduced-Order Models: The Mother of World Models**|Rajat Ghosh|[2607.03198](http://arxiv.org/abs/2607.03198)|[md](abstracts/2607.03198.md)|
 |**2026-06-26**|**Surrogate-Gated Generation and Foundation-Model Embeddings for Bayesian Materials Design**|Sk Md Ahnaf Akif Alvi et al.|[2606.28578](http://arxiv.org/abs/2606.28578)|[md](abstracts/2606.28578.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Process Control & Optimization
 
@@ -136,7 +136,7 @@
 |**2026-05-20**|**Enhanced Reinforcement Learning-based Process Synthesis via Quantum Computing**|Austin Braniff et al.|[2605.21213](http://arxiv.org/abs/2605.21213)|[md](abstracts/2605.21213.md)|
 |**2026-05-19**|**RefiningGPT: Specialized language Models for Automated Refinery Unit-level Process Diagram Synthesis**|Dongxiao Liu et al.|[2605.19704](http://arxiv.org/abs/2605.19704)|[md](abstracts/2605.19704.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Reaction Engineering & Kinetics
 
@@ -193,7 +193,7 @@
 |**2025-10-14**|**Kinetic modelling of the CO2 capture and utilisation on NiRu-Ca/Al dual function material via parameter estimation**|Meshkat Dolat et al.|[2510.12439](http://arxiv.org/abs/2510.12439)|[md](abstracts/2510.12439.md)|
 |**2025-10-10**|**GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations**|Fabian Paischer et al.|[2510.07314](http://arxiv.org/abs/2510.07314)|[md](abstracts/2510.07314.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Separation Processes & Transport Phenomena
 
@@ -250,12 +250,13 @@
 |**2026-08-04**|**Guided Synthesis of EMT Zeolites by Machine Learning**|Emmanuel A. Olanrewaju et al.|[2608.03760](http://arxiv.org/abs/2608.03760)|[md](abstracts/2608.03760.md)|
 |**2026-07-27**|**Learning Reusable Hybrid Motion Priors for Humanoid Locomotion from Motion Imitation**|Valerio Belli et al.|[2607.24083](http://arxiv.org/abs/2607.24083)|[md](abstracts/2607.24083.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Catalysis & Materials for Chemical Engineering
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-17**|**A conditional flow matching model for heterogeneous catalyst design**|Dean M. Sweeney et al.|[2612.27756](http://arxiv.org/abs/2612.27756)|[md](abstracts/2612.27756.md)|
 |**2026-12-14**|**CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis**|Taishiro Wakamiya et al.|[2612.21401](http://arxiv.org/abs/2612.21401)|[md](abstracts/2612.21401.md)|
 |**2026-12-14**|**Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials**|Liping Liu et al.|[2612.21444](http://arxiv.org/abs/2612.21444)|[md](abstracts/2612.21444.md)|
 |**2026-12-13**|**CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials**|Yanjie Li et al.|[2612.20583](http://arxiv.org/abs/2612.20583)|[md](abstracts/2612.20583.md)|
@@ -305,9 +306,8 @@
 |**2026-07-09**|**Reaction-network reasoning with frontier models for experimentally confirmed catalyst-selectivity hypotheses**|Sutanay Choudhury et al.|[2607.08003](http://arxiv.org/abs/2607.08003)|[md](abstracts/2607.08003.md)|
 |**2026-07-01**|**Ai2-Kit: Streamlining AI-Accelerated Ab Initio Workflows for Complex Chemical Systems**|Sheng Bi et al.|[2607.00613](http://arxiv.org/abs/2607.00613)|[md](abstracts/2607.00613.md)|
 |**2026-06-29**|**High-order tensor neural network for iteration-free structure relaxation**|Shaobo Yu et al.|[2606.29919](http://arxiv.org/abs/2606.29919)|[md](abstracts/2606.29919.md)|
-|**2026-06-28**|**Interpretable Inverse Design of Metal-Organic Frameworks with Large Language Model Agents**|Kyungmin Nam et al.|[2606.29459](http://arxiv.org/abs/2606.29459)|[md](abstracts/2606.29459.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Computational Fluid Dynamics & Multiphase Flow
 
@@ -364,12 +364,13 @@
 |**2026-01-29**|**Learning Transient Convective Heat Transfer with Geometry Aware World Models**|Onur T. Doganay et al.|[2601.22086](http://arxiv.org/abs/2601.22086)|[md](abstracts/2601.22086.md)|
 |**2026-01-27**|**A Practical Computational Hemolysis Model Incorporating Biophysical Properties of the Red Blood Cell Membrane**|Nico Dirkes et al.|[2601.19994](http://arxiv.org/abs/2601.19994)|[md](abstracts/2601.19994.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Digital Twins & Process Monitoring
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-16**|**Digital Twins for Chemical Engineering Research, Education, and Outreach**|Victor M. Zavala et al.|[2612.27644](http://arxiv.org/abs/2612.27644)|[md](abstracts/2612.27644.md)|
 |**2026-12-14**|**From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment**|Senyuan Gu et al.|[2612.21545](http://arxiv.org/abs/2612.21545)|[md](abstracts/2612.21545.md)|
 |**2026-12-10**|**Recovering Variable-Level Sensitivities in Controlled Koopman Models**|Amirhossein Ravari et al.|[2612.17788](http://arxiv.org/abs/2612.17788)|[md](abstracts/2612.17788.md)|
 |**2026-12-07**|**Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems**|Samrendra Roy et al.|[2612.11456](http://arxiv.org/abs/2612.11456)|[md](abstracts/2612.11456.md)|
@@ -419,9 +420,8 @@
 |**2025-11-14**|**Modeling and Physics-Enhanced Fault Detection in Wastewater Pump Stations**|Katayoun Eshkofti et al.|[2511.11304](http://arxiv.org/abs/2511.11304)|[md](abstracts/2511.11304.md)|
 |**2025-11-03**|**An Open-Access Benchmark of Statistical and Machine-Learning Anomaly Detection Methods for Battery Applications**|Mei-Chin Pang et al.|[2511.01745](http://arxiv.org/abs/2511.01745)|[md](abstracts/2511.01745.md)|
 |**2025-10-14**|**Constrained Sensing and Reliable State Estimation with Shallow Recurrent Decoders on a TRIGA Mark II Reactor**|Stefano Riva et al.|[2510.12368](http://arxiv.org/abs/2510.12368)|[md](abstracts/2510.12368.md)|
-|**2025-10-02**|**Frequency multiplication in Terahertz band using AlGaN/GaN plasmonic crystals**|Michael Shur et al.|[2510.17827](http://arxiv.org/abs/2510.17827)|[md](abstracts/2510.17827.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Uncertainty Quantification & Bayesian Methods
 
@@ -478,7 +478,7 @@
 |**2026-07-01**|**Human-Machine Collaboration on Generative Meta-Learning: Model and Algorithm**|Midhun Parakkal Unni et al.|[2607.00926](http://arxiv.org/abs/2607.00926)|[md](abstracts/2607.00926.md)|
 |**2026-06-26**|**The Role of Artificial Intelligence in the SKA Era**|Philipp Denzel et al.|[2606.28493](http://arxiv.org/abs/2606.28493)|[md](abstracts/2606.28493.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Energy, Sustainability & Electrochemical Systems
 
@@ -535,7 +535,7 @@
 |**2026-07-24**|**Quantum advantage of nonlinear quantum battery and superconducting circuit implementation**|Wei-Jun Han et al.|[2607.21905](http://arxiv.org/abs/2607.21905)|[md](abstracts/2607.21905.md)|
 |**2026-07-24**|**LithoFormer: A Robust Framework for Stratigraphic Inference via Transformers**|Shwetha Salimath et al.|[2607.22804](http://arxiv.org/abs/2607.22804)|[md](abstracts/2607.22804.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## via:author-whitelist:Open Catalyst, ML for catalysis
 
@@ -549,7 +549,7 @@
 |**2025-07-24**|**Fine-Tuned Language Models Generate Stable Inorganic Materials as Text**|Nate Gruver et al.|[2402.04379](http://arxiv.org/abs/2402.04379)|[md](abstracts/2402.04379.md)|
 |**2024-11-18**|**Open Catalyst Experiments 2024 (OCx24): Bridging Experiments and Computational Models**|Jehad Abed et al.|[2411.11783](http://arxiv.org/abs/2411.11783)|[md](abstracts/2411.11783.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## via:author-whitelist:process control, networks
 
@@ -558,7 +558,7 @@
 |**2025-08-08**|**Learning to control inexact Benders decomposition via reinforcement learning**|Zhe Li et al.|[2508.06700](http://arxiv.org/abs/2508.06700)|[md](abstracts/2508.06700.md)|
 |**2024-12-24**|**Accelerating process control and optimization via machine learning: A review**|Ilias Mitrai et al.|[2412.18529](http://arxiv.org/abs/2412.18529)|[md](abstracts/2412.18529.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## via:author-whitelist:autonomous discovery, self-driving labs
 
@@ -576,7 +576,7 @@
 |**2025-01-30**|**A tomographic interpretation of structure-property relations for materials discovery**|Raul Ortega-Ochoa et al.|[2501.18163](http://arxiv.org/abs/2501.18163)|[md](abstracts/2501.18163.md)|
 |**2025-01-07**|**ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization**|Kourosh Darvish et al.|[2401.06949](http://arxiv.org/abs/2401.06949)|[md](abstracts/2401.06949.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## via:author-whitelist:MPC, infrastructure optimization
 
@@ -586,7 +586,7 @@
 |**2025-03-18**|**A Digital Twin Simulator of a Pastillation Process with Applications to Automatic Control based on Computer Vision**|Leonardo D. González et al.|[2503.16539](http://arxiv.org/abs/2503.16539)|[md](abstracts/2503.16539.md)|
 |**2025-01-01**|**On the Implementation of a Bayesian Optimization Framework for Interconnected Systems**|Leonardo D. González et al.|[2501.00967](http://arxiv.org/abs/2501.00967)|[md](abstracts/2501.00967.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## via:author-whitelist:chemputers, autonomous synthesis
 
@@ -596,4 +596,4 @@
 |**2025-02-05**|**Achieving Operational Universality through a Turing Complete Chemputer**|Daniel Gahler et al.|[2502.02872](http://arxiv.org/abs/2502.02872)|[md](abstracts/2502.02872.md)|
 |**2025-01-28**|**Machine-learning semi-local exchange-correlation functionals for Kohn-Sham density functional theory of the Hubbard model**|Eoghan Cronin et al.|[2501.16893](http://arxiv.org/abs/2501.16893)|[md](abstracts/2501.16893.md)|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>

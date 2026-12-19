@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27644.html">Digital Twins for Chemical Engineering Research, Education, and Outreach</a></div><div class="paper-tags"><a href="chemical-engineering-360d.html">chemical-engineering</a> · <a href="large-language-models-360d.html">large-language-models</a></div></td>
+<td>Victor M. Zavala et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27644">2612.27644</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21545.html">From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment</a></div><div class="paper-tags"><a href="process-modeling-360d.html">process-modeling</a> · <a href="wastewater-treatment-360d.html">wastewater-treatment</a></div></td>
 <td>Senyuan Gu et al.</td>
@@ -146,11 +152,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22680.html">From Electrochemical Energy Storage to Next-Generation Intelligent Battery Technologies for Electric Vehicles: A Survey</a></div><div class="paper-tags"><a href="electrochemical-systems-360d.html">electrochemical-systems</a> · <a href="energy-storage-360d.html">energy-storage</a> · <a href="large-language-models-360d.html">large-language-models</a></div></td>
 <td>Abderaouf Bahi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22680">2512.22680</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20075.html">Gauge-Invariant Long-Wavelength TDDFT Without Empty States: From Polarizability to Kubo Conductivity Across Heterogeneous Materials</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a></div></td>
-<td>Christian Tantardini et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20075">2512.20075</a></td>
 </tr>
 </tbody></table>

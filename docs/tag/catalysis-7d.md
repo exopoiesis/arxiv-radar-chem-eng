@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27756.html">A conditional flow matching model for heterogeneous catalyst design</a></div><div class="paper-tags"><a href="electrocatalysis-7d.html">electrocatalysis</a> · <a href="hydrogen-evolution-7d.html">hydrogen-evolution</a></div></td>
+<td>Dean M. Sweeney et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27756">2612.27756</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="adsorption-energy-7d.html">adsorption-energy</a> · <a href="dft-7d.html">dft</a> · <a href="graph-neural-networks-7d.html">graph-neural-networks</a> · <a href="heterogeneous-catalysis-7d.html">heterogeneous-catalysis</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Taishiro Wakamiya et al.</td>
@@ -32,11 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19557.html">AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="large-language-models-7d.html">large-language-models</a></div></td>
 <td>Bin Shao et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19557">2612.19557</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18044.html">GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="adsorption-energy-7d.html">adsorption-energy</a> · <a href="catalyst-design-7d.html">catalyst-design</a> · <a href="dft-7d.html">dft</a></div></td>
-<td>Yipeng Su et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18044">2612.18044</a></td>
 </tr>
 </tbody></table>
