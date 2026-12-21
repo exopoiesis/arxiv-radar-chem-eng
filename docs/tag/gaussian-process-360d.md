@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gaussian-process — 360d</h1>
-  <span class="paper-count">43 papers</span>
+  <span class="paper-count">42 papers</span>
   <nav class="window-nav"><a href="gaussian-process-7d.html">7d</a> <a href="gaussian-process-30d.html">30d</a> <a href="gaussian-process-90d.html">90d</a> <strong>360d</strong> <a href="gaussian-process-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -266,11 +266,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02166.html">Accurate Helium-Benzene Potential: from CCSD(T) to Gaussian Process Regression</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Shahzad Akram et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02166">2601.02166</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22279.html">Hierarchical Stacking Optimization Using Dirichlet&#x27;s Process (SoDip): Towards Accelerated Design for Graft Polymerization</a></div><div class="paper-tags"><a href="bayesian-inference-360d.html">bayesian-inference</a> · <a href="uncertainty-quantification-360d.html">uncertainty-quantification</a></div></td>
-<td>Amgad Ahmed Ali Ibrahim et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22279">2512.22279</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>crystallization — 360d</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">13 papers</span>
   <nav class="window-nav"><a href="crystallization-7d.html">7d</a> <a href="crystallization-30d.html">30d</a> <a href="crystallization-90d.html">90d</a> <strong>360d</strong> <a href="crystallization-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -92,11 +92,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.17146.html">A tutorial overview of model predictive control for continuous crystallization: current possibilities and future perspectives</a></div><div class="paper-tags"><a href="mpc-360d.html">mpc</a> · <a href="surrogate-modeling-360d.html">surrogate-modeling</a></div></td>
 <td>Collin R. Johnson et al.</td>
 <td><a href="http://arxiv.org/abs/2506.17146">2506.17146</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.05354.html">Antisolvent-Assisted Growth of Centimeter-Scale CsPbBr$_3$ Perovskite Single Crystals: A Theory-Guided Approach</a></div><div class="paper-tags"><a href="experimental-design-360d.html">experimental-design</a></div></td>
-<td>I. O. Simonenko et al.</td>
-<td><a href="http://arxiv.org/abs/2511.05354">2511.05354</a></td>
 </tr>
 </tbody></table>

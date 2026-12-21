@@ -15,18 +15,10 @@
   count: 7
   total: 140
   group: materials
-- name: process-control
-  count: 4
-  total: 58
-  group: control
 - name: adsorption-energy
   count: 3
   total: 34
   group: reactions
-- name: chemical-engineering
-  count: 3
-  total: 119
-  group: domain
 - name: digital-twin
   count: 3
   total: 52
@@ -47,6 +39,10 @@
   count: 3
   total: 40
   group: control
+- name: process-control
+  count: 3
+  total: 58
+  group: control
 - name: bayesian-inference
   count: 2
   total: 68
@@ -55,6 +51,10 @@
   count: 2
   total: 100
   group: fluids
+- name: chemical-engineering
+  count: 2
+  total: 119
+  group: domain
 - name: electrochemical-systems
   count: 2
   total: 71
@@ -111,10 +111,6 @@
   count: 1
   total: 16
   group: reactions
-- name: fault-detection
-  count: 1
-  total: 23
-  group: monitoring
 - name: fuel-cells
   count: 1
   total: 44
@@ -143,10 +139,6 @@
   count: 1
   total: 2
   group: separations
-- name: reaction-kinetics
-  count: 1
-  total: 24
-  group: reactions
 - name: separations
   count: 1
   total: 69
@@ -211,6 +203,10 @@
   count: 0
   total: 20
   group: methods
+- name: fault-detection
+  count: 0
+  total: 23
+  group: monitoring
 - name: fixed-bed
   count: 0
   total: 4
@@ -314,6 +310,10 @@
 - name: reaction-engineering
   count: 0
   total: 4
+  group: reactions
+- name: reaction-kinetics
+  count: 0
+  total: 24
   group: reactions
 - name: reaction-network-modeling
   count: 0
