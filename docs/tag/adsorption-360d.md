@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>adsorption — 360d</h1>
-  <span class="paper-count">61 papers</span>
+  <span class="paper-count">59 papers</span>
   <nav class="window-nav"><a href="adsorption-7d.html">7d</a> <a href="adsorption-30d.html">30d</a> <a href="adsorption-90d.html">90d</a> <strong>360d</strong> <a href="adsorption-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -368,17 +368,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02166.html">Accurate Helium-Benzene Potential: from CCSD(T) to Gaussian Process Regression</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="gaussian-process-360d.html">gaussian-process</a></div></td>
 <td>Shahzad Akram et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02166">2601.02166</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21994.html">CO$_2$ Dissociative Sticking on Cu(110)</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Federico J. Gonzalez et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21994">2512.21994</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21996.html">Interplay between electronic and phononic energy dissipation channels in the adsorption of CO on Cu(110)</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Carmen A. Tachino et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21996">2512.21996</a></td>
 </tr>
 </tbody></table>
