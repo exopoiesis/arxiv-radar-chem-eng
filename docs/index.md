@@ -5,15 +5,33 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-22._
+_Updated 2026-12-23._
 
-**1318** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1321** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36601.html">Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles</a></div><div class="paper-tags"><a href="tag/fuel-cells-30d.html">fuel-cells</a> · <a href="tag/mpc-30d.html">mpc</a></div></td>
+<td>Hikaru Hoshino et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36601">2612.36601</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35431.html">Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference</a></div><div class="paper-tags"><a href="tag/experimental-design-30d.html">experimental-design</a> · <a href="tag/microkinetic-modeling-30d.html">microkinetic-modeling</a> · <a href="tag/process-design-30d.html">process-design</a></div></td>
+<td>Angan Mukherjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35431">2612.35431</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30716.html">Black-box and grey-box models for wastewater inflow time series forecasting</a></div><div class="paper-tags"><a href="tag/digital-twin-30d.html">digital-twin</a> · <a href="tag/process-design-30d.html">process-design</a> · <a href="tag/wastewater-treatment-30d.html">wastewater-treatment</a></div></td>
+<td>Stefania Trentin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30716">2612.30716</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27756.html">A conditional flow matching model for heterogeneous catalyst design</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/electrocatalysis-30d.html">electrocatalysis</a> · <a href="tag/hydrogen-evolution-30d.html">hydrogen-evolution</a></div></td>
@@ -175,23 +193,5 @@ _Updated 2026-12-22._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06655.html">High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database</a></div><div class="paper-tags"><a href="tag/active-learning-30d.html">active-learning</a> · <a href="tag/dft-30d.html">dft</a></div></td>
 <td>Biswas Rijal et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06655">2612.06655</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div><div class="paper-tags"><a href="tag/bayesian-inference-30d.html">bayesian-inference</a> · <a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
-<td>Onur Boyar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06661">2612.06661</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06959.html">ChainSep: Iterative Sound Separation by Leveraging Aggregated Acoustic Information</a></div><div class="paper-tags"><a href="tag/separations-30d.html">separations</a></div></td>
-<td>Tianhao Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06959">2612.06959</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07160.html">Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations</a></div><div class="paper-tags"><a href="tag/energy-storage-30d.html">energy-storage</a></div></td>
-<td>Tien-Khai Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07160">2612.07160</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36601.html">Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles</a></div><div class="paper-tags"><a href="fuel-cells-90d.html">fuel-cells</a></div></td>
+<td>Hikaru Hoshino et al.</td>
+<td><a href="http://arxiv.org/abs/2612.36601">2612.36601</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-19</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25465.html">DeoPC: Data-Enabled Output-Feedback Predictive Control for State Regulation</a></div></td>
 <td>Jingyuan Li et al.</td>
@@ -62,11 +68,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03508.html">Hierarchical Control via MPC-RL for Multi-Timescale Battery Systems</a></div><div class="paper-tags"><a href="energy-storage-90d.html">energy-storage</a> · <a href="optimal-control-90d.html">optimal-control</a></div></td>
 <td>Rasa Pourjam et al.</td>
 <td><a href="http://arxiv.org/abs/2610.03508">2610.03508</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28698.html">Safe Receding Horizon Mixed-Integer Differentiable Predictive Control for Degradation-Aware Battery Dispatch</a></div><div class="paper-tags"><a href="energy-storage-90d.html">energy-storage</a></div></td>
-<td>Eshagh Safarzadeh Ravajiri et al.</td>
-<td><a href="http://arxiv.org/abs/2609.28698">2609.28698</a></td>
 </tr>
 </tbody></table>
