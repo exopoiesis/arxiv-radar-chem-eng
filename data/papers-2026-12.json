@@ -27,6 +27,34 @@
   ],
   "updated": "2026-12-01"
  },
+ "2612.03711": {
+  "abstract": "Large language model unlearning aims to remove the influence of specific training data while preserving model utility. Continued updates can push target preferences below the retain-only model's level, causing distributional overshoot.   We propose Reference-Calibrated Unlearning, which separates target behavior estimation from training control. The Reference Construction Layer uses the frozen base model (Base) as a proxy or adapts it on the retain set via LoRA Reference Construction (LRC). In the Process Control Layer, Reference-Guided Early Stopping (RGES) tracks the behavioral gap between the model and the proxy to select a checkpoint and decide when to stop. Reference-Guided Distillation (RGD) uses reference predictions to supervise updates directly.   Without extra proxy training, Base-guided RGES improves mean Forget Quality over final checkpoints in four of six TOFU settings. In our timing runs, default LRC used less than half the GPU-hours of full retraining. In all eight main comparisons on TOFU and MUSE-News, LRC-selected checkpoints outperform Base-selected and final checkpoints on mean forget-set scores but trail final checkpoints in mean utility on TOFU.",
+  "authors": [
+   "Ran Chen",
+   "Xinyang Deng",
+   "Qianli Zhou",
+   "Wen Jiang",
+   "Yubo Huang"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "9 pages, 3 figures, 4 tables",
+  "first_author": "Ran Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.03711",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [
+   "large-language-models",
+   "process-control"
+  ],
+  "title": "How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models",
+  "topics": [
+   "Process Control & Optimization"
+  ],
+  "updated": "2026-12-23"
+ },
  "2612.04132": {
   "abstract": "We study an optimal control problem for the tacking maneuver in sailing. In this problem, the angle of attack control is used to minimize the ``flip time,\" a measure of the time required for the sail to reach its mirror-image shape. First, we describe the steady equilibria and their monostable/bistable regimes in the space of three parameters: the angle of attack, chord length, and stretching stiffness. Then we develop a small-amplitude aerodynamic model that speeds up the computations by multiple orders of magnitude, allowing for detailed studies of kinematic parameter spaces and gradient-based optimization. We first compute the dynamics across a three-parameter space of cubic-spline angle of attack functions. There, the flip time varies sharply for bistable problems and more smoothly for monostable ones. The optimal angle of attack profiles are typically nonmonotonic, usually moving away from the final state in the middle of the tacking motion, but sometimes at the beginning or end instead. We then study angle of attack functions with more degrees of freedom, corresponding to Chebyshev polynomials. Using gradient-based optimization, we find optima with more oscillations and up to a 38\\% reduction in flip time. The longest flip times usually occur at chord lengths where the flat state is almost neutrally stable, but sometimes at the shortest chord length, where the membrane is bistable.",
   "authors": [

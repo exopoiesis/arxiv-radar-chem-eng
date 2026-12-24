@@ -5,15 +5,21 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-23._
+_Updated 2026-12-24._
 
-**1321** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1322** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03711.html">How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/process-control-30d.html">process-control</a></div></td>
+<td>Ran Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03711">2612.03711</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36601.html">Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles</a></div><div class="paper-tags"><a href="tag/fuel-cells-30d.html">fuel-cells</a> · <a href="tag/mpc-30d.html">mpc</a></div></td>
@@ -187,11 +193,5 @@ _Updated 2026-12-23._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08634.html">ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations</a></div><div class="paper-tags"><a href="tag/chemical-engineering-30d.html">chemical-engineering</a></div></td>
 <td>Yuxin Lin et al.</td>
 <td><a href="http://arxiv.org/abs/2612.08634">2612.08634</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06655.html">High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database</a></div><div class="paper-tags"><a href="tag/active-learning-30d.html">active-learning</a> · <a href="tag/dft-30d.html">dft</a></div></td>
-<td>Biswas Rijal et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06655">2612.06655</a></td>
 </tr>
 </tbody></table>
