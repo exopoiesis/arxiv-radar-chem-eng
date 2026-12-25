@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>chemical-engineering — 90d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><a href="chemical-engineering-7d.html">7d</a> <a href="chemical-engineering-30d.html">30d</a> <strong>90d</strong> <a href="chemical-engineering-360d.html">360d</a> <a href="chemical-engineering-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39970.html">Dynamic catalysis is the opposite of kinetic proofreading</a></div><div class="paper-tags"><a href="active-sites-90d.html">active-sites</a> · <a href="catalysis-90d.html">catalysis</a></div></td>
+<td>James B Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39970">2612.39970</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27644.html">Digital Twins for Chemical Engineering Research, Education, and Outreach</a></div><div class="paper-tags"><a href="digital-twin-90d.html">digital-twin</a> · <a href="large-language-models-90d.html">large-language-models</a></div></td>

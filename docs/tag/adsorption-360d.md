@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>adsorption — 360d</h1>
-  <span class="paper-count">59 papers</span>
+  <span class="paper-count">62 papers</span>
   <nav class="window-nav"><a href="adsorption-7d.html">7d</a> <a href="adsorption-30d.html">30d</a> <a href="adsorption-90d.html">90d</a> <strong>360d</strong> <a href="adsorption-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34113.html">Modeling hydrogen isotope retention in irradiated tungsten with trapping states and size-resolved vacancy cluster populations</a></div><div class="paper-tags"><a href="adsorption-energy-360d.html">adsorption-energy</a> · <a href="bayesian-inference-360d.html">bayesian-inference</a></div></td>
+<td>Makoto I. Kobayashi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34113">2612.34113</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30384.html">MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks</a></div><div class="paper-tags"><a href="generative-models-360d.html">generative-models</a> · <a href="large-language-models-360d.html">large-language-models</a> · <a href="metal-organic-frameworks-360d.html">metal-organic-frameworks</a></div></td>
+<td>Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30384">2612.30384</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="adsorption-energy-360d.html">adsorption-energy</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="dft-360d.html">dft</a> · <a href="graph-neural-networks-360d.html">graph-neural-networks</a> · <a href="heterogeneous-catalysis-360d.html">heterogeneous-catalysis</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
@@ -56,6 +68,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08604.html">The Autonomous Research Compiler for Physics-Verified Device Design</a></div><div class="paper-tags"><a href="electrolysis-360d.html">electrolysis</a> · <a href="large-language-models-360d.html">large-language-models</a></div></td>
 <td>Rui Ding et al.</td>
 <td><a href="http://arxiv.org/abs/2612.08604">2612.08604</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31113.html">An upscaling framework for single-component PFAS adsorption in water-saturated porous media: Model development, calibration, and sensitivity analysis</a></div><div class="paper-tags"><a href="electrochemical-systems-360d.html">electrochemical-systems</a> · <a href="molecular-simulation-360d.html">molecular-simulation</a> · <a href="porous-materials-360d.html">porous-materials</a></div></td>
+<td>Sidian Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31113">2612.31113</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>

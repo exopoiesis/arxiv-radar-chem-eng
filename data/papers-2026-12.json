@@ -1123,6 +1123,36 @@
   ],
   "updated": "2026-12-17"
  },
+ "2612.30384": {
+  "abstract": "Metal--organic frameworks (MOFs) have demonstrated strong performance in gas adsorption, storage, and separation. However, their modular construction from diverse metal nodes, organic linkers, and framework topologies gives rise to a vast combinatorial design space, making efficient inverse design challenging. Existing MOF generative models can propose candidate structures, yet they often rely heavily on training distributions, underuse explicit scientific knowledge, and follow one-shot generate-and-screen pipelines that fail to learn from unsuccessful trials. We propose MOFAgent, a knowledge-enhanced self-evolving agent framework for accelerated MOF discovery. MOFAgent integrates MOF knowledge graphs, literature-derived design rules, and historical design experience into an LLM-based planning process, enabling domain-grounded candidate proposal and validation. To improve search under limited proposal budgets, we introduce a self-evolving feedback loop that updates the agent's design strategy from validation results, failure logs, and performance trends. Across three CO$_2$ and H$_2$ adsorption settings, MOFAgent improves the quality and yield of high-performing candidates over task-aligned generative baselines. Budgeted search trajectories show particularly strong performance on the 0.5-bar CO$_2$ and H$_2$ tasks, while the low-pressure CO$_2$ task remains more competitive. Ablations demonstrate that explicit knowledge provides effective search direction, while outcome-conditioned self-evolution sustains improvement as evidence accumulates. Together, these mechanisms enable accelerated, evaluation-efficient discovery of high-performing MOF candidates.",
+  "authors": [
+   "Hao Wang",
+   "Kehua Feng",
+   "Jiyu Cui",
+   "Qiang Zhang",
+   "Keyan Ding",
+   "Huajun Chen"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Hao Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.30384",
+  "primary_category": "cs.AI",
+  "published": "2026-12-18",
+  "tags": [
+   "adsorption",
+   "generative-models",
+   "large-language-models",
+   "metal-organic-frameworks"
+  ],
+  "title": "MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-18"
+ },
  "2612.30716": {
   "abstract": "Forecasting inflow volume and composition at wastewater treatment plants (WWTPs) is essential for effective and reliable process optimization. Due to frequent sharp fluctuations in inflow time series, especially after heavy rainfall events, wastewater inflow and composition prediction remains a challenging task. We propose two data-driven models for day-ahead (36-hour) forecasts and compare their prediction performance. The models were trained and evaluated on data from two WWTPs in Germany. A systematic comparison of the models is conducted using error-based metrics and performance criteria, such as interpretability. The first model, a black-box Feed Forward Neural Network, has high flexibility, which leads to good forecast accuracy, especially in the long term. The second model, a grey-box Generalized Additive Model for Location Scale and Shape, has high interpretability, is especially accurate in the short term and produces probabilistic forecasts. The models were developed for integration into digital twins of the WWTPs, supporting continuous monitoring and real-time proactive management of the plants. The study demonstrates that day-ahead predictions are feasible with both models and provide reliable forecasts under a wide range of weather conditions. For COD, 15-minute time series were reconstructed from weekly measurement data, so the performance results should be interpreted as a feasibility study. Prolonged intense weather conditions were simulated in an exploratory, synthetic stress test to examine model robustness and ability to support critical scenario analysis. While this scenario is based on manufactured data, it suggests the potential of data-driven models for integration into digital twins of complex systems such as WWTPs.",
   "authors": [
@@ -1152,6 +1182,65 @@
    "Digital Twins & Process Monitoring"
   ],
   "updated": "2026-12-18"
+ },
+ "2612.31113": {
+  "abstract": "Adsorption of per- and polyfluoroalkyl substances (PFAS) in water-saturated porous media depends on material properties, PFAS physicochemical properties, and water chemistry. Most studies either perform molecular simulations to resolve local interactions or conduct adsorption experiments to measure whole-material uptake. Recently, we developed a size-modified Poisson--Boltzmann (SMPB) model to connect molecular interactions with individual-pore adsorption. Here, we extend that single-pore description to a whole-material adsorption modeling framework. The framework assumes thermodynamic equilibrium (equal bulk electrochemical potentials) across accessible pores to calculate individual-pore PFAS concentration profiles and integrates pore-level adsorption excess over pore-volume weights to simulate whole-material uptake. We calibrate and evaluate the framework using 757 literature observations across 17 porous materials, 10 PFASs, and 9 electrolytes. With shared material inputs and fitted species-specific PFAS--wall attraction amplitudes, the framework reproduces the pooled experimental data with $R^2=0.947$ on $\\log_{10}$ scale. A global sensitivity analysis identifies interaction decay length, interaction magnitude, and accessible pore volume as the leading contributors to variance in model--measurement discrepancy. Alternative combinations of pore and surface parameters can reproduce similar adsorption behavior after refitting species-specific attraction amplitudes, highlighting parameter compensation. Overall, the framework provides a mechanistic tool to interpret adsorption measurements and formulate equilibrium adsorption relationships for PFAS transport models.",
+  "authors": [
+   "Sidian Chen",
+   "Bo Guo",
+   "Tianyuan Zheng"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Sidian Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.31113",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-04",
+  "tags": [
+   "adsorption",
+   "electrochemical-systems",
+   "molecular-simulation",
+   "porous-materials"
+  ],
+  "title": "An upscaling framework for single-component PFAS adsorption in water-saturated porous media: Model development, calibration, and sensitivity analysis",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.34113": {
+  "abstract": "This study presents HYPER (Hydrogen Penetration Evaluation Resolver), a model for hydrogen (H) isotope retention and release in irradiated tungsten that couples H interstitial diffusion with trapping and detrapping at monovacancies and vacancy clusters of different sizes. The model accounts for H occupancy and separately describes the H population on each class of Wigner-Seitz (WS) squares and the H2 population in vacancy-cluster cores. It incorporates class-dependent adsorption energies, H-H repulsion, and chemical equilibrium among the adsorbed and molecular states. With measured void populations and post-exposure deuterium (D) depth profiles as inputs, HYPER produced thermal desorption spectroscopy (TDS) spectra in reasonable agreement with published measurements. Bayesian inference was then applied to four additional literature datasets to estimate vacancy-cluster number densities from TDS spectra. The uncertainty in the inferred number densities varied with cluster size and specimen. The comparison also suggests that D exposure temperature and thermal history may affect the ability to distinguish vacancy-cluster sizes. These applications provide a preliminary demonstration of the feasibility of using HYPER to extract information on irradiation-induced defects from hydrogen isotope release measurements.",
+  "authors": [
+   "Makoto I. Kobayashi",
+   "Teruya Tanaka",
+   "Yosuke Harashima",
+   "Masanori Hara",
+   "Seiki Saito",
+   "Takuji Oda",
+   "Yasuhisa Oya",
+   "Takeo Hoshi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Makoto I. Kobayashi",
+  "pdf_url": "http://arxiv.org/pdf/2612.34113",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "adsorption",
+   "adsorption-energy",
+   "bayesian-inference"
+  ],
+  "title": "Modeling hydrogen isotope retention in irradiated tungsten with trapping states and size-resolved vacancy cluster populations",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-21"
  },
  "2612.35431": {
   "abstract": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is critical for control, experimental design, and process design, but is challenging because such models embed neural networks (NNs) within complex physical structures. We propose a variational inference (VI) framework for PCML models (VI-PCML) that simultaneously estimates parameters and quantifies their uncertainty through a single optimization problem (a stochastic programming problem) that enforces the physics exactly for different parameter realizations. We also present a second-order method that solves a sequence of sample average approximations of the VI problem using a trust-region algorithm. We demonstrate the framework on a microkinetic model for CO oxidation, a continuous stirred-tank reactor, a membrane filtration process, and a vapor-liquid equilibrium model; here, the NNs learn unknown kinetic, fouling, and thermodynamic relations. We show that the second-order method converges in all case studies and requires about 27 times less computing time than the first-order Adam method on the same sample sets. We also find that VI-PCML recovers the physical parameters in the presence of NN closures, whereas incorrect physics lead to biased and overconfident posteriors, and that quantifying the uncertainty of the NN components remains challenging.",
@@ -1207,5 +1296,108 @@
    "Process Control & Optimization"
   ],
   "updated": "2026-12-22"
+ },
+ "2612.38193": {
+  "abstract": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
+  "authors": [
+   "Jack Yang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "24 pages, 18 figures",
+  "first_author": "Jack Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.38193",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "catalysis",
+   "heterogeneous-catalysis",
+   "large-language-models",
+   "molecular-dynamics"
+  ],
+  "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39904": {
+  "abstract": "We study the optimal control of a three-species Wanner-Gujer biofilm model with three dissolved substrates, in the absence of attachment and detachment. The controls act through the dynamic boundary conditions and represent either the influent substrate concentrations or the reactor dilution rate. By transforming the free-boundary problem into a fixed-domain system, we establish well-posedness, bounds on the biofilm thickness, and existence of optimal controls. We derive the sensitivity and adjoint systems and obtain first-order optimality conditions, including the characterisation of bang-bang and singular arcs. We also investigate a quasi-steady-state reduction and two control scenarios involving harmful and beneficial species. These lead to extinction estimates, reachability results and controllability criteria, including a Kalman analysis of a thin-film ODE model. Finally, we present numerical simulations illustrating the theoretical results and the behaviour of the optimal controls.",
+  "authors": [
+   "Dieudonné Zirhumanana Balike"
+  ],
+  "categories": [
+   "math.OC",
+   "math.AP"
+  ],
+  "comment": "53 pages, 10 figures. Submitted for review at a peer review journal",
+  "first_author": "Dieudonné Zirhumanana Balike",
+  "pdf_url": "http://arxiv.org/pdf/2612.39904",
+  "primary_category": "math.OC",
+  "published": "2026-12-23",
+  "tags": [
+   "optimal-control"
+  ],
+  "title": "A species-based optimal control for a biofilm free-boundary problem",
+  "topics": [
+   "Process Control & Optimization"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39970": {
+  "abstract": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release. In chemical engineering, the Sabatier principle describes limits to reaction rates that arise because of tradeoffs between accumulating bound intermediates and releasing bound products. Recent research showed that driving catalysts out of steady-state, e.g., via an oscillating voltage at a reactive surface, can greatly increase turnover, but models of this 'dynamic catalysis'' typically describe bulk chemical reactors. Drawing inspiration from stochastic models of kinetic proofreading by enzymes, we show that microscopic catalysts can also perform dynamic catalysis. We develop a model of a stochastic catalyst that achieves turnover enhancement without external oscillatory drive. Turnover enhancement is instead linked to random, uncoordinated conformational transitions of the catalyst. Such catalysts can expend biochemical energy, e.g., as ATP, to improve turnover well above steady-state limits. We further observe a speed-energy tradeoff whereby dynamic operation increases turnover, but at the inevitable cost of increased dissipation via ''futile cycling.'' Such linkage of turnover enhancement to futile cycling could explain the loose coupling between energy expenditure and mechanical work that has been observed for some motor proteins. Since kinetic proofreading couples energy expenditure to improved catalytic selectivity, we investigated the selectivity of dynamic catalysts. We show that dynamic catalysts expend energy to gain speed but cannot exceed equilibrium limits on selectivity, which is the opposite of kinetic proofreading.",
+  "authors": [
+   "James B Wang",
+   "Akshit Goyal",
+   "Avi I. Flamholz"
+  ],
+  "categories": [
+   "q-bio.MN",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech",
+   "physics.chem-ph"
+  ],
+  "comment": "23 pages, 6 figures",
+  "first_author": "James B Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.39970",
+  "primary_category": "q-bio.MN",
+  "published": "2026-12-23",
+  "tags": [
+   "active-sites",
+   "catalysis",
+   "chemical-engineering"
+  ],
+  "title": "Dynamic catalysis is the opposite of kinetic proofreading",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.40956": {
+  "abstract": "Quantum-chemical solvation models such as COSMO-SAC predict liquid-mixture thermodynamics from molecular structure, but their need for DFT calculations limits the number and size of molecules. We present CosMACE, an equivariant neural network that learns only the electrostatic potential on the solute cavity from frozen MACE-OMol features; an exact solve then gives the screening charges, $σ$-profile and dielectric energy. For a 104-atom peptide, CosMACE is 86 times faster than its $ω$B97M-V/def2-TZVP reference, and on one GPU it has been demonstrated for proteins of up to 10,357 atoms. For held-out molecules of up to 580 atoms, $σ$-profiles differ from the reference by 1-3% (median), closer than cheaper DFT levels. COSMO-SAC predicts nearly the same phase equilibria on CosMACE and DFT surfaces, also with a model trained without these compounds. Octanol/water partition coefficients of 8,984 molecules reveal a size-dependent error of COSMO-SAC, shared by DFT surfaces, that one empirical parameter substantially reduces.",
+  "authors": [
+   "Yue Yang",
+   "Hsuan-Hao Hsu",
+   "Shiang-Tai Lin"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG"
+  ],
+  "comment": "82 pages, 6 figures, 8 Extended Data figures; Supplementary Information included (pages 40-82)",
+  "first_author": "Yue Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.40956",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-24",
+  "tags": [
+   "dft"
+  ],
+  "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
+  "topics": [
+   "Catalysis & Materials for Chemical Engineering"
+  ],
+  "updated": "2026-12-24"
  }
 }

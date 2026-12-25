@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>electrochemical-systems — 90d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><a href="electrochemical-systems-7d.html">7d</a> <a href="electrochemical-systems-30d.html">30d</a> <strong>90d</strong> <a href="electrochemical-systems-360d.html">360d</a> <a href="electrochemical-systems-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,6 +26,12 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07162.html">Large DRT Model: Brute-Force Deconvolution of Impedance Spectra</a></div><div class="paper-tags"><a href="electrolysis-90d.html">electrolysis</a> · <a href="fuel-cells-90d.html">fuel-cells</a> · <a href="process-monitoring-90d.html">process-monitoring</a></div></td>
 <td>Pavle Boškoski et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07162">2612.07162</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31113.html">An upscaling framework for single-component PFAS adsorption in water-saturated porous media: Model development, calibration, and sensitivity analysis</a></div><div class="paper-tags"><a href="adsorption-90d.html">adsorption</a> · <a href="molecular-simulation-90d.html">molecular-simulation</a> · <a href="porous-materials-90d.html">porous-materials</a></div></td>
+<td>Sidian Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31113">2612.31113</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-16</td>

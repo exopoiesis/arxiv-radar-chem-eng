@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>carbon-capture — 360d</h1>
-  <span class="paper-count">22 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="carbon-capture-7d.html">7d</a> <a href="carbon-capture-30d.html">30d</a> <a href="carbon-capture-90d.html">90d</a> <strong>360d</strong> <a href="carbon-capture-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -140,11 +140,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03284.html">AI-Guided Discovery of Novel Ionic Liquid Solvents for Industrial CO2 Capture</a></div><div class="paper-tags"><a href="graph-neural-networks-360d.html">graph-neural-networks</a> · <a href="ionic-liquids-360d.html">ionic-liquids</a></div></td>
 <td>Davide Garbelotto et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03284">2601.03284</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23170.html">Learning-based data-enabled economic predictive control with convex optimization for nonlinear systems</a></div><div class="paper-tags"><a href="wastewater-treatment-360d.html">wastewater-treatment</a></div></td>
-<td>Mingxue Yan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23170">2512.23170</a></td>
 </tr>
 </tbody></table>

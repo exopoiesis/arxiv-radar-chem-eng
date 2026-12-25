@@ -5,9 +5,9 @@ title: "Chemical Engineering arxiv-radar"
 
 # Chemical Engineering arxiv-radar
 
-_Updated 2026-12-24._
+_Updated 2026-12-25._
 
-**1322** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**1329** ChemE-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -15,10 +15,34 @@ _Updated 2026-12-24._
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.40956.html">DFT-level continuum solvation from small molecules to proteins with an equivariant neural network</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a></div></td>
+<td>Yue Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40956">2612.40956</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03711.html">How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models</a></div><div class="paper-tags"><a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/process-control-30d.html">process-control</a></div></td>
 <td>Ran Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.03711">2612.03711</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38193.html">Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/heterogeneous-catalysis-30d.html">heterogeneous-catalysis</a> · <a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Jack Yang</td>
+<td><a href="http://arxiv.org/abs/2612.38193">2612.38193</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39904.html">A species-based optimal control for a biofilm free-boundary problem</a></div><div class="paper-tags"><a href="tag/optimal-control-30d.html">optimal-control</a></div></td>
+<td>Dieudonné Zirhumanana Balike</td>
+<td><a href="http://arxiv.org/abs/2612.39904">2612.39904</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39970.html">Dynamic catalysis is the opposite of kinetic proofreading</a></div><div class="paper-tags"><a href="tag/active-sites-30d.html">active-sites</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/chemical-engineering-30d.html">chemical-engineering</a></div></td>
+<td>James B Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39970">2612.39970</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
@@ -28,9 +52,21 @@ _Updated 2026-12-24._
 </tr>
 <tr class="paper">
 <td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34113.html">Modeling hydrogen isotope retention in irradiated tungsten with trapping states and size-resolved vacancy cluster populations</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/bayesian-inference-30d.html">bayesian-inference</a></div></td>
+<td>Makoto I. Kobayashi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34113">2612.34113</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35431.html">Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference</a></div><div class="paper-tags"><a href="tag/experimental-design-30d.html">experimental-design</a> · <a href="tag/microkinetic-modeling-30d.html">microkinetic-modeling</a> · <a href="tag/process-design-30d.html">process-design</a></div></td>
 <td>Angan Mukherjee et al.</td>
 <td><a href="http://arxiv.org/abs/2612.35431">2612.35431</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30384.html">MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/generative-models-30d.html">generative-models</a> · <a href="tag/large-language-models-30d.html">large-language-models</a> · <a href="tag/metal-organic-frameworks-30d.html">metal-organic-frameworks</a></div></td>
+<td>Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30384">2612.30384</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-18</td>
@@ -157,41 +193,5 @@ _Updated 2026-12-24._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15286.html">Time-Resolved Full-Spectrum Decoding for Quasi-BIC Metasurface Biosensing</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a></div></td>
 <td>Liangpu Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15286">2612.15286</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12292.html">An agentic CVD platform for human-AI collaborative investigation of 2D material growth</a></div><div class="paper-tags"><a href="tag/process-control-30d.html">process-control</a></div></td>
-<td>Anamika Sen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12292">2612.12292</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a></div></td>
-<td>Swetarekha Ram et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11456.html">Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems</a></div><div class="paper-tags"><a href="tag/digital-twin-30d.html">digital-twin</a> · <a href="tag/energy-systems-30d.html">energy-systems</a></div></td>
-<td>Samrendra Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11456">2612.11456</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11853.html">Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/crystallization-30d.html">crystallization</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/heterogeneous-catalysis-30d.html">heterogeneous-catalysis</a> · <a href="tag/surrogate-modeling-30d.html">surrogate-modeling</a></div></td>
-<td>Chenglong Qin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11853">2612.11853</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08604.html">The Autonomous Research Compiler for Physics-Verified Device Design</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/electrolysis-30d.html">electrolysis</a> · <a href="tag/large-language-models-30d.html">large-language-models</a></div></td>
-<td>Rui Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2612.08604">2612.08604</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08634.html">ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations</a></div><div class="paper-tags"><a href="tag/chemical-engineering-30d.html">chemical-engineering</a></div></td>
-<td>Yuxin Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.08634">2612.08634</a></td>
 </tr>
 </tbody></table>

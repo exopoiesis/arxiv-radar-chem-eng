@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34113.html">Modeling hydrogen isotope retention in irradiated tungsten with trapping states and size-resolved vacancy cluster populations</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a></div></td>
+<td>Makoto I. Kobayashi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34113">2612.34113</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div><div class="paper-tags"><a href="large-language-models-360d.html">large-language-models</a></div></td>
 <td>Onur Boyar et al.</td>
@@ -242,11 +248,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.07574.html">Self-optimizing multichannel optical computing</a></div></td>
 <td>Fatma Nur Kılınç et al.</td>
 <td><a href="http://arxiv.org/abs/2601.07574">2601.07574</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00855.html">Physically-Constrained Autoencoder-Assisted Bayesian Optimization for Refinement of High-Dimensional Defect-Sensitive Single Crystalline Structure</a></div></td>
-<td>Joseph Oche Agada et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00855">2601.00855</a></td>
 </tr>
 </tbody></table>
