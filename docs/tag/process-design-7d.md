@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>process-design — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="process-design-30d.html">30d</a> <a href="process-design-90d.html">90d</a> <a href="process-design-360d.html">360d</a> <a href="process-design-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35431.html">Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference</a></div><div class="paper-tags"><a href="experimental-design-7d.html">experimental-design</a> · <a href="microkinetic-modeling-7d.html">microkinetic-modeling</a></div></td>
 <td>Angan Mukherjee et al.</td>
 <td><a href="http://arxiv.org/abs/2612.35431">2612.35431</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30716.html">Black-box and grey-box models for wastewater inflow time series forecasting</a></div><div class="paper-tags"><a href="digital-twin-7d.html">digital-twin</a> · <a href="wastewater-treatment-7d.html">wastewater-treatment</a></div></td>
-<td>Stefania Trentin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30716">2612.30716</a></td>
 </tr>
 </tbody></table>

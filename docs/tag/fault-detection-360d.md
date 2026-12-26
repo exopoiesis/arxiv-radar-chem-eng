@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>fault-detection — 360d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="fault-detection-7d.html">7d</a> <a href="fault-detection-30d.html">30d</a> <a href="fault-detection-90d.html">90d</a> <strong>360d</strong> <a href="fault-detection-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -86,11 +86,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.03004.html">Causal Graph Spatial-Temporal Autoencoder for Reliable and Interpretable Process Monitoring</a></div><div class="paper-tags"><a href="process-monitoring-360d.html">process-monitoring</a> · <a href="separations-360d.html">separations</a></div></td>
 <td>Xiangrui Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2602.03004">2602.03004</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24484.html">Design of Linear Residual Generators for Combined Fault Detection and Estimation in Nonlinear Systems</a></div></td>
-<td>Sunjeev Venkateswaran et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24484">2512.24484</a></td>
 </tr>
 </tbody></table>

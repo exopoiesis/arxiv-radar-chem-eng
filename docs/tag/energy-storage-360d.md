@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>energy-storage — 360d</h1>
-  <span class="paper-count">72 papers</span>
+  <span class="paper-count">71 papers</span>
   <nav class="window-nav"><a href="energy-storage-7d.html">7d</a> <a href="energy-storage-30d.html">30d</a> <a href="energy-storage-90d.html">90d</a> <strong>360d</strong> <a href="energy-storage-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -440,11 +440,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03679.html">Accounting for Optimal Control in the Sizing of Isolated Hybrid Renewable Energy Systems Using Imitation Learning</a></div><div class="paper-tags"><a href="energy-systems-360d.html">energy-systems</a> · <a href="mpc-360d.html">mpc</a> · <a href="optimal-control-360d.html">optimal-control</a></div></td>
 <td>Simon Halvdansson et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03679">2601.03679</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00862.html">Universal Battery Degradation Forecasting Driven by Foundation Model Across Diverse Chemistries and Conditions</a></div></td>
-<td>Joey Chan et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00862">2601.00862</a></td>
 </tr>
 </tbody></table>
